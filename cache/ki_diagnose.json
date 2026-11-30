@@ -91,26 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 26,
-   "score": 0.0004,
-   "contentBadges": "list",
-   "externalTracking": "dict"
-  },
-  "1d2d8e93-5d42-49d7-ba0c-7bc5b857f5a8": {
-   "title": "Aktuelle Angebote",
-   "type": "BROCHURE",
-   "id": 2501349557,
-   "contentId": "1d2d8e93-5d42-49d7-ba0c-7bc5b857f5a8",
-   "publishedFrom": "2026-11-28T23:00:00.000+0000",
-   "publishedUntil": "2026-12-05T21:00:00.000+0000",
-   "validFrom": "2026-11-29T23:00:00.000+0000",
-   "validUntil": "2026-12-05T21:00:00.000+0000",
-   "hideValidityDate": false,
-   "adFormat": "ad_format__brochure_card_cover",
-   "adPlacement": "ad_placement__seo_brochure_box",
-   "pages": "list",
-   "publisher": "dict",
-   "pageCount": 30,
-   "score": 0.00403,
+   "score": 6e-05,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -129,7 +110,26 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 23,
-   "score": 0.00339,
+   "score": 0.00066,
+   "contentBadges": "list",
+   "externalTracking": "dict"
+  },
+  "1d2d8e93-5d42-49d7-ba0c-7bc5b857f5a8": {
+   "title": "Aktuelle Angebote",
+   "type": "BROCHURE",
+   "id": 2501349557,
+   "contentId": "1d2d8e93-5d42-49d7-ba0c-7bc5b857f5a8",
+   "publishedFrom": "2026-11-28T23:00:00.000+0000",
+   "publishedUntil": "2026-12-05T21:00:00.000+0000",
+   "validFrom": "2026-11-29T23:00:00.000+0000",
+   "validUntil": "2026-12-05T21:00:00.000+0000",
+   "hideValidityDate": false,
+   "adFormat": "ad_format__brochure_card_cover",
+   "adPlacement": "ad_placement__seo_brochure_box",
+   "pages": "list",
+   "publisher": "dict",
+   "pageCount": 30,
+   "score": 0.00053,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -209,36 +209,5 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
- },
- "K+K dce9c23b-ee6d-4c0c-bbe0-4547530af8ce": {
-  "titel": "Wenn Lebensmittel, dann K+K",
-  "seiten_api": 12,
-  "bilder": 12,
-  "bildgroessen": [
-   "1600x1600",
-   "2800x2800",
-   "75x96",
-   "768x1024"
-  ],
-  "seitenschluessel": [
-   "images",
-   "linkOuts",
-   "number",
-   "offers"
-  ],
-  "je_seite": [
-   20,
-   12,
-   12,
-   10,
-   10,
-   16,
-   11,
-   17,
-   21,
-   13,
-   19,
-   13
-  ]
  }
 }
