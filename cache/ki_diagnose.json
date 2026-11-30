@@ -57,22 +57,22 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   },
-  "cb9bb79b-4df0-4785-9fb0-8b203654d2ad": {
-   "title": "Oh, du Fröhliche!",
-   "type": "DYNAMIC",
-   "id": 2501347436,
-   "contentId": "cb9bb79b-4df0-4785-9fb0-8b203654d2ad",
-   "publishedFrom": "2026-11-28T23:00:00.000+0000",
+  "dce9c23b-ee6d-4c0c-bbe0-4547530af8ce": {
+   "title": "Wenn Lebensmittel, dann K+K",
+   "type": "BROCHURE",
+   "id": 2501350162,
+   "contentId": "dce9c23b-ee6d-4c0c-bbe0-4547530af8ce",
+   "publishedFrom": "2026-11-30T08:00:00.000+0000",
    "publishedUntil": "2026-12-05T22:00:00.000+0000",
-   "validFrom": "2026-11-30T22:00:00.000+0000",
+   "validFrom": "2026-11-29T23:00:00.000+0000",
    "validUntil": "2026-12-05T22:00:00.000+0000",
    "hideValidityDate": false,
    "adFormat": "ad_format__brochure_card_cover",
    "adPlacement": "ad_placement__seo_brochure_box",
    "pages": "list",
    "publisher": "dict",
-   "pageCount": 1,
-   "score": 0.00633,
+   "pageCount": 12,
+   "score": 2e-05,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 26,
-   "score": 0.00075,
+   "score": 0.0004,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -110,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.00969,
+   "score": 0.00403,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -129,7 +129,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 23,
-   "score": 0.0063,
+   "score": 0.00339,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -209,5 +209,36 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
+ },
+ "K+K dce9c23b-ee6d-4c0c-bbe0-4547530af8ce": {
+  "titel": "Wenn Lebensmittel, dann K+K",
+  "seiten_api": 12,
+  "bilder": 12,
+  "bildgroessen": [
+   "1600x1600",
+   "2800x2800",
+   "75x96",
+   "768x1024"
+  ],
+  "seitenschluessel": [
+   "images",
+   "linkOuts",
+   "number",
+   "offers"
+  ],
+  "je_seite": [
+   20,
+   12,
+   12,
+   10,
+   10,
+   16,
+   11,
+   17,
+   21,
+   13,
+   19,
+   13
+  ]
  }
 }
