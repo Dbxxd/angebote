@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T09:02+01:00",
+ "stand": "2026-12-02T23:42+01:00",
  "regionen": [
   {
    "id": "steinfurt",
@@ -16,7 +16,7 @@
     "Penny",
     "Rossmann"
    ],
-   "anzahl": 4248
+   "anzahl": 4280
   },
   {
    "id": "winsen",
@@ -34,7 +34,7 @@
     "Rewe",
     "Rossmann"
    ],
-   "anzahl": 4993
+   "anzahl": 4992
   },
   {
    "id": "harburg",

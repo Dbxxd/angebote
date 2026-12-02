@@ -57,6 +57,25 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   },
+  "dce9c23b-ee6d-4c0c-bbe0-4547530af8ce": {
+   "title": "Wenn Lebensmittel, dann K+K",
+   "type": "BROCHURE",
+   "id": 2501350162,
+   "contentId": "dce9c23b-ee6d-4c0c-bbe0-4547530af8ce",
+   "publishedFrom": "2026-11-30T08:00:00.000+0000",
+   "publishedUntil": "2026-12-05T22:00:00.000+0000",
+   "validFrom": "2026-11-29T23:00:00.000+0000",
+   "validUntil": "2026-12-05T22:00:00.000+0000",
+   "hideValidityDate": false,
+   "adFormat": "ad_format__brochure_card_cover",
+   "adPlacement": "ad_placement__seo_brochure_box",
+   "pages": "list",
+   "publisher": "dict",
+   "pageCount": 12,
+   "score": 2e-05,
+   "contentBadges": "list",
+   "externalTracking": "dict"
+  },
   "41012556-e6de-4482-a088-9d850bdc637a": {
    "title": "Aktuelle Angebote",
    "type": "BROCHURE",
@@ -72,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 26,
-   "score": 0.00282,
+   "score": 0.00239,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 23,
-   "score": 0.01485,
+   "score": 0.00865,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -110,7 +129,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.00654,
+   "score": 0,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
