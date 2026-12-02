@@ -72,7 +72,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 26,
-   "score": 0.00289,
+   "score": 0.00282,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 23,
-   "score": 0.02203,
+   "score": 0.01485,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -110,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.01212,
+   "score": 0.00654,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -190,30 +190,5 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
- },
- "K+K kkweb-kundk_kw50-2026-12-07": {
-  "titel": "K+K_KW 50",
-  "seiten_api": 12,
-  "bilder": 12,
-  "bildgroessen": [
-   "1600x1600"
-  ],
-  "seitenschluessel": [
-   "images"
-  ],
-  "je_seite": [
-   0,
-   12,
-   11,
-   10,
-   9,
-   14,
-   12,
-   15,
-   15,
-   14,
-   14,
-   11
-  ]
  }
 }
