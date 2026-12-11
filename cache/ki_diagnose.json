@@ -53,7 +53,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.00049,
+   "score": 0.00268,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -72,7 +72,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 24,
-   "score": 0.00238,
+   "score": 0.01962,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 32,
-   "score": 0,
+   "score": 0.01595,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
