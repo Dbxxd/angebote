@@ -1,14 +1,14 @@
 {
  "broschueren_roh": {
-  "9eecdbe8-d43e-4173-9de5-765ba5c362f2": {
+  "b134310d-4dde-4dda-be04-470f677d27f9": {
    "title": "Mein Drogeriemarkt",
    "type": "BROCHURE",
-   "id": 2501344841,
-   "contentId": "9eecdbe8-d43e-4173-9de5-765ba5c362f2",
-   "publishedFrom": "2026-11-27T23:00:00.000+0000",
-   "publishedUntil": "2026-12-11T21:00:00.000+0000",
-   "validFrom": "2026-11-29T23:00:00.000+0000",
-   "validUntil": "2026-12-11T21:00:00.000+0000",
+   "id": 2501362796,
+   "contentId": "b134310d-4dde-4dda-be04-470f677d27f9",
+   "publishedFrom": "2026-12-11T23:00:00.000+0000",
+   "publishedUntil": "2026-12-25T21:00:00.000+0000",
+   "validFrom": "2026-12-13T23:00:00.000+0000",
+   "validUntil": "2026-12-25T21:00:00.000+0000",
    "hideValidityDate": false,
    "adFormat": "ad_format__brochure_card_cover",
    "adPlacement": "ad_placement__seo_brochure_box",
@@ -19,21 +19,40 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   },
-  "90a20819-f63f-475c-b848-f49bcfe3a617": {
+  "8a1a8ba7-5494-4db0-9e16-94fa0ce3407d": {
    "title": "Mein Drogeriemarkt",
    "type": "BROCHURE",
-   "id": 2501356962,
-   "contentId": "90a20819-f63f-475c-b848-f49bcfe3a617",
-   "publishedFrom": "2026-12-04T23:00:00.000+0000",
-   "publishedUntil": "2026-12-11T21:00:00.000+0000",
-   "validFrom": "2026-12-06T23:00:00.000+0000",
-   "validUntil": "2026-12-11T21:00:00.000+0000",
+   "id": 2501362797,
+   "contentId": "8a1a8ba7-5494-4db0-9e16-94fa0ce3407d",
+   "publishedFrom": "2026-12-11T23:00:00.000+0000",
+   "publishedUntil": "2026-12-18T21:00:00.000+0000",
+   "validFrom": "2026-12-13T23:00:00.000+0000",
+   "validUntil": "2026-12-18T21:00:00.000+0000",
    "hideValidityDate": false,
    "adFormat": "ad_format__brochure_card_cover",
    "adPlacement": "ad_placement__seo_brochure_box",
    "pages": "list",
    "publisher": "dict",
-   "pageCount": 6,
+   "pageCount": 27,
+   "score": 0,
+   "contentBadges": "list",
+   "externalTracking": "dict"
+  },
+  "c39b415a-30e8-4853-9198-456112765e21": {
+   "title": "Mein Drogeriemarkt",
+   "type": "BROCHURE",
+   "id": 2501362870,
+   "contentId": "c39b415a-30e8-4853-9198-456112765e21",
+   "publishedFrom": "2026-12-11T23:00:00.000+0000",
+   "publishedUntil": "2026-12-24T21:00:00.000+0000",
+   "validFrom": "2026-12-13T23:00:00.000+0000",
+   "validUntil": "2026-12-24T21:00:00.000+0000",
+   "hideValidityDate": false,
+   "adFormat": "ad_format__brochure_card_cover",
+   "adPlacement": "ad_placement__seo_brochure_box",
+   "pages": "list",
+   "publisher": "dict",
+   "pageCount": 16,
    "score": 0,
    "contentBadges": "list",
    "externalTracking": "dict"
@@ -53,7 +72,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.00112,
+   "score": 0.00247,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -72,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 24,
-   "score": 0.0171,
+   "score": 0.01634,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 32,
-   "score": 0.00495,
+   "score": 0,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -171,54 +190,5 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
- },
- "Norma 1e82ba2d-0978-4696-8706-6904b393bee9": {
-  "titel": "Mehr fürs Geld",
-  "seiten_api": 30,
-  "bilder": 30,
-  "bildgroessen": [
-   "1600x1600",
-   "2800x2800",
-   "75x96",
-   "768x1024"
-  ],
-  "seitenschluessel": [
-   "images",
-   "linkOuts",
-   "number",
-   "offers"
-  ],
-  "je_seite": [
-   9,
-   14,
-   14,
-   15,
-   14,
-   15,
-   12,
-   19,
-   17,
-   14,
-   14,
-   13,
-   17,
-   15,
-   23,
-   28,
-   11,
-   11,
-   23,
-   23,
-   9,
-   13,
-   4,
-   1,
-   1,
-   0,
-   0,
-   0,
-   0,
-   4
-  ]
  }
 }
