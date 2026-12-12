@@ -53,7 +53,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.0026,
+   "score": 0.00112,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -72,7 +72,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 24,
-   "score": 0.0184,
+   "score": 0.0171,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 32,
-   "score": 0.01044,
+   "score": 0.00495,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -151,6 +151,74 @@
    "score": 2e-05,
    "contentBadges": "list",
    "externalTracking": "dict"
+  },
+  "1e82ba2d-0978-4696-8706-6904b393bee9": {
+   "title": "Mehr fürs Geld",
+   "type": "BROCHURE",
+   "id": 2501363489,
+   "contentId": "1e82ba2d-0978-4696-8706-6904b393bee9",
+   "publishedFrom": "2026-12-11T23:00:00.000+0000",
+   "publishedUntil": "2026-12-19T22:00:00.000+0000",
+   "validFrom": "2026-12-13T23:00:00.000+0000",
+   "validUntil": "2026-12-19T22:00:00.000+0000",
+   "hideValidityDate": false,
+   "adFormat": "ad_format__brochure_card_cover",
+   "adPlacement": "ad_placement__seo_brochure_box",
+   "pages": "list",
+   "publisher": "dict",
+   "pageCount": 30,
+   "score": 2e-05,
+   "contentBadges": "list",
+   "externalTracking": "dict"
   }
+ },
+ "Norma 1e82ba2d-0978-4696-8706-6904b393bee9": {
+  "titel": "Mehr fürs Geld",
+  "seiten_api": 30,
+  "bilder": 30,
+  "bildgroessen": [
+   "1600x1600",
+   "2800x2800",
+   "75x96",
+   "768x1024"
+  ],
+  "seitenschluessel": [
+   "images",
+   "linkOuts",
+   "number",
+   "offers"
+  ],
+  "je_seite": [
+   9,
+   14,
+   14,
+   15,
+   14,
+   15,
+   12,
+   19,
+   17,
+   14,
+   14,
+   13,
+   17,
+   15,
+   23,
+   28,
+   11,
+   11,
+   23,
+   23,
+   9,
+   13,
+   4,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   4
+  ]
  }
 }
