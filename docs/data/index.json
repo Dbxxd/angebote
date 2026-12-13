@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T16:34+01:00",
+ "stand": "2026-12-13T03:02+01:00",
  "regionen": [
   {
    "id": "steinfurt",
@@ -9,14 +9,13 @@
     "Combi",
     "E center",
     "Edeka Altenberge/Greven",
-    "K+K",
     "Kaufland",
     "Lidl",
     "Netto",
     "Penny",
     "Rossmann"
    ],
-   "anzahl": 4503
+   "anzahl": 3561
   },
   {
    "id": "winsen",
@@ -34,7 +33,7 @@
     "Rewe",
     "Rossmann"
    ],
-   "anzahl": 5448
+   "anzahl": 4312
   },
   {
    "id": "harburg",
@@ -52,7 +51,7 @@
     "Rewe",
     "Rossmann"
    ],
-   "anzahl": 4744
+   "anzahl": 3916
   }
  ]
 }
