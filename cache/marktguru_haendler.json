@@ -1,7 +1,7 @@
 {
  "48282": {
   "Kaufland": 901,
-  "Lidl": 779,
+  "Lidl": 768,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -19,12 +19,12 @@
   "Peek & Cloppenburg Hamburg": 50,
   "Kabs PolsterWelt": 40,
   "OBI": 29,
-  "Bosch Car Service": 10,
-  "EDEKA": 5
+  "EDEKA": 16,
+  "Bosch Car Service": 10
  },
  "48341": {
   "Kaufland": 901,
-  "Lidl": 779,
+  "Lidl": 768,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -43,7 +43,7 @@
  },
  "48356": {
   "Kaufland": 901,
-  "Lidl": 779,
+  "Lidl": 768,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -59,7 +59,7 @@
   "Bosch Car Service": 10
  },
  "48565": {
-  "Lidl": 779,
+  "Lidl": 768,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -74,12 +74,12 @@
   "Peek & Cloppenburg Hamburg": 50,
   "Kabs PolsterWelt": 40,
   "OBI": 29,
-  "Bosch Car Service": 10,
-  "EDEKA": 5
+  "EDEKA": 16,
+  "Bosch Car Service": 10
  },
  "21423": {
   "Kaufland": 932,
-  "Lidl": 779,
+  "Lidl": 768,
   "ALDI NORD": 484,
   "Handelshof": 467,
   "EDEKA": 467,
@@ -104,7 +104,7 @@
  },
  "21073": {
   "Kaufland": 924,
-  "Lidl": 779,
+  "Lidl": 768,
   "ALDI NORD": 484,
   "Handelshof": 467,
   "XXXLutz": 425,
