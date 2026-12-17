@@ -1,16 +1,16 @@
 {
  "48282": {
   "Kaufland": 901,
-  "Lidl": 768,
+  "Lidl": 772,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
   "ROSSMANN": 321,
-  "EDEKA Foodservice": 318,
   "PENNY": 297,
   "toom Baumarkt": 291,
   "Combi": 246,
   "Thomas Philipps": 235,
+  "EDEKA Foodservice": 187,
   "Sonderpreis-Baumarkt": 162,
   "Opti Wohnwelt": 157,
   "SB-Möbel BOSS": 137,
@@ -24,7 +24,7 @@
  },
  "48341": {
   "Kaufland": 901,
-  "Lidl": 768,
+  "Lidl": 772,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -43,7 +43,7 @@
  },
  "48356": {
   "Kaufland": 901,
-  "Lidl": 768,
+  "Lidl": 772,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -59,7 +59,7 @@
   "Bosch Car Service": 10
  },
  "48565": {
-  "Lidl": 768,
+  "Lidl": 772,
   "ALDI NORD": 484,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -79,9 +79,8 @@
  },
  "21423": {
   "Kaufland": 932,
-  "Lidl": 768,
+  "Lidl": 772,
   "ALDI NORD": 484,
-  "Handelshof": 467,
   "EDEKA": 467,
   "XXXLutz": 425,
   "Netto Marken-Discount": 382,
@@ -90,6 +89,7 @@
   "PENNY": 295,
   "REWE": 294,
   "toom Baumarkt": 278,
+  "Handelshof": 270,
   "Opti Wohnwelt": 194,
   "Sconto SB": 167,
   "budni": 147,
@@ -104,9 +104,8 @@
  },
  "21073": {
   "Kaufland": 924,
-  "Lidl": 768,
+  "Lidl": 772,
   "ALDI NORD": 484,
-  "Handelshof": 467,
   "XXXLutz": 425,
   "REWE Center": 402,
   "EDEKA": 388,
@@ -116,6 +115,7 @@
   "ROSSMANN": 321,
   "PENNY": 302,
   "toom Baumarkt": 300,
+  "Handelshof": 270,
   "Thomas Philipps": 235,
   "EDEKA Frischemarkt": 226,
   "Sconto SB": 167,
