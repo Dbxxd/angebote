@@ -1,0 +1,3311 @@
+{
+ "version": 2,
+ "markt": "Norma",
+ "prospekt": {
+  "id": "968bfeea-8fc8-4ab9-983c-ab6acf6cd3fd",
+  "titel": "Mehr fürs Geld",
+  "von": "2026-12-21",
+  "bis": "2026-12-24"
+ },
+ "modell": "claude-haiku-5-5",
+ "angebote": [
+  {
+   "marke": "Becherovka",
+   "name": "Kräuterlikör",
+   "packung": "0,7 l",
+   "preis": 9.99,
+   "alt_preis": 13.99,
+   "grundpreis": 14.27,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    21,
+    18,
+    33,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Coca-Cola",
+   "name": "Erfrischungsgetränke (Coca-Cola, Fanta, Sprite, mezzo mix)",
+   "packung": "1,25 l",
+   "preis": 0.79,
+   "alt_preis": null,
+   "grundpreis": 0.63,
+   "gp_einheit": "l",
+   "kategorie": "Erfrischungsgetränk",
+   "bereich": [
+    35,
+    17,
+    65,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lübzer",
+   "name": "Premium Pils, 2 Kästen",
+   "packung": "2 x 20 x 0,5 l",
+   "preis": 19.2,
+   "alt_preis": null,
+   "grundpreis": 0.96,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    70,
+    17,
+    96,
+    36
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ritter Sport",
+   "name": "Tafelschokolade (Alpenmilch, Nugat und weitere Sorten)",
+   "packung": "100 g",
+   "preis": 0.99,
+   "alt_preis": null,
+   "grundpreis": 9.9,
+   "gp_einheit": "kg",
+   "kategorie": "Schokolade",
+   "bereich": [
+    35,
+    46,
+    66,
+    63
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lambertz",
+   "name": "Kuchenliebe (Erdbeer Cheesecake, Alt Böhmischer Käse-Kuchen)",
+   "packung": "900 g oder 1,25 kg",
+   "preis": 4.99,
+   "alt_preis": 6.99,
+   "grundpreis": 5.54,
+   "gp_einheit": "kg",
+   "kategorie": "Kuchen",
+   "bereich": [
+    2,
+    47,
+    33,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bombay Sapphire",
+   "name": "London Dry Gin mit gratis Schweppes Tonic",
+   "packung": "0,7 l",
+   "preis": 15.99,
+   "alt_preis": 22.99,
+   "grundpreis": 8.2,
+   "gp_einheit": "l",
+   "kategorie": "Gin",
+   "bereich": [
+    82,
+    52,
+    98,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bombay Sapphire",
+   "name": "London Dry Gin mit gratis Schweppes Tonic (NORMA Plus)",
+   "packung": "0,7 l",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gin",
+   "bereich": [
+    82,
+    52,
+    98,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lorenz",
+   "name": "Snack-Hits (Clubs, Chipsletten, Pommels, NicNac's, Erdnuss Locken und Saltletts)",
+   "packung": "280 g",
+   "preis": 2.22,
+   "alt_preis": 3.29,
+   "grundpreis": 7.93,
+   "gp_einheit": "kg",
+   "kategorie": "Snacks",
+   "bereich": [
+    3,
+    72,
+    33,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lorenz",
+   "name": "Snack-Hits (NORMA Plus)",
+   "packung": "280 g",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": 7.11,
+   "gp_einheit": "kg",
+   "kategorie": "Snacks",
+   "bereich": [
+    3,
+    72,
+    33,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Eilles",
+   "name": "Röstkaffee Exclusive Special Blend",
+   "packung": "500 g",
+   "preis": 6.49,
+   "alt_preis": 8.79,
+   "grundpreis": 12.98,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    49,
+    72,
+    66,
+    89
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Eilles",
+   "name": "Röstkaffee Exclusive Special Blend (NORMA Plus)",
+   "packung": "500 g",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": 11.98,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    49,
+    72,
+    66,
+    89
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Wichmann",
+   "name": "Frische bayerische Ente",
+   "packung": "2,3 kg",
+   "preis": 12.63,
+   "alt_preis": null,
+   "grundpreis": 5.49,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    69,
+    74,
+    98,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8ea672aa-0c71-4ec6-a0f9-1cb68cabdf81/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Monster Energy",
+   "name": "Energydrink",
+   "packung": "500 ml",
+   "preis": 0.75,
+   "alt_preis": 1.59,
+   "grundpreis": 1.5,
+   "gp_einheit": "l",
+   "kategorie": "Erfrischungsgetränk",
+   "bereich": [
+    13,
+    9,
+    40,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "MUSES",
+   "name": "Griechischer Honig (Pinienhonig aus Chalkidiki oder Thymianhonig aus Kreta)",
+   "packung": "450 g",
+   "preis": 4.49,
+   "alt_preis": 5.49,
+   "grundpreis": 9.98,
+   "gp_einheit": "kg",
+   "kategorie": "Honig",
+   "bereich": [
+    51,
+    15,
+    64,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sprehe feinkost",
+   "name": "Chicken Haxen Classic",
+   "packung": "750 g",
+   "preis": 4.99,
+   "alt_preis": 5.99,
+   "grundpreis": 6.65,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    67,
+    11,
+    97,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "JBB Bałtyga",
+   "name": "Bockwurst XXL",
+   "packung": "850 g",
+   "preis": 4.99,
+   "alt_preis": 5.99,
+   "grundpreis": 5.87,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    4,
+    30,
+    33,
+    49
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "San Miguel",
+   "name": "Lagerbier",
+   "packung": "10 x 0,33 l + 2 Flaschen gratis",
+   "preis": 6.99,
+   "alt_preis": 9.98,
+   "grundpreis": 1.77,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    35,
+    30,
+    65,
+    49
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Stockmeyer",
+   "name": "Genießer-Salami XXL (edelgeschimmelt, Classic oder mit Haselnüssen)",
+   "packung": "165 g",
+   "preis": 2.59,
+   "alt_preis": 2.99,
+   "grundpreis": 15.7,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    68,
+    30,
+    97,
+    49
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Längenhof",
+   "name": "Hähnchen Pommes/Dinos",
+   "packung": "400 g",
+   "preis": 2.79,
+   "alt_preis": 3.29,
+   "grundpreis": 6.98,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    15,
+    61,
+    33,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Hopfenseer",
+   "name": "Hell",
+   "packung": "20 x 0,5 l",
+   "preis": 10.8,
+   "alt_preis": null,
+   "grundpreis": 1.08,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    35,
+    61,
+    66,
+    77
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Henglein",
+   "name": "Zimtschnecken-Kit",
+   "packung": "620 g",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": 4.82,
+   "gp_einheit": "kg",
+   "kategorie": "Backwaren",
+   "bereich": [
+    67,
+    61,
+    98,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Goldhahn",
+   "name": "Weizen-Brötchen",
+   "packung": "9 Stück, 540 g",
+   "preis": 0.99,
+   "alt_preis": 1.29,
+   "grundpreis": 1.83,
+   "gp_einheit": "kg",
+   "kategorie": "Brot",
+   "bereich": [
+    3,
+    80,
+    22,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Knack Back",
+   "name": "Croissants/Sonntags-Brötchen",
+   "packung": "6 Stück, 240 g oder 8 Stück, 400 g",
+   "preis": 1.69,
+   "alt_preis": 2.49,
+   "grundpreis": 7.04,
+   "gp_einheit": "kg",
+   "kategorie": "Backwaren",
+   "bereich": [
+    26,
+    80,
+    48,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Monte",
+   "name": "Eis Sandwich",
+   "packung": "3 x 120 ml",
+   "preis": 2.99,
+   "alt_preis": 4.49,
+   "grundpreis": 8.31,
+   "gp_einheit": "l",
+   "kategorie": "Eis",
+   "bereich": [
+    53,
+    80,
+    74,
+    94
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Torney",
+   "name": "Eier-/Geflügelsalat",
+   "packung": "220 g",
+   "preis": 1.49,
+   "alt_preis": 1.99,
+   "grundpreis": 6.77,
+   "gp_einheit": "kg",
+   "kategorie": "Salat",
+   "bereich": [
+    84,
+    82,
+    98,
+    94
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/f0c13478-410a-46b0-a606-661e58bcebdc/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Mini-Orchidee Phalaenopsis",
+   "packung": "im dekorativen Keramiktopf",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    2,
+    14,
+    50,
+    30
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Strauß aus Nordmanntanne",
+   "packung": "je Strauß",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    35,
+    14,
+    66,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Orchideengesteck Weihnachten",
+   "packung": "je Gesteck",
+   "preis": 5.59,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    67,
+    14,
+    100,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Olewnik",
+   "name": "Schinkenjagdwurst Mysliwska",
+   "packung": "3 Stück, je 180 g",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 11.06,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    2,
+    31,
+    32,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Milka/Oreo",
+   "name": "Milka/Oreo Snack",
+   "packung": "4x27 g",
+   "preis": 1.59,
+   "alt_preis": 2.29,
+   "grundpreis": 14.72,
+   "gp_einheit": "kg",
+   "kategorie": "Süßwaren",
+   "bereich": [
+    35,
+    31,
+    66,
+    49
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lachgummi",
+   "name": "Lachgummi (Sorten, z.B. Cola Flaschies, Softies)",
+   "packung": "200 g / 225 g / 250 g",
+   "preis": 0.99,
+   "alt_preis": 1.29,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Süßwaren",
+   "bereich": [
+    78,
+    31,
+    99,
+    47
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lorenz",
+   "name": "Saltletts Cocktail Mix XXL",
+   "packung": "600 g",
+   "preis": 3.99,
+   "alt_preis": 4.99,
+   "grundpreis": 6.65,
+   "gp_einheit": "kg",
+   "kategorie": "Snack",
+   "bereich": [
+    11,
+    57,
+    25,
+    74
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Oreo",
+   "name": "Oreo Kekse Original",
+   "packung": "3x154 g",
+   "preis": 2.49,
+   "alt_preis": null,
+   "grundpreis": 5.39,
+   "gp_einheit": "kg",
+   "kategorie": "Kekse",
+   "bereich": [
+    27,
+    58,
+    50,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Jack Daniel's & Coca Cola",
+   "name": "Jack Daniel's & Coca Cola, 10 % vol",
+   "packung": "0,33 l",
+   "preis": 1.99,
+   "alt_preis": 2.99,
+   "grundpreis": 6.03,
+   "gp_einheit": "l",
+   "kategorie": "Mischgetränk",
+   "bereich": [
+    63,
+    57,
+    75,
+    74
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Seeberger",
+   "name": "Schinkeneisbein/Grillhaxe",
+   "packung": "500 g",
+   "preis": 3.29,
+   "alt_preis": 3.69,
+   "grundpreis": 6.58,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    78,
+    57,
+    96,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Thüringer Rustikal",
+   "name": "Wurstsuppe Wellfleisch",
+   "packung": "700 g",
+   "preis": 3.99,
+   "alt_preis": 4.99,
+   "grundpreis": 5.7,
+   "gp_einheit": "kg",
+   "kategorie": "Suppe",
+   "bereich": [
+    8,
+    79,
+    22,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Landliebe",
+   "name": "Pudding",
+   "packung": "je 500 g",
+   "preis": 1.59,
+   "alt_preis": 1.99,
+   "grundpreis": 3.18,
+   "gp_einheit": "kg",
+   "kategorie": "Dessert",
+   "bereich": [
+    35,
+    79,
+    46,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Leimer",
+   "name": "Semmel-Würfel Knödelbrot",
+   "packung": "",
+   "preis": 0.99,
+   "alt_preis": 1.29,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Brot",
+   "bereich": [
+    61,
+    79,
+    75,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Keli",
+   "name": "Joghurt Drink Pfirsich-Birne oder Kirsch-Banane",
+   "packung": "1 Liter",
+   "preis": 1.11,
+   "alt_preis": null,
+   "grundpreis": 1.11,
+   "gp_einheit": "l",
+   "kategorie": "Joghurtgetränk",
+   "bereich": [
+    84,
+    79,
+    97,
+    94
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9d9d26f2-677d-4a77-ae97-58d501a79061/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bresso",
+   "name": "Feine Häppchen",
+   "packung": "100 g",
+   "preis": 1.99,
+   "alt_preis": 3.49,
+   "grundpreis": 19.9,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    12,
+    10,
+    24,
+    21
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "River Valley",
+   "name": "Früchte im Glas",
+   "packung": "540 g",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Obst",
+   "bereich": [
+    52,
+    10,
+    66,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Prima Table Foods",
+   "name": "Antipasti XXL",
+   "packung": "300 g",
+   "preis": 3.49,
+   "alt_preis": 3.99,
+   "grundpreis": 11.63,
+   "gp_einheit": "kg",
+   "kategorie": "Antipasti",
+   "bereich": [
+    68,
+    11,
+    80,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Meissner",
+   "name": "Ochsenschluck Kräuterlikör",
+   "packung": "0,7 l",
+   "preis": 7.99,
+   "alt_preis": 10.99,
+   "grundpreis": 11.41,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    21,
+    25,
+    31,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "De Beukelaer",
+   "name": "Decor on Ice Waffelbecher",
+   "packung": "60 g",
+   "preis": 1.89,
+   "alt_preis": 2.69,
+   "grundpreis": 31.5,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    38,
+    25,
+    51,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mayflower",
+   "name": "Edel-Kirschen Likör",
+   "packung": "0,5 l",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 7.98,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    86,
+    24,
+    97,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Fjord Krone",
+   "name": "Norwegische Lachsfilets",
+   "packung": "2 x 125 g",
+   "preis": 3.99,
+   "alt_preis": 4.99,
+   "grundpreis": 15.96,
+   "gp_einheit": "kg",
+   "kategorie": "Fisch",
+   "bereich": [
+    22,
+    47,
+    33,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Excelsior",
+   "name": "Schoko Blätter",
+   "packung": "125 g",
+   "preis": 1.89,
+   "alt_preis": 2.29,
+   "grundpreis": 15.12,
+   "gp_einheit": "kg",
+   "kategorie": "Schokolade",
+   "bereich": [
+    52,
+    47,
+    66,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Bartenhof",
+   "name": "Koch-Hinterschinken",
+   "packung": "300 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 5.97,
+   "gp_einheit": "kg",
+   "kategorie": "Schinken",
+   "bereich": [
+    84,
+    47,
+    100,
+    62
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dilek",
+   "name": "Weinblätter/Weiße Bohnen",
+   "packung": "400 g",
+   "preis": 1.99,
+   "alt_preis": 2.79,
+   "grundpreis": 6.98,
+   "gp_einheit": "kg",
+   "kategorie": "Konserve",
+   "bereich": [
+    15,
+    66,
+    31,
+    79
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Leckerum",
+   "name": "Gratinkäse",
+   "packung": "250 g",
+   "preis": 1.49,
+   "alt_preis": 1.79,
+   "grundpreis": 7.16,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    53,
+    66,
+    66,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ernte Krone",
+   "name": "Champignons geschnitten",
+   "packung": "280 g (Abtr.-Gew. 170 g)",
+   "preis": 0.79,
+   "alt_preis": 0.99,
+   "grundpreis": 4.65,
+   "gp_einheit": "kg",
+   "kategorie": "Konserve",
+   "bereich": [
+    82,
+    66,
+    97,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Snack-Mix Dose",
+   "packung": "300 g",
+   "preis": 1.59,
+   "alt_preis": 1.89,
+   "grundpreis": 6.3,
+   "gp_einheit": "kg",
+   "kategorie": "Snacks",
+   "bereich": [
+    12,
+    84,
+    24,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Camasella",
+   "name": "Free-Secco",
+   "packung": "0,75 l",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 3.32,
+   "gp_einheit": "l",
+   "kategorie": "Alkoholfreier Wein",
+   "bereich": [
+    41,
+    86,
+    49,
+    98
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Nuss-Schinken, gepökelt und geräuchert",
+   "packung": "150 g",
+   "preis": 1.89,
+   "alt_preis": 2.29,
+   "grundpreis": 12.6,
+   "gp_einheit": "kg",
+   "kategorie": "Schinken",
+   "bereich": [
+    59,
+    85,
+    71,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Schwartau",
+   "name": "Erdbeer Konfitüre Extra",
+   "packung": "450 g",
+   "preis": 1.29,
+   "alt_preis": 1.59,
+   "grundpreis": 2.87,
+   "gp_einheit": "kg",
+   "kategorie": "Konfitüre",
+   "bereich": [
+    80,
+    84,
+    91,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ff8f24e6-322b-48f2-8d45-f2a7bdaa3888/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Odenwald",
+   "name": "Wild-Preiselbeeren",
+   "packung": "390 g",
+   "preis": 2.69,
+   "alt_preis": 3.69,
+   "grundpreis": 6.9,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    12,
+    8,
+    28,
+    19
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "windau",
+   "name": "Delikatess Edel-Salami",
+   "packung": "500 g",
+   "preis": 4.99,
+   "alt_preis": 5.99,
+   "grundpreis": 9.98,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    48,
+    7,
+    66,
+    19
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Metaxa",
+   "name": "5 Sterne",
+   "packung": "0,7 l",
+   "preis": 9.99,
+   "alt_preis": 15.99,
+   "grundpreis": 14.27,
+   "gp_einheit": "l",
+   "kategorie": "Spirituosen",
+   "bereich": [
+    75,
+    5,
+    82,
+    23
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Fischlein",
+   "name": "Matjeshappen",
+   "packung": "300 g",
+   "preis": 2.79,
+   "alt_preis": 3.49,
+   "grundpreis": 9.3,
+   "gp_einheit": "kg",
+   "kategorie": "Fisch",
+   "bereich": [
+    3,
+    27,
+    32,
+    37
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Black Ram",
+   "name": "Whisky 3 Jahre",
+   "packung": "0,7 l",
+   "preis": 9.99,
+   "alt_preis": 11.99,
+   "grundpreis": 14.27,
+   "gp_einheit": "l",
+   "kategorie": "Whisky",
+   "bereich": [
+    57,
+    24,
+    65,
+    35
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Excellent Buffet",
+   "name": "Delikatess Fleischsalat XXL",
+   "packung": "480 g",
+   "preis": 1.49,
+   "alt_preis": 1.79,
+   "grundpreis": 3.1,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    78,
+    25,
+    96,
+    35
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Fjord Krone",
+   "name": "Zartes Lachsfilet in Sauce",
+   "packung": "200 g",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 12.45,
+   "gp_einheit": "kg",
+   "kategorie": "Fisch",
+   "bereich": [
+    20,
+    48,
+    34,
+    62
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Ariendorf",
+   "name": "Mini-Cabanossi Snack Salami Classic",
+   "packung": "2 x 125 g",
+   "preis": 2.39,
+   "alt_preis": 2.79,
+   "grundpreis": 9.56,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    36,
+    50,
+    52,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sonnen Bassermann",
+   "name": "Suppe in der Dose (Gulaschsuppe, Ochsenschwanzsuppe)",
+   "packung": "392 ml bzw. 384 ml",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 5.21,
+   "gp_einheit": "l",
+   "kategorie": "Suppe",
+   "bereich": [
+    74,
+    51,
+    91,
+    62
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Delicia",
+   "name": "Mandelgebäck mit Vollmilchschokolade",
+   "packung": "100 g",
+   "preis": 1.99,
+   "alt_preis": 2.29,
+   "grundpreis": 19.9,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    23,
+    66,
+    35,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Excelsior",
+   "name": "Haselnuss-Schnitten Minis",
+   "packung": "200 g",
+   "preis": 1.49,
+   "alt_preis": 1.79,
+   "grundpreis": 7.45,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    50,
+    66,
+    66,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Sushi mit Sojasauce, Wasabi-Meerrettich und eingelegtem Ingwer (Takara bzw. Mizuki)",
+   "packung": "225 g bzw. 230 g, Inhalt 9 Sushi",
+   "preis": 2.49,
+   "alt_preis": 2.79,
+   "grundpreis": 11.07,
+   "gp_einheit": "kg",
+   "kategorie": "Sushi",
+   "bereich": [
+    80,
+    67,
+    97,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "bella casa",
+   "name": "Silvesterkerzen",
+   "packung": "1 Stück",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kerzen",
+   "bereich": [
+    6,
+    84,
+    18,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Langholz",
+   "name": "Zündhölzer Maxi",
+   "packung": "2 x 45 Stück, ca. 20 cm lang",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Zündhölzer",
+   "bereich": [
+    38,
+    87,
+    56,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Langholz",
+   "name": "Zündhölzer Spezial",
+   "packung": "4 x 55 Stück, ca. 10 cm lang",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Zündhölzer",
+   "bereich": [
+    70,
+    87,
+    90,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fb913299-0c36-4919-8b67-8d1c7643d4c3/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dreamtex",
+   "name": "Nicki-Bettwäsche",
+   "packung": "1 Kissen ca. 80x80 cm, 1 Bezug ca. 135x200 cm",
+   "preis": 17.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bettwäsche",
+   "bereich": [
+    12,
+    3,
+    69,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dreamtex",
+   "name": "Velours-Spannbetttuch",
+   "packung": "ca. 90-100 x 200 cm",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    14,
+    45,
+    29,
+    56
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dreamtex",
+   "name": "Velours-Spannbetttuch",
+   "packung": "ca. 140-160 x 200 cm",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    14,
+    45,
+    29,
+    56
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dreamtex",
+   "name": "Velours-Spannbetttuch",
+   "packung": "ca. 180 x 200 cm",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    14,
+    45,
+    29,
+    56
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllieNor",
+   "name": "Schlaf-/Hausanzug in Velourskptik",
+   "packung": "Größen S/36/38 - XL (48/50)",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schlafanzug",
+   "bereich": [
+    13,
+    47,
+    35,
+    65
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ronley",
+   "name": "Schlaf-/Hausanzug für Herren",
+   "packung": "Größen M(48/50) - XXL (60/62)",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schlafanzug",
+   "bereich": [
+    75,
+    47,
+    98,
+    65
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ortho-Vital",
+   "name": "Komfort-Schlafkissen",
+   "packung": "ca. 40 x 80 cm",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kopfkissen",
+   "bereich": [
+    16,
+    71,
+    48,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Langarm-Nachthemd für Damen",
+   "packung": "",
+   "preis": 8.99,
+   "alt_preis": 24.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Nachthemd",
+   "bereich": [
+    72,
+    70,
+    98,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Hausschuhe für Damen und Herren",
+   "packung": "je Paar",
+   "preis": 12.99,
+   "alt_preis": 24.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hausschuhe",
+   "bereich": [
+    2,
+    84,
+    31,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Jersey Topper-Spannbetttuch",
+   "packung": "ca. 180 - 200 x 200 cm",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    52,
+    86,
+    79,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Jersey Boxspring-Spannbetttuch",
+   "packung": "ca. 180 - 200 x 200 cm",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    81,
+    86,
+    99,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/64a3fc76-0a08-4e90-8be4-29089b2c6fd5/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Premium Hochglanz WC-Sitz mit geräuschlosem Absenkautomatik",
+   "packung": "",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "WC-Sitz",
+   "bereich": [
+    3,
+    3,
+    42,
+    30
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Hochwertige Frottierwaren Rantum, Duschtuch",
+   "packung": "ca. 70 x 140 cm",
+   "preis": 5.99,
+   "alt_preis": 7.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Handtuch",
+   "bereich": [
+    58,
+    4,
+    92,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Jasminella",
+   "name": "Bademantel mit Schalkragen Mini Dots",
+   "packung": "Größen S/M–XXL",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bademantel",
+   "bereich": [
+    22,
+    30,
+    44,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Santini",
+   "name": "Weichschaum Badteppich-Set Glow in the Dark, 3-tlg.",
+   "packung": "3-tlg. Set",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badteppich",
+   "bereich": [
+    55,
+    30,
+    84,
+    47
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Klarsichtbox",
+   "packung": "je Ausführung",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsbox",
+   "bereich": [
+    3,
+    51,
+    33,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Santini",
+   "name": "Mikrofaser-Badteppich Margerite",
+   "packung": "ca. 50 x 80 cm",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badteppich",
+   "bereich": [
+    68,
+    52,
+    92,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Design-LED-Handbrause mit Anti-Kalk-Einsatz",
+   "packung": "",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Handbrause",
+   "bereich": [
+    10,
+    70,
+    32,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Design-Handbrause-Set mit Anti-Kalk-Einsatz",
+   "packung": "",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Handbrause",
+   "bereich": [
+    5,
+    85,
+    32,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Badezimmerzubehör Maritim, Aufbewahrungsdose mit Deckel",
+   "packung": "ca. Ø 10 cm",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badezimmerzubehör",
+   "bereich": [
+    41,
+    71,
+    52,
+    79
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Badezimmerzubehör Maritim, Haken selbstklebend",
+   "packung": "2er-Set",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badezimmerzubehör",
+   "bereich": [
+    60,
+    71,
+    70,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Badezimmerzubehör Maritim, Zahnputzbecher",
+   "packung": "ca. Ø 10 x 8 cm",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badezimmerzubehör",
+   "bereich": [
+    40,
+    80,
+    52,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Badezimmerzubehör Maritim, Seifenspender",
+   "packung": "ca. Ø 5 x 11 x 6 cm",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badezimmerzubehör",
+   "bereich": [
+    40,
+    89,
+    52,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Badezimmerzubehör Maritim, WC-Garnitur",
+   "packung": "ca. Ø 11 x 38 x 11 cm",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badezimmerzubehör",
+   "bereich": [
+    70,
+    80,
+    82,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Badezimmerzubehör Maritim, Seifenschale",
+   "packung": "ca. 14 x 10 cm",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Badezimmerzubehör",
+   "bereich": [
+    40,
+    96,
+    52,
+    99
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lifenaxx",
+   "name": "Ultraschallreiniger LX-058",
+   "packung": "",
+   "preis": 19.99,
+   "alt_preis": 39.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Ultraschallreiniger",
+   "bereich": [
+    69,
+    71,
+    97,
+    86
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d3c1bca2-eaa5-49c4-a1da-a4fc72bba141/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aktenordner DINA4 (5 cm und 8 cm dick)",
+   "packung": "Ordner 5 cm dick / Ordner 8 cm dick",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Ordner",
+   "bereich": [
+    10,
+    3,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aktenordner DINA4 Motivordner",
+   "packung": "je Motivordner",
+   "preis": 2.49,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Ordner",
+   "bereich": [
+    10,
+    3,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Business-Rucksack oder Laptoptasche",
+   "packung": "je Ausführung",
+   "preis": 19.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Laptoptasche",
+   "bereich": [
+    66,
+    3,
+    98,
+    49
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Klebe-Sortiment",
+   "packung": "je Artikel",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Klebeband",
+   "bereich": [
+    3,
+    30,
+    33,
+    44
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "XXL-Büro- und Schreibtischzubehör",
+   "packung": "je Ausführung",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schreibwaren",
+   "bereich": [
+    35,
+    30,
+    65,
+    45
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Genie",
+   "name": "Aktenvernichter 240 S",
+   "packung": "Papierkorb ca. 10 Liter (40 Blatt)",
+   "preis": 24.99,
+   "alt_preis": 29.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aktenvernichter",
+   "bereich": [
+    13,
+    53,
+    31,
+    70
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Genie",
+   "name": "Laminiergerät DINA4 LA 200",
+   "packung": "",
+   "preis": 17.99,
+   "alt_preis": 24.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Laminiergerät",
+   "bereich": [
+    38,
+    53,
+    65,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Genie",
+   "name": "Laminierfolien DINA4 50er",
+   "packung": "50er",
+   "preis": 4.99,
+   "alt_preis": 12.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Laminierfolien",
+   "bereich": [
+    67,
+    53,
+    99,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lifetex",
+   "name": "XXL-Designläufer",
+   "packung": "ca. 80 x 190 cm",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Läufer",
+   "bereich": [
+    2,
+    72,
+    47,
+    86
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Universal-Boxen mit Air-Control-System",
+   "packung": "4er-Set / 3er-Set",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsbox",
+   "bereich": [
+    51,
+    72,
+    98,
+    87
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Bücher (Land und Lecker)",
+   "packung": "viele verschiedene Titel",
+   "preis": 5.99,
+   "alt_preis": 22.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Buch",
+   "bereich": [
+    16,
+    88,
+    27,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Kinderbuch (Unser Babyalbum)",
+   "packung": "viele verschiedene Titel",
+   "preis": 5.99,
+   "alt_preis": 16.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kinderbuch",
+   "bereich": [
+    40,
+    88,
+    52,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ravensburger",
+   "name": "Mein erstes Fühlbuch: Meine Zoetiere",
+   "packung": "",
+   "preis": 5.99,
+   "alt_preis": 11.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kinderbuch",
+   "bereich": [
+    66,
+    88,
+    76,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Mein kunterbuntes Soundbuch: Gutenachtgeschichten",
+   "packung": "",
+   "preis": 5.99,
+   "alt_preis": 20.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kinderbuch",
+   "bereich": [
+    88,
+    88,
+    98,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0526f7d7-3f02-44a8-a0e3-ff27d187941d/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Teddy-Fleece-Schlaf-/Hausanzug",
+   "packung": "Größen S (36/38) - XL (48/50)",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Nachtwäsche",
+   "bereich": [
+    2,
+    5,
+    22,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schlaf-/Hausanzug supersoft",
+   "packung": "Größen S (36/38) - XL (48/50)",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Nachtwäsche",
+   "bereich": [
+    35,
+    5,
+    65,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lady",
+   "name": "Feinripp-Spenzer mit Spitze",
+   "packung": "2er-Pack",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Unterhemd",
+   "bereich": [
+    66,
+    5,
+    97,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Strick-Strumpfhose",
+   "packung": "Größen S (38/40) - XL (48/50)",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Strumpfhose",
+   "bereich": [
+    2,
+    33,
+    33,
+    53
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Thermo-Leggings/-Strumpfhose",
+   "packung": "Größen 36/38 - 48/48",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Leggings",
+   "bereich": [
+    35,
+    33,
+    65,
+    53
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aufbewahrungstasche Premium Mehrzweck Schutzhülle 501",
+   "packung": "ca. 50 x 40 x 20 cm",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungstasche",
+   "bereich": [
+    67,
+    39,
+    96,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aufbewahrung Mehrzweck Schutzhülle 2er-Set 351",
+   "packung": "2er-Set",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungstasche",
+   "bereich": [
+    79,
+    50,
+    97,
+    62
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Toptex",
+   "name": "Vollfrottee-Socken für Erwachsene",
+   "packung": "2 Paar",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Socken",
+   "bereich": [
+    2,
+    62,
+    34,
+    79
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Home-Slipper mit Norweger-Zopfmuster für Damen",
+   "packung": "",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hausschuhe",
+   "bereich": [
+    35,
+    60,
+    69,
+    77
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Soft-Socken für Damen und Herren",
+   "packung": "2 Paar",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Socken",
+   "bereich": [
+    71,
+    60,
+    97,
+    77
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Toptex",
+   "name": "Lammfell-Einlegesohlen für Damen und Herren",
+   "packung": "",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Einlegesohlen",
+   "bereich": [
+    2,
+    87,
+    34,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Chenille Home-Boots für Damen",
+   "packung": "",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hausschuhe",
+   "bereich": [
+    35,
+    81,
+    69,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Zugspitze",
+   "name": "Outdoor-Socken für Damen und Herren",
+   "packung": "3 Paar",
+   "preis": 5.99,
+   "alt_preis": 12.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Socken",
+   "bereich": [
+    71,
+    81,
+    97,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fa419fdc-bd1d-454f-bebb-6c2c0694723b/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "TOPTEX",
+   "name": "Sherpa-Fleecejacke für Damen",
+   "packung": "je Jacke",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bekleidung",
+   "bereich": [
+    3,
+    10,
+    28,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Bodyhose für Herren",
+   "packung": "je Bodyhose",
+   "preis": 9.99,
+   "alt_preis": 29.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bekleidung",
+   "bereich": [
+    66,
+    4,
+    92,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Samedisoft",
+   "name": "Komfortstiefel für Herren",
+   "packung": "je Paar",
+   "preis": 22.99,
+   "alt_preis": 44.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schuhe",
+   "bereich": [
+    26,
+    36,
+    50,
+    49
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Outdoorschuhe für Damen und Herren",
+   "packung": "je Paar",
+   "preis": 16.99,
+   "alt_preis": 39.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schuhe",
+   "bereich": [
+    56,
+    36,
+    97,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Erdnuss-Flips Classic",
+   "packung": "200 g",
+   "preis": 0.79,
+   "alt_preis": null,
+   "grundpreis": 3.95,
+   "gp_einheit": "kg",
+   "kategorie": "Chips",
+   "bereich": [
+    3,
+    60,
+    25,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Ripps",
+   "packung": "200 g",
+   "preis": 1.39,
+   "alt_preis": null,
+   "grundpreis": 6.95,
+   "gp_einheit": "kg",
+   "kategorie": "Chips",
+   "bereich": [
+    27,
+    60,
+    50,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Caffeciao",
+   "name": "Lösliche Kaffeesticks 2in1 / 3in1",
+   "packung": "140 g / 180 g",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kaffee",
+   "bereich": [
+    3,
+    76,
+    25,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Landfein",
+   "name": "Cremoso",
+   "packung": "400 g",
+   "preis": 1.39,
+   "alt_preis": null,
+   "grundpreis": 3.48,
+   "gp_einheit": "kg",
+   "kategorie": "Dessert",
+   "bereich": [
+    27,
+    76,
+    50,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Götterfrucht",
+   "name": "Clementinen",
+   "packung": "2 kg",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 2.0,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    75,
+    58,
+    95,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Hans Glück",
+   "name": "Orangen, Spanien, Sorte Navelina",
+   "packung": "7,5 kg",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": 1.33,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    52,
+    70,
+    68,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Große Äpfel zu Weihnachten",
+   "packung": "5 kg",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": 1.4,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    79,
+    70,
+    97,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/faf9c239-f3fd-43f3-9bf9-5c2d4a25277a/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sheba",
+   "name": "Katzennassnahrung Geflügel Variation Delikatesse in Gelee oder Selection in Sauce",
+   "packung": "40 x 85 g",
+   "preis": 15.99,
+   "alt_preis": null,
+   "grundpreis": 4.7,
+   "gp_einheit": "kg",
+   "kategorie": "Katzennassfutter",
+   "bereich": [
+    12,
+    7,
+    33,
+    18
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat Premium Gourmet",
+   "name": "Feine Filets mit Hühnchen, Makrele, Thunfisch oder Shrimps",
+   "packung": "3 x 85 g",
+   "preis": 1.99,
+   "alt_preis": 2.65,
+   "grundpreis": 7.8,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    52,
+    7,
+    62,
+    17
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat Premium Gourmet",
+   "name": "Feine Pasteten Land- oder Gemischte-Variationen",
+   "packung": "8 x 85 g",
+   "preis": 2.99,
+   "alt_preis": 3.95,
+   "grundpreis": 4.4,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    77,
+    7,
+    92,
+    17
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Katzennahrung verschiedene Sorten",
+   "packung": "100 g",
+   "preis": 0.29,
+   "alt_preis": 0.35,
+   "grundpreis": 2.9,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    12,
+    25,
+    32,
+    34
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gourmet",
+   "name": "Katzennahrung verschiedene Sorten, z.B. Rind & Ente",
+   "packung": "400 g",
+   "preis": 0.99,
+   "alt_preis": 1.49,
+   "grundpreis": 2.48,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    46,
+    25,
+    65,
+    34
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gourmet",
+   "name": "Snack Mini Filets aus Thunfisch oder Entenbrust oder Mini Sandwiches",
+   "packung": "180 g",
+   "preis": 1.99,
+   "alt_preis": 2.99,
+   "grundpreis": 11.06,
+   "gp_einheit": "kg",
+   "kategorie": "Katzensnack",
+   "bereich": [
+    76,
+    25,
+    94,
+    35
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mieze Katz",
+   "name": "Premium Katzenstreu Ultra klumpend mit Ocean Duft oder Babypuder Duft",
+   "packung": "6 l",
+   "preis": 3.49,
+   "alt_preis": 3.95,
+   "grundpreis": 0.58,
+   "gp_einheit": "l",
+   "kategorie": "Katzenstreu",
+   "bereich": [
+    29,
+    44,
+    45,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mieze Katz",
+   "name": "Knuspermahlzeit mit Rind, Huhn oder Fisch",
+   "packung": "2 kg",
+   "preis": 1.99,
+   "alt_preis": 2.29,
+   "grundpreis": 1.0,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    48,
+    44,
+    59,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Gefüllte Knusperkissen mit Käse, Lachs oder Anti-Hairball",
+   "packung": "150 g",
+   "preis": 0.75,
+   "alt_preis": 0.85,
+   "grundpreis": 5.0,
+   "gp_einheit": "kg",
+   "kategorie": "Katzensnack",
+   "bereich": [
+    75,
+    43,
+    92,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Roy",
+   "name": "Kau-Donuts mit Ente oder Huhn",
+   "packung": "1 Donut Größe L oder 2 Donuts Größe S, 100 g",
+   "preis": 2.19,
+   "alt_preis": 2.79,
+   "grundpreis": 21.9,
+   "gp_einheit": "kg",
+   "kategorie": "Hundesnack",
+   "bereich": [
+    12,
+    66,
+    29,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Roy",
+   "name": "Geräucherte Kaurollen mit Hühnerleber gefüllt und mit Ente oder Hühnchen umwickelt",
+   "packung": "200 g",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 12.45,
+   "gp_einheit": "kg",
+   "kategorie": "Hundesnack",
+   "bereich": [
+    46,
+    66,
+    63,
+    76
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Roy",
+   "name": "Fleisch-Sticks mit Rind, Wild oder Geflügel",
+   "packung": "16 Stück",
+   "preis": 1.49,
+   "alt_preis": 1.69,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Hundesnack",
+   "bereich": [
+    77,
+    66,
+    92,
+    76
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Little Friends",
+   "name": "Soldatenfliegenlarven im Eimer",
+   "packung": "500 g",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": 17.98,
+   "gp_einheit": "kg",
+   "kategorie": "Tierfutter",
+   "bereich": [
+    10,
+    83,
+    31,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gourmet",
+   "name": "Trockenfutter Pute & Huhn oder Geflügel & Lachs, getreidefreie Rezeptur",
+   "packung": "2 kg",
+   "preis": 4.39,
+   "alt_preis": 4.99,
+   "grundpreis": 2.2,
+   "gp_einheit": "kg",
+   "kategorie": "Hundefutter",
+   "bereich": [
+    42,
+    83,
+    59,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gourmet",
+   "name": "Hundennassnahrung mit Huhn & Reis, Rind oder Rind mit Schinken",
+   "packung": "800 g",
+   "preis": 1.99,
+   "alt_preis": 2.59,
+   "grundpreis": 2.49,
+   "gp_einheit": "kg",
+   "kategorie": "Hundefutter",
+   "bereich": [
+    77,
+    83,
+    92,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b4e8575e-8cc3-4556-a0ec-e2875acd2f62/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Günthart",
+   "name": "Glücksbringer aus Marzipan",
+   "packung": "30 g",
+   "preis": 1.79,
+   "alt_preis": 2.99,
+   "grundpreis": 59.67,
+   "gp_einheit": "kg",
+   "kategorie": "Marzipan",
+   "bereich": [
+    20,
+    22,
+    44,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Delicia",
+   "name": "Glückskekse",
+   "packung": "14 Stück",
+   "preis": 1.69,
+   "alt_preis": null,
+   "grundpreis": 20.12,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    69,
+    17,
+    87,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Kuemmerling",
+   "name": "Kräuterlikör",
+   "packung": "25x0,02 l",
+   "preis": 8.99,
+   "alt_preis": 12.99,
+   "grundpreis": 17.98,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    5,
+    45,
+    33,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Riegelein",
+   "name": "Glücksschwein und Schornsteinfeger",
+   "packung": "30 g",
+   "preis": 0.99,
+   "alt_preis": 1.69,
+   "grundpreis": 33.0,
+   "gp_einheit": "kg",
+   "kategorie": "Schokolade",
+   "bereich": [
+    33,
+    46,
+    66,
+    61
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mikado",
+   "name": "Maxi Pack Vollmilch",
+   "packung": "4x75 g",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 13.3,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    70,
+    46,
+    93,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Intermezzo",
+   "packung": "165 g bzw. 190 g",
+   "preis": 1.79,
+   "alt_preis": 2.39,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pizza",
+   "bereich": [
+    21,
+    67,
+    49,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ferdi Fuchs",
+   "name": "Mini Würstchen",
+   "packung": "500 g",
+   "preis": 4.99,
+   "alt_preis": 6.99,
+   "grundpreis": 9.98,
+   "gp_einheit": "kg",
+   "kategorie": "Würstchen",
+   "bereich": [
+    45,
+    63,
+    66,
+    76
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Heinz",
+   "name": "Feinkost Sauce",
+   "packung": "220 ml",
+   "preis": 1.49,
+   "alt_preis": 2.29,
+   "grundpreis": 6.77,
+   "gp_einheit": "l",
+   "kategorie": "Sauce",
+   "bereich": [
+    74,
+    63,
+    94,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sour Patch Kids",
+   "name": "Saure Fruchtgummis",
+   "packung": "160 g",
+   "preis": 1.79,
+   "alt_preis": 2.49,
+   "grundpreis": 11.19,
+   "gp_einheit": "kg",
+   "kategorie": "Fruchtgummi",
+   "bereich": [
+    15,
+    87,
+    34,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Power 5 WC Steine",
+   "packung": "3x48 g bzw. 3x50 g",
+   "preis": 3.33,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "WC-Steine",
+   "bereich": [
+    50,
+    86,
+    63,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bonduelle",
+   "name": "Champignons",
+   "packung": "3x195 g",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 11.57,
+   "gp_einheit": "kg",
+   "kategorie": "Champignons",
+   "bereich": [
+    80,
+    84,
+    94,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/98bc40a9-2b3a-4ab9-8f65-49097bd95d9a/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Rougette",
+   "name": "Ofenkäse Garten-Kräuter, Cremig-Mild oder Fein-Würzig",
+   "packung": "320-g-Packung",
+   "preis": 3.99,
+   "alt_preis": 5.99,
+   "grundpreis": 12.47,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    18,
+    25,
+    35,
+    44
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Chicken Nuggets XXL",
+   "packung": "1 kg",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": 6.99,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    42,
+    27,
+    65,
+    44
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Biedermeierstrauß \"Weihnachten\"",
+   "packung": "Biedermeierstrauß",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Blumen",
+   "bereich": [
+    64,
+    17,
+    98,
+    47
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Classic",
+   "name": "Toilettenpapier 3-lagig, Mega Pack",
+   "packung": "50 Rollen (je 50x120 Blatt)",
+   "preis": 7.99,
+   "alt_preis": 9.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Toilettenpapier",
+   "bereich": [
+    7,
+    50,
+    26,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schweine Nussbraten, ohne Knochen, zum Braten",
+   "packung": "ca. 1,5 kg",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": 6.99,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    6,
+    72,
+    35,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Hähnchen Ministeaks, natur, aus dem Brustfilet geschnitten",
+   "packung": "800 g",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": 8.74,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    36,
+    72,
+    67,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Geflügel Nuggets mit Dip, in Cornflakes- oder Backteig-Panade",
+   "packung": "700 g",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": 8.56,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    68,
+    72,
+    96,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8d81af14-1842-4fba-96f5-dc5f6b3e81ca/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "NORMA connect",
+   "name": "Jahrespaket S (60 GB, Allnet + SMS Flat)",
+   "packung": "365 Tage Laufzeit, 60 GB",
+   "preis": 69.95,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mobilfunktarif",
+   "bereich": [
+    49,
+    32,
+    62,
+    45
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/4430bdac-5555-44ac-969e-9435b5590227/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "NORMA connect",
+   "name": "Jahrespaket M (250 GB, Allnet + SMS Flat)",
+   "packung": "365 Tage Laufzeit, 250 GB",
+   "preis": 99.95,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mobilfunktarif",
+   "bereich": [
+    57,
+    33,
+    69,
+    45
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/4430bdac-5555-44ac-969e-9435b5590227/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "Villa Gusto",
+   "name": "Spaghetti aus Hartweizengrieß",
+   "packung": "je 500 g",
+   "preis": 0.59,
+   "alt_preis": 0.69,
+   "grundpreis": 1.18,
+   "gp_einheit": "kg",
+   "kategorie": "Nudeln",
+   "bereich": [
+    17,
+    36,
+    32,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/db198002-17bc-48ed-a0c9-7894560b64a8/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "Villa Gusto",
+   "name": "Penne/Fusilli/Makkaroni aus Hartweizengrieß",
+   "packung": "je 500 g",
+   "preis": 0.59,
+   "alt_preis": 0.69,
+   "grundpreis": 1.18,
+   "gp_einheit": "kg",
+   "kategorie": "Nudeln",
+   "bereich": [
+    35,
+    42,
+    64,
+    59
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/db198002-17bc-48ed-a0c9-7894560b64a8/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "Belluccino",
+   "name": "Olivenöl extra nativ",
+   "packung": "je 750 ml",
+   "preis": 5.49,
+   "alt_preis": 5.99,
+   "grundpreis": 7.32,
+   "gp_einheit": "l",
+   "kategorie": "Olivenöl",
+   "bereich": [
+    85,
+    32,
+    94,
+    89
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/db198002-17bc-48ed-a0c9-7894560b64a8/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cook!",
+   "name": "Tafel Meerrettich scharf",
+   "packung": "je 190 g",
+   "preis": 0.99,
+   "alt_preis": 1.29,
+   "grundpreis": 5.21,
+   "gp_einheit": "kg",
+   "kategorie": "Meerrettich",
+   "bereich": [
+    6,
+    67,
+    28,
+    86
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/db198002-17bc-48ed-a0c9-7894560b64a8/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cook!",
+   "name": "Sahne Meerrettich mild",
+   "packung": "je 185 g",
+   "preis": 0.99,
+   "alt_preis": 1.29,
+   "grundpreis": 5.35,
+   "gp_einheit": "kg",
+   "kategorie": "Meerrettich",
+   "bereich": [
+    35,
+    67,
+    61,
+    86
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/db198002-17bc-48ed-a0c9-7894560b64a8/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bio Sonne",
+   "name": "Bio-Olivenöl extra nativ",
+   "packung": "je 750 ml",
+   "preis": 6.45,
+   "alt_preis": 6.95,
+   "grundpreis": 8.6,
+   "gp_einheit": "l",
+   "kategorie": "Olivenöl",
+   "bereich": [
+    85,
+    63,
+    94,
+    89
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/db198002-17bc-48ed-a0c9-7894560b64a8/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "Landfein",
+   "name": "Deutsche Markenbutter mildgesäuert",
+   "packung": "je 250 g",
+   "preis": 0.99,
+   "alt_preis": 1.15,
+   "grundpreis": 3.96,
+   "gp_einheit": "kg",
+   "kategorie": "Butter",
+   "bereich": [
+    30,
+    31,
+    77,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6adc2f49-3799-419e-b7bc-7a13a2686f54/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "Landfein",
+   "name": "Die Streichbare gesalzen oder ungesalzen",
+   "packung": "je 250 g",
+   "preis": 0.99,
+   "alt_preis": 1.15,
+   "grundpreis": 3.96,
+   "gp_einheit": "kg",
+   "kategorie": "Streichfett",
+   "bereich": [
+    9,
+    68,
+    93,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6adc2f49-3799-419e-b7bc-7a13a2686f54/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Premium Katzennahrung",
+   "packung": "je 100 g",
+   "preis": 0.35,
+   "alt_preis": 0.45,
+   "grundpreis": 3.5,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    3,
+    42,
+    25,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Feine Mahlzeiten",
+   "packung": "12x100 g",
+   "preis": 2.35,
+   "alt_preis": 2.55,
+   "grundpreis": 1.96,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    28,
+    42,
+    48,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Zarte Stücke in Gelee",
+   "packung": "je 415 g",
+   "preis": 0.89,
+   "alt_preis": 0.99,
+   "grundpreis": 2.14,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    54,
+    41,
+    68,
+    57
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Trockenfutter Premium Gourmet",
+   "packung": "800 g",
+   "preis": 1.79,
+   "alt_preis": 1.89,
+   "grundpreis": 2.24,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    77,
+    42,
+    95,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cat",
+   "name": "Gefüllte Knusperkissen",
+   "packung": "je 150 g",
+   "preis": 0.85,
+   "alt_preis": 0.89,
+   "grundpreis": 5.67,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    3,
+    70,
+    24,
+    84
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dog",
+   "name": "Saftige Stückchen in Sauce",
+   "packung": "versch. Sorten je 1,24 kg",
+   "preis": 1.39,
+   "alt_preis": 1.49,
+   "grundpreis": 1.12,
+   "gp_einheit": "kg",
+   "kategorie": "Hundefutter",
+   "bereich": [
+    34,
+    71,
+    47,
+    84
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Roy",
+   "name": "Feine Pastete",
+   "packung": "versch. Sorten je 150 g",
+   "preis": 0.35,
+   "alt_preis": 0.45,
+   "grundpreis": 2.33,
+   "gp_einheit": "kg",
+   "kategorie": "Hundefutter",
+   "bereich": [
+    51,
+    67,
+    73,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Roy",
+   "name": "Fleisch-Sticks",
+   "packung": "16 x 11 g oder 28 x 4 g",
+   "preis": 1.69,
+   "alt_preis": 1.79,
+   "grundpreis": 9.6,
+   "gp_einheit": "kg",
+   "kategorie": "Hundefutter",
+   "bereich": [
+    85,
+    66,
+    97,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/9df7368d-b848-468f-a960-19d973f8986c/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "taste to go",
+   "name": "Sandwiches",
+   "packung": "versch. Sorten je 170/185 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 10.53,
+   "gp_einheit": "kg",
+   "kategorie": "Sandwich",
+   "bereich": [
+    5,
+    30,
+    30,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "taste to go",
+   "name": "Pasta & Salat mit Dressing",
+   "packung": "versch. Sorten je 350 g",
+   "preis": 2.79,
+   "alt_preis": 2.99,
+   "grundpreis": 7.97,
+   "gp_einheit": "kg",
+   "kategorie": "Salat",
+   "bereich": [
+    42,
+    30,
+    62,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "taste to go",
+   "name": "Frischer Salat mit Dressing",
+   "packung": "versch. Sorten je 300 g",
+   "preis": 2.29,
+   "alt_preis": 2.49,
+   "grundpreis": 7.63,
+   "gp_einheit": "kg",
+   "kategorie": "Salat",
+   "bereich": [
+    67,
+    30,
+    90,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mutters Beste",
+   "name": "Eierspätzle",
+   "packung": "je 500 g",
+   "preis": 1.69,
+   "alt_preis": 1.89,
+   "grundpreis": 3.38,
+   "gp_einheit": "kg",
+   "kategorie": "Teigwaren",
+   "bereich": [
+    14,
+    51,
+    31,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mutters Beste",
+   "name": "Schupfnudeln",
+   "packung": "je 500 g",
+   "preis": 1.69,
+   "alt_preis": 1.89,
+   "grundpreis": 3.38,
+   "gp_einheit": "kg",
+   "kategorie": "Teigwaren",
+   "bereich": [
+    45,
+    51,
+    61,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "Excellent",
+   "name": "Delikatess-Fleischsalat mit Gurke",
+   "packung": "je 400 g",
+   "preis": 1.49,
+   "alt_preis": 1.65,
+   "grundpreis": 3.73,
+   "gp_einheit": "kg",
+   "kategorie": "Fleischsalat",
+   "bereich": [
+    77,
+    52,
+    96,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "taste to go",
+   "name": "Wraps Sweet Chili Chicken, Chicken Kebab Art oder Schinken Käse",
+   "packung": "je 190 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 9.42,
+   "gp_einheit": "kg",
+   "kategorie": "Wrap",
+   "bereich": [
+    16,
+    73,
+    31,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "Villa Gusto",
+   "name": "Tortelloni",
+   "packung": "versch. Sorten je 500 g",
+   "preis": 2.11,
+   "alt_preis": 2.29,
+   "grundpreis": 4.22,
+   "gp_einheit": "kg",
+   "kategorie": "Teigwaren",
+   "bereich": [
+    45,
+    73,
+    61,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "Landfein",
+   "name": "Fruchtquark Vanille, Kirsche oder Erdbeere",
+   "packung": "je 500 g",
+   "preis": 1.49,
+   "alt_preis": 1.59,
+   "grundpreis": 2.98,
+   "gp_einheit": "kg",
+   "kategorie": "Quark",
+   "bereich": [
+    79,
+    72,
+    97,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/5cca9111-dd1d-43f0-b619-909760600828/zoomlarge_page_18.jpg?impolicy=large"
+  }
+ ]
+}
