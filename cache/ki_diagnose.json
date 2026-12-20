@@ -72,7 +72,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 1,
-   "score": 0.02684,
+   "score": 0.01746,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 31,
-   "score": 0.00475,
+   "score": 0.00301,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -110,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 27,
-   "score": 0.03754,
+   "score": 0.02354,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -129,7 +129,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 30,
-   "score": 0.00612,
+   "score": 0,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -186,25 +186,6 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 24,
-   "score": 2e-05,
-   "contentBadges": "list",
-   "externalTracking": "dict"
-  },
-  "1e82ba2d-0978-4696-8706-6904b393bee9": {
-   "title": "Mehr fürs Geld",
-   "type": "BROCHURE",
-   "id": 2501363489,
-   "contentId": "1e82ba2d-0978-4696-8706-6904b393bee9",
-   "publishedFrom": "2026-12-11T23:00:00.000+0000",
-   "publishedUntil": "2026-12-19T22:00:00.000+0000",
-   "validFrom": "2026-12-13T23:00:00.000+0000",
-   "validUntil": "2026-12-19T22:00:00.000+0000",
-   "hideValidityDate": false,
-   "adFormat": "ad_format__brochure_card_cover",
-   "adPlacement": "ad_placement__seo_brochure_box",
-   "pages": "list",
-   "publisher": "dict",
-   "pageCount": 30,
    "score": 2e-05,
    "contentBadges": "list",
    "externalTracking": "dict"
