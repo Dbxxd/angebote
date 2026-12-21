@@ -57,22 +57,22 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   },
-  "a4098f05-ebad-4624-b9d8-d93098329873": {
-   "title": "Start cosy, stay happy",
-   "type": "DYNAMIC",
-   "id": 2501369222,
-   "contentId": "a4098f05-ebad-4624-b9d8-d93098329873",
-   "publishedFrom": "2026-12-19T23:00:00.000+0000",
-   "publishedUntil": "2026-12-26T22:00:00.000+0000",
-   "validFrom": "2026-12-21T22:00:00.000+0000",
-   "validUntil": "2026-12-26T22:00:00.000+0000",
+  "910fbebc-2640-4e86-a1ab-8db589413131": {
+   "title": "Wenn Lebensmittel, dann K+K",
+   "type": "BROCHURE",
+   "id": 2501373223,
+   "contentId": "910fbebc-2640-4e86-a1ab-8db589413131",
+   "publishedFrom": "2026-12-21T08:00:00.000+0000",
+   "publishedUntil": "2026-12-24T13:00:00.000+0000",
+   "validFrom": "2026-12-20T23:00:00.000+0000",
+   "validUntil": "2026-12-24T13:00:00.000+0000",
    "hideValidityDate": false,
    "adFormat": "ad_format__brochure_card_cover",
    "adPlacement": "ad_placement__seo_brochure_box",
    "pages": "list",
    "publisher": "dict",
-   "pageCount": 1,
-   "score": 0.01252,
+   "pageCount": 12,
+   "score": 2e-05,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 31,
-   "score": 0.00418,
+   "score": 0.00165,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -110,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 27,
-   "score": 0.0325,
+   "score": 0.00844,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -209,5 +209,36 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
+ },
+ "K+K 910fbebc-2640-4e86-a1ab-8db589413131": {
+  "titel": "Wenn Lebensmittel, dann K+K",
+  "seiten_api": 12,
+  "bilder": 12,
+  "bildgroessen": [
+   "1600x1600",
+   "2800x2800",
+   "75x96",
+   "768x1024"
+  ],
+  "seitenschluessel": [
+   "images",
+   "linkOuts",
+   "number",
+   "offers"
+  ],
+  "je_seite": [
+   20,
+   16,
+   18,
+   10,
+   13,
+   17,
+   16,
+   13,
+   15,
+   12,
+   12,
+   12
+  ]
  }
 }
