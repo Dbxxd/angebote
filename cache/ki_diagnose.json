@@ -91,7 +91,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 31,
-   "score": 0.00165,
+   "score": 0.00379,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -110,7 +110,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 27,
-   "score": 0.00844,
+   "score": 0.02851,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -209,36 +209,5 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
- },
- "K+K 910fbebc-2640-4e86-a1ab-8db589413131": {
-  "titel": "Wenn Lebensmittel, dann K+K",
-  "seiten_api": 12,
-  "bilder": 12,
-  "bildgroessen": [
-   "1600x1600",
-   "2800x2800",
-   "75x96",
-   "768x1024"
-  ],
-  "seitenschluessel": [
-   "images",
-   "linkOuts",
-   "number",
-   "offers"
-  ],
-  "je_seite": [
-   20,
-   16,
-   18,
-   10,
-   13,
-   17,
-   16,
-   13,
-   15,
-   12,
-   12,
-   12
-  ]
  }
 }
