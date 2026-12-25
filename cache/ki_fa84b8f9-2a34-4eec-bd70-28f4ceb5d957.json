@@ -1,0 +1,5768 @@
+{
+ "version": 2,
+ "markt": "Norma",
+ "prospekt": {
+  "id": "fa84b8f9-2a34-4eec-bd70-28f4ceb5d957",
+  "titel": "Mehr fürs Geld",
+  "von": "2026-12-28",
+  "bis": "2027-01-02"
+ },
+ "modell": "claude-haiku-5-5",
+ "angebote": [
+  {
+   "marke": "Sierra",
+   "name": "Tequila Blanco",
+   "packung": "0,7 l",
+   "preis": 10.99,
+   "alt_preis": 14.99,
+   "grundpreis": 15.7,
+   "gp_einheit": "l",
+   "kategorie": "Spirituosen",
+   "bereich": [
+    28,
+    14,
+    48,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Hallerövder",
+   "name": "Pils Doppelkasten",
+   "packung": "je 2x20x0,5 l",
+   "preis": 16.0,
+   "alt_preis": null,
+   "grundpreis": 0.8,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    65,
+    14,
+    90,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "funny-frisch",
+   "name": "Goldfischli",
+   "packung": "100 g",
+   "preis": 1.11,
+   "alt_preis": 1.49,
+   "grundpreis": 11.1,
+   "gp_einheit": "kg",
+   "kategorie": "Snacks",
+   "bereich": [
+    12,
+    47,
+    33,
+    70
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "HARIBO",
+   "name": "Fruchtgummi",
+   "packung": "150 g",
+   "preis": 0.89,
+   "alt_preis": 1.19,
+   "grundpreis": 5.93,
+   "gp_einheit": "kg",
+   "kategorie": "Fruchtgummi",
+   "bereich": [
+    46,
+    52,
+    65,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Volvic",
+   "name": "Naturelle",
+   "packung": "1,5 l",
+   "preis": 0.69,
+   "alt_preis": 1.35,
+   "grundpreis": 0.46,
+   "gp_einheit": "l",
+   "kategorie": "Mineralwasser",
+   "bereich": [
+    89,
+    48,
+    100,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schweine-Gulasch",
+   "packung": "800 g",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": 6.24,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    2,
+    72,
+    33,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Hähnchen-Fondueﬂeisch",
+   "packung": "800 g",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": 9.99,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    35,
+    72,
+    66,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "POM-BÄR",
+   "name": "Sour Cream Style, Ketchup Style oder Original",
+   "packung": "je 75 g",
+   "preis": 1.11,
+   "alt_preis": 1.79,
+   "grundpreis": 14.8,
+   "gp_einheit": "kg",
+   "kategorie": "Snacks",
+   "bereich": [
+    78,
+    71,
+    100,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3b1a0699-eb4f-4756-bc4c-390da044f65a/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Silvesterprimel",
+   "packung": "im 10,5-cm-Kulturtopf",
+   "preis": 1.19,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    1,
+    8,
+    24,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Glücksklee",
+   "packung": "inkl. 9-cm-Kulturtopf",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    26,
+    8,
+    49,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Blühender Neujahrsgruß",
+   "packung": "inkl. 6-cm-Kulturtopf",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    51,
+    8,
+    74,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Silvester-Glückswürfel",
+   "packung": "inkl. 6-cm-Kulturtopf",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pflanze",
+   "bereich": [
+    76,
+    8,
+    99,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "XOX",
+   "name": "Erdnuss Flips",
+   "packung": "200 g",
+   "preis": 0.99,
+   "alt_preis": 1.49,
+   "grundpreis": 4.95,
+   "gp_einheit": "kg",
+   "kategorie": "Knabbergebäck",
+   "bereich": [
+    17,
+    28,
+    33,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Larsen",
+   "name": "Fischcreme XXL",
+   "packung": "140 g / 150 g",
+   "preis": 1.99,
+   "alt_preis": 2.79,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fischcreme",
+   "bereich": [
+    49,
+    28,
+    65,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Harry",
+   "name": "Dinkel Krüstchen",
+   "packung": "6 Stück, 480 g",
+   "preis": 1.99,
+   "alt_preis": 2.39,
+   "grundpreis": 4.15,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    73,
+    28,
+    98,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mini Lieblinge",
+   "name": "Lachs, geräuchert und in Scheiben geschnitten",
+   "packung": "100 g",
+   "preis": 3.29,
+   "alt_preis": 4.19,
+   "grundpreis": 32.9,
+   "gp_einheit": "kg",
+   "kategorie": "Fisch",
+   "bereich": [
+    17,
+    45,
+    33,
+    56
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "TUC",
+   "name": "Bake Rolls Meersalz, Tomate & Olive oder Knoblauch",
+   "packung": "150 g",
+   "preis": 1.49,
+   "alt_preis": 1.99,
+   "grundpreis": 9.93,
+   "gp_einheit": "kg",
+   "kategorie": "Salzgebäck",
+   "bereich": [
+    48,
+    44,
+    65,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Le Coq",
+   "name": "Cocktail Mojito Classic, Blue Lagoon, Pina Colada oder Sex on the Beach",
+   "packung": "0,33 l",
+   "preis": 1.99,
+   "alt_preis": 2.29,
+   "grundpreis": 6.03,
+   "gp_einheit": "l",
+   "kategorie": "Mixgetränk",
+   "bereich": [
+    84,
+    44,
+    98,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ardilla",
+   "name": "Walnuss Kerne XXL, naturbelassen",
+   "packung": "400 g",
+   "preis": 4.44,
+   "alt_preis": null,
+   "grundpreis": 11.1,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    20,
+    68,
+    33,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ardilla",
+   "name": "Jumbo Erdnüsse XXL, in der Schale",
+   "packung": "750 g",
+   "preis": 3.49,
+   "alt_preis": null,
+   "grundpreis": 4.65,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    52,
+    67,
+    65,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ardilla",
+   "name": "Cashew Kerne XXL, naturbelassen",
+   "packung": "400 g",
+   "preis": 4.39,
+   "alt_preis": null,
+   "grundpreis": 10.98,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    82,
+    68,
+    97,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ardilla",
+   "name": "Paranusskerne, naturbelassen",
+   "packung": "200 g",
+   "preis": 3.59,
+   "alt_preis": 4.29,
+   "grundpreis": 17.95,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    5,
+    85,
+    18,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Cashew-Erdnuss-Mix, Honig & Salz oder Hot Chili",
+   "packung": "200 g",
+   "preis": 1.69,
+   "alt_preis": null,
+   "grundpreis": 8.45,
+   "gp_einheit": "kg",
+   "kategorie": "Nussmix",
+   "bereich": [
+    48,
+    84,
+    61,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Maryland",
+   "name": "Studentenfutter XXL Klassik",
+   "packung": "450 g",
+   "preis": 3.99,
+   "alt_preis": 4.95,
+   "grundpreis": 8.87,
+   "gp_einheit": "kg",
+   "kategorie": "Studentenfutter",
+   "bereich": [
+    82,
+    86,
+    98,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a4f012a4-7f04-4f0c-bf25-e9d1cbcaa665/zoomlarge_page_1.jpg?impolicy=large"
+  },
+  {
+   "marke": "Promez",
+   "name": "Mici",
+   "packung": "900 g",
+   "preis": 7.99,
+   "alt_preis": 9.99,
+   "grundpreis": 8.88,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    18,
+    8,
+    35,
+    23
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Morliny",
+   "name": "Schlesische Wurst",
+   "packung": "8 Stück, je 735 g",
+   "preis": 5.49,
+   "alt_preis": 6.79,
+   "grundpreis": 7.47,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    67,
+    9,
+    98,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bazar",
+   "name": "Burek",
+   "packung": "400 g",
+   "preis": 1.99,
+   "alt_preis": 3.99,
+   "grundpreis": 4.98,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    14,
+    26,
+    33,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Balcerzak",
+   "name": "Polnische Wurstspezialität",
+   "packung": "250 g",
+   "preis": 3.49,
+   "alt_preis": 4.49,
+   "grundpreis": 13.96,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    43,
+    25,
+    65,
+    41
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Savarro",
+   "name": "Universal Würzmischung mit Gemüse",
+   "packung": "1 kg",
+   "preis": 2.49,
+   "alt_preis": 2.79,
+   "grundpreis": 2.49,
+   "gp_einheit": "kg",
+   "kategorie": "Gewürz",
+   "bereich": [
+    82,
+    25,
+    98,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Krakus",
+   "name": "Frühstücks-/Eisbeinfleisch",
+   "packung": "300 g",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 8.3,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    10,
+    44,
+    32,
+    55
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Balcerzak",
+   "name": "Krakauer Schinkenwurst",
+   "packung": "450 g",
+   "preis": 3.99,
+   "alt_preis": 4.99,
+   "grundpreis": 8.87,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    43,
+    43,
+    67,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dovgan",
+   "name": "Oma's Waffelschnitten",
+   "packung": "220 g",
+   "preis": 2.39,
+   "alt_preis": 2.99,
+   "grundpreis": 10.86,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    68,
+    46,
+    98,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dovgan",
+   "name": "Oma's Waffelschnitten (NORMA Plus)",
+   "packung": "220 g",
+   "preis": 1.99,
+   "alt_preis": 2.39,
+   "grundpreis": 9.05,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    68,
+    46,
+    98,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Balcerzak",
+   "name": "Krakauer XXL",
+   "packung": "420 g",
+   "preis": 4.59,
+   "alt_preis": 5.59,
+   "grundpreis": 10.93,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    6,
+    66,
+    20,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sopko",
+   "name": "Ajvar",
+   "packung": "350 g",
+   "preis": 1.89,
+   "alt_preis": 2.59,
+   "grundpreis": 5.4,
+   "gp_einheit": "kg",
+   "kategorie": "Soße",
+   "bereich": [
+    48,
+    66,
+    62,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Najami",
+   "name": "Schaumkonfekt Himbeere oder Pistazie",
+   "packung": "380 g",
+   "preis": 3.69,
+   "alt_preis": 4.99,
+   "grundpreis": 9.71,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    75,
+    67,
+    97,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Najami",
+   "name": "Schaumkonfekt Himbeere oder Pistazie (NORMA Plus)",
+   "packung": "380 g",
+   "preis": 2.99,
+   "alt_preis": 3.69,
+   "grundpreis": 7.87,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    75,
+    67,
+    97,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Miltonas",
+   "name": "Pilz-Bande",
+   "packung": "150 g",
+   "preis": 1.49,
+   "alt_preis": 1.89,
+   "grundpreis": 9.93,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    5,
+    85,
+    33,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Käsewaffeln",
+   "packung": "100 g",
+   "preis": 1.39,
+   "alt_preis": 1.99,
+   "grundpreis": 13.9,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    46,
+    83,
+    57,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dovgan",
+   "name": "Zefir-Dessert „Süße Wolke“",
+   "packung": "240 g",
+   "preis": 1.69,
+   "alt_preis": 1.99,
+   "grundpreis": 7.04,
+   "gp_einheit": "kg",
+   "kategorie": "Dessert",
+   "bereich": [
+    82,
+    82,
+    98,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7d485546-01aa-4590-ab6c-6a9c3c178ed6/zoomlarge_page_2.jpg?impolicy=large"
+  },
+  {
+   "marke": "Maggi",
+   "name": "5-Minuten Terrine XL",
+   "packung": "je 71–87 g",
+   "preis": 1.19,
+   "alt_preis": 1.79,
+   "grundpreis": 16.76,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    15,
+    6,
+    38,
+    22
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Escal",
+   "name": "Garnelen-Pfanne",
+   "packung": "250 g",
+   "preis": 3.99,
+   "alt_preis": 4.99,
+   "grundpreis": 15.96,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    52,
+    4,
+    76,
+    17
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Donuts Pinky",
+   "packung": "6 Stück, je 318 g",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 9.4,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    5,
+    29,
+    29,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Stockmeyer",
+   "name": "Streich-Genuss XXL",
+   "packung": "350 g / 400 g",
+   "preis": 2.99,
+   "alt_preis": 3.79,
+   "grundpreis": 8.54,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    39,
+    26,
+    63,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "multiTEC",
+   "name": "Backpapier",
+   "packung": "50 Stück / 30 Stück",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Backzubehör",
+   "bereich": [
+    67,
+    27,
+    97,
+    41
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Potato Master",
+   "name": "Pommes Frites",
+   "packung": "1 kg",
+   "preis": 1.29,
+   "alt_preis": 1.59,
+   "grundpreis": 1.59,
+   "gp_einheit": "kg",
+   "kategorie": "Kartoffelerzeugnis",
+   "bereich": [
+    17,
+    44,
+    33,
+    59
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Knorr",
+   "name": "Delikatess Brühe",
+   "packung": "296 g",
+   "preis": 2.49,
+   "alt_preis": 3.69,
+   "grundpreis": 0.16,
+   "gp_einheit": "l",
+   "kategorie": "Suppe",
+   "bereich": [
+    44,
+    46,
+    59,
+    59
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Maggi",
+   "name": "Wirtshaus Käse-Spätzle mit Röstzwiebeln",
+   "packung": "119 g / 168 g",
+   "preis": 1.19,
+   "alt_preis": 1.79,
+   "grundpreis": 10.0,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    80,
+    43,
+    98,
+    56
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Potato Master",
+   "name": "Wellen Pommes",
+   "packung": "1 kg",
+   "preis": 1.29,
+   "alt_preis": 1.59,
+   "grundpreis": 1.59,
+   "gp_einheit": "kg",
+   "kategorie": "Kartoffelerzeugnis",
+   "bereich": [
+    18,
+    67,
+    35,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Vielfältiger Eintopf",
+   "packung": "800 g",
+   "preis": 2.49,
+   "alt_preis": null,
+   "grundpreis": 3.11,
+   "gp_einheit": "kg",
+   "kategorie": "Eintopf",
+   "bereich": [
+    36,
+    67,
+    64,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "La Muralda",
+   "name": "Kabeljau Loins",
+   "packung": "2x100 g",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 19.95,
+   "gp_einheit": "kg",
+   "kategorie": "Fisch",
+   "bereich": [
+    70,
+    68,
+    95,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "12 Chicken Nuggets",
+   "packung": "300 g",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 6.63,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    21,
+    85,
+    35,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Deftiges Gericht Schweinebraten",
+   "packung": "480 g",
+   "preis": 2.69,
+   "alt_preis": null,
+   "grundpreis": 5.6,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    44,
+    89,
+    61,
+    99
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Bolenton",
+   "name": "Rohwurst Aufschnitt",
+   "packung": "80 g",
+   "preis": 1.11,
+   "alt_preis": 1.49,
+   "grundpreis": 13.88,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    81,
+    85,
+    99,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/fbe3a6d9-65f3-43d7-847b-08d6a9002848/zoomlarge_page_3.jpg?impolicy=large"
+  },
+  {
+   "marke": "Goldschmaus",
+   "name": "Curry-Bockwurst",
+   "packung": "375 g",
+   "preis": 2.49,
+   "alt_preis": 3.49,
+   "grundpreis": 6.64,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    48,
+    7,
+    60,
+    18
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "MOSER",
+   "name": "Südtiroler Speck Duo-Pack",
+   "packung": "2 x 90 g",
+   "preis": 3.49,
+   "alt_preis": 4.19,
+   "grundpreis": 19.39,
+   "gp_einheit": "kg",
+   "kategorie": "Speck",
+   "bereich": [
+    77,
+    5,
+    99,
+    19
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "MOSER",
+   "name": "Südtiroler Speck",
+   "packung": "ca. 750 g",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": 11.99,
+   "gp_einheit": "kg",
+   "kategorie": "Speck",
+   "bereich": [
+    3,
+    26,
+    19,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Airfryer Backmischung (Churre Bites / Quarkbällchen)",
+   "packung": "300 g bzw. 420 g",
+   "preis": 2.49,
+   "alt_preis": 3.79,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Backmischung",
+   "bereich": [
+    50,
+    27,
+    64,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Cremisée",
+   "name": "Back-Camembert mit Preiselbeer Dip",
+   "packung": "350 g",
+   "preis": 2.29,
+   "alt_preis": 2.99,
+   "grundpreis": 6.54,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    81,
+    28,
+    98,
+    38
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Oase der Gewürze",
+   "name": "Kräutermischung / Suppengewürz",
+   "packung": "80 g, 85 g bzw. 50 g",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gewürz",
+   "bereich": [
+    5,
+    45,
+    24,
+    57
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Popp",
+   "name": "Feinster Fleischsalat mit oder ohne Gurke",
+   "packung": "400 g",
+   "preis": 2.39,
+   "alt_preis": 3.19,
+   "grundpreis": 5.98,
+   "gp_einheit": "kg",
+   "kategorie": "Fleischsalat",
+   "bereich": [
+    44,
+    43,
+    67,
+    55
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "my smile",
+   "name": "Bauernsalami geräuchert",
+   "packung": "150 g",
+   "preis": 0.99,
+   "alt_preis": 1.19,
+   "grundpreis": 6.6,
+   "gp_einheit": "kg",
+   "kategorie": "Salami",
+   "bereich": [
+    84,
+    42,
+    98,
+    57
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Abbelen",
+   "name": "Premium Frikadellen mit Emmentaler oder mit Röstzwiebeln & Speck, 6 Stück",
+   "packung": "240 g",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 10.38,
+   "gp_einheit": "kg",
+   "kategorie": "Frikadellen",
+   "bereich": [
+    18,
+    66,
+    32,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Hardenberg",
+   "name": "Schwartzhog Kräuter Liqueur",
+   "packung": "0,7 l",
+   "preis": 8.99,
+   "alt_preis": 12.99,
+   "grundpreis": 12.84,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    54,
+    65,
+    65,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Villa Gusto",
+   "name": "Steinofenpizza Diavolo / Hawaii, 2er Pack",
+   "packung": "je 700 g bzw. 710 g",
+   "preis": 2.99,
+   "alt_preis": 3.49,
+   "grundpreis": 4.27,
+   "gp_einheit": "kg",
+   "kategorie": "Pizza",
+   "bereich": [
+    80,
+    68,
+    97,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Knorr",
+   "name": "Kräuterlinge im Streuer",
+   "packung": "60 g",
+   "preis": 1.69,
+   "alt_preis": 2.19,
+   "grundpreis": 28.17,
+   "gp_einheit": "kg",
+   "kategorie": "Gewürz",
+   "bereich": [
+    11,
+    86,
+    31,
+    98
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Villa Gusto",
+   "name": "Pizzateig & Tomatensauce nach italienischer Art",
+   "packung": "600 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 3.32,
+   "gp_einheit": "kg",
+   "kategorie": "Pizzateig",
+   "bereich": [
+    35,
+    84,
+    65,
+    98
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "Potato Master",
+   "name": "Kroketten/Rösti Ecken, vorfrittiert",
+   "packung": "750 g",
+   "preis": 1.39,
+   "alt_preis": 1.69,
+   "grundpreis": 2.25,
+   "gp_einheit": "kg",
+   "kategorie": "Kroketten",
+   "bereich": [
+    83,
+    86,
+    98,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/27587144-5f53-454b-9dea-6d409e0db460/zoomlarge_page_4.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Polar-Fleece-Bettwäsche (Kissen ca. 80x80 / Bezug ca. 135x200)",
+   "packung": "",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bettwäsche",
+   "bereich": [
+    29,
+    5,
+    72,
+    26
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Polar-Fleece-Bettwäsche (Kissen ca. 80x80 / Bezug ca. 155x220)",
+   "packung": "",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bettwäsche",
+   "bereich": [
+    29,
+    5,
+    72,
+    26
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Polar-Fleece-Spannbetttuch (ca. 90-100x200 cm)",
+   "packung": "",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    10,
+    28,
+    27,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Polar-Fleece-Spannbetttuch (ca. 140-160x200 cm)",
+   "packung": "",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    10,
+    28,
+    27,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Polar-Fleece-Spannbetttuch (ca. 180-200x200 cm)",
+   "packung": "",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spannbetttuch",
+   "bereich": [
+    10,
+    28,
+    27,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "bella casa",
+   "name": "Kuscheldecke \"Cashmere Touch\" ca. 150x200 cm",
+   "packung": "",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kuscheldecke",
+   "bereich": [
+    4,
+    46,
+    17,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllenNor",
+   "name": "Trendiger Pyjama für Damen",
+   "packung": "",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pyjama",
+   "bereich": [
+    52,
+    46,
+    82,
+    61
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Federkissen/Daunen-Kopfkissen \"Anna\"",
+   "packung": "",
+   "preis": 17.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kopfkissen",
+   "bereich": [
+    18,
+    64,
+    32,
+    74
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Luxus-Kopfkissen ca. 80x80 cm",
+   "packung": "",
+   "preis": 16.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kopfkissen",
+   "bereich": [
+    34,
+    63,
+    50,
+    74
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllenNor",
+   "name": "Kuschelsocken für Damen",
+   "packung": "3 Paar",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Socken",
+   "bereich": [
+    76,
+    62,
+    98,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "MAULI",
+   "name": "Komfort-Hausschuhe für Damen und Herren",
+   "packung": "",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hausschuhe",
+   "bereich": [
+    69,
+    78,
+    96,
+    87
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Komfort-Hausschuhe mit Wavefree-Fußbett und Density-Schaum",
+   "packung": "",
+   "preis": 11.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hausschuhe",
+   "bereich": null,
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Klarsichtboxen-Set inkl. Deckel",
+   "packung": "2er-Set je ca. 10 Liter",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsbox",
+   "bereich": [
+    2,
+    77,
+    27,
+    86
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "LED-Sensorleuchte mit Bewegungsmelder",
+   "packung": "",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Leuchte",
+   "bereich": [
+    35,
+    76,
+    50,
+    85
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Buch große Titelauswahl",
+   "packung": "",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Buch",
+   "bereich": [
+    0,
+    89,
+    8,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Leselöwen 2. Klasse-Kriminalgeschichten",
+   "packung": "",
+   "preis": 3.99,
+   "alt_preis": 7.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Buch",
+   "bereich": [
+    17,
+    89,
+    25,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Große Titelauswahl",
+   "packung": "",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Buch",
+   "bereich": [
+    33,
+    89,
+    40,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Design-Eimer ca. 5 Liter",
+   "packung": "ca. 5 Liter",
+   "preis": 2.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Eimer",
+   "bereich": [
+    60,
+    91,
+    71,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/273ba42f-4ace-4b04-9933-a51e0b181abe/zoomlarge_page_5.jpg?impolicy=large"
+  },
+  {
+   "marke": "Route 66",
+   "name": "Strickfleece-Jacke für Herren",
+   "packung": "",
+   "preis": 14.99,
+   "alt_preis": 39.9,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Jacke",
+   "bereich": [
+    4,
+    5,
+    62,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ronley",
+   "name": "Fleece-Jacke für Herren",
+   "packung": "",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Jacke",
+   "bereich": [
+    69,
+    4,
+    97,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Route 66",
+   "name": "Jogg-Jeans für Herren",
+   "packung": "",
+   "preis": 14.99,
+   "alt_preis": 39.9,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Jeans",
+   "bereich": [
+    16,
+    29,
+    36,
+    46
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mario Bocelli",
+   "name": "City-Boots für Herren",
+   "packung": "",
+   "preis": 22.99,
+   "alt_preis": 39.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Boots",
+   "bereich": [
+    70,
+    30,
+    97,
+    45
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllieNor",
+   "name": "Taillenslips 3er-Pack mit hohem Bund",
+   "packung": "3er-Pack",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Slips",
+   "bereich": [
+    22,
+    53,
+    35,
+    63
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllieNor",
+   "name": "Kuschel-Socken",
+   "packung": "3 Paar",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Socken",
+   "bereich": [
+    39,
+    53,
+    55,
+    63
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bench.",
+   "name": "Handytasche",
+   "packung": "ca. 10x22x4cm",
+   "preis": 9.99,
+   "alt_preis": 19.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Handytasche",
+   "bereich": [
+    68,
+    53,
+    82,
+    63
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Zugspitze",
+   "name": "Funktions-Unterhemd oder -Unterhose",
+   "packung": "",
+   "preis": 8.99,
+   "alt_preis": 17.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Unterwäsche",
+   "bereich": [
+    8,
+    74,
+    30,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllieNor",
+   "name": "Schlaf-/Hausanzug",
+   "packung": "",
+   "preis": 9.99,
+   "alt_preis": 12.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schlafanzug",
+   "bereich": [
+    23,
+    75,
+    44,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "EllieNor",
+   "name": "Thermo-Shape-Leggings für Damen",
+   "packung": "",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Leggings",
+   "bereich": [
+    74,
+    73,
+    92,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/a0a00a79-66b9-4283-a3a0-2d71cae6d262/zoomlarge_page_6.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "Starter-Batterie 44Ah",
+   "packung": "44Ah",
+   "preis": 69.99,
+   "alt_preis": 126.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    18,
+    7,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "Starter-Batterie 60Ah",
+   "packung": "60Ah",
+   "preis": 89.99,
+   "alt_preis": 170.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    18,
+    7,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "Starter-Batterie 72Ah",
+   "packung": "72 Ah",
+   "preis": 99.0,
+   "alt_preis": 203.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    18,
+    7,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "Starter-Batterie 80Ah",
+   "packung": "80Ah",
+   "preis": 119.0,
+   "alt_preis": 230.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    18,
+    7,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "Starter-Batterie 100Ah",
+   "packung": "100Ah",
+   "preis": 149.0,
+   "alt_preis": 300.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    18,
+    7,
+    65,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "AGM-Batterie 70Ah",
+   "packung": "AGM 70 Ah",
+   "preis": 159.0,
+   "alt_preis": 294.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    68,
+    7,
+    91,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Energizer",
+   "name": "AGM-Batterie 80Ah",
+   "packung": "AGM 80 Ah",
+   "preis": 229.0,
+   "alt_preis": 370.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Autobatterie",
+   "bereich": [
+    68,
+    7,
+    91,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Diamant-Trennscheibe",
+   "packung": "Ø 230 mm",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Trennscheibe",
+   "bereich": [
+    22,
+    50,
+    33,
+    55
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Edelstahl-Kleinteile-Sortiment",
+   "packung": "je Ausführung",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schrauben-Sortiment",
+   "bereich": [
+    35,
+    38,
+    65,
+    52
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aufbewahrungsbox aus recyceltem Kunststoff 16 Liter",
+   "packung": "16 Liter",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsbox",
+   "bereich": [
+    67,
+    39,
+    99,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aufbewahrungsbox aus recyceltem Kunststoff 28 Liter",
+   "packung": "28 Liter",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsbox",
+   "bereich": [
+    67,
+    39,
+    99,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Aufbewahrungsbox aus recyceltem Kunststoff 54 Liter",
+   "packung": "54 Liter",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsbox",
+   "bereich": [
+    67,
+    39,
+    99,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "LED-Solar-Premium-Wandleuchte",
+   "packung": "Ø ca. 30 x 4 x 10 cm",
+   "preis": 15.99,
+   "alt_preis": 19.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wandleuchte",
+   "bereich": [
+    2,
+    64,
+    35,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "BAUFIX",
+   "name": "Profi Pinselreiniger / Universalverdünner",
+   "packung": "1 Liter",
+   "preis": 4.99,
+   "alt_preis": 9.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Verdünner",
+   "bereich": [
+    42,
+    64,
+    65,
+    83
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Akkuschrauber-Zubehör Flexible Welle",
+   "packung": "ca. 290 mm",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Akkuschrauber-Zubehör",
+   "bereich": [
+    68,
+    65,
+    82,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Schnellwechsel-Langbithalter",
+   "packung": "ca. 150 mm",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Akkuschrauber-Zubehör",
+   "bereich": [
+    83,
+    64,
+    99,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Stecknuss-Adapter-Set 4-tlg.",
+   "packung": "4-tlg. ca. 60 mm",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Akkuschrauber-Zubehör",
+   "bereich": [
+    68,
+    75,
+    82,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "S2-Bit-Set mit Farbring 20-tlg.",
+   "packung": "20-tlg.",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bit-Set",
+   "bereich": [
+    83,
+    75,
+    99,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "edding",
+   "name": "Spezialmarker",
+   "packung": "je Ausführung",
+   "preis": 3.99,
+   "alt_preis": 6.13,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Marker",
+   "bereich": [
+    2,
+    84,
+    55,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "TOPTEX",
+   "name": "Thermo-Arbeitssocken",
+   "packung": "3 Paar",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Socken",
+   "bereich": [
+    78,
+    86,
+    100,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/b54fe640-146b-46aa-8be0-7e43ab50521f/zoomlarge_page_7.jpg?impolicy=large"
+  },
+  {
+   "marke": "Zitzmann",
+   "name": "Thüringer Lachsschinken",
+   "packung": "300 g",
+   "preis": 3.6,
+   "alt_preis": null,
+   "grundpreis": 11.99,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    2,
+    10,
+    33,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Delikatess Fleisch Schweinefleisch",
+   "packung": "300 g",
+   "preis": 2.99,
+   "alt_preis": 3.49,
+   "grundpreis": 9.97,
+   "gp_einheit": "kg",
+   "kategorie": "Konserve",
+   "bereich": [
+    36,
+    14,
+    65,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Feldschlößchen",
+   "name": "Schwarzer Steiger Schwarzbier",
+   "packung": "6 x 0,5 l",
+   "preis": 4.99,
+   "alt_preis": 5.49,
+   "grundpreis": 1.66,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    68,
+    9,
+    99,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Rostocker",
+   "name": "Rauchwurst nach Art einer Bockwurst",
+   "packung": "3 Stück, je 300 g",
+   "preis": 2.79,
+   "alt_preis": 3.29,
+   "grundpreis": 9.3,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    16,
+    27,
+    33,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Omas Suppentopf",
+   "name": "Eintöpfe XXL Möhreneintopf mit Huhn, Erbseneintopf oder Soljanka",
+   "packung": "1,1 kg",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 3.63,
+   "gp_einheit": "kg",
+   "kategorie": "Eintopf",
+   "bereich": [
+    42,
+    28,
+    62,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Die Thüringer",
+   "name": "Minibeißer Pfeffer oder Paprika",
+   "packung": "8 Stück, 160 g",
+   "preis": 2.49,
+   "alt_preis": 3.29,
+   "grundpreis": 15.56,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    72,
+    28,
+    97,
+    41
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Rocks",
+   "name": "Rocks Lollies/Bonbons",
+   "packung": "240 g",
+   "preis": 2.59,
+   "alt_preis": 3.29,
+   "grundpreis": 10.79,
+   "gp_einheit": "kg",
+   "kategorie": "Süßwaren",
+   "bereich": [
+    10,
+    43,
+    32,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Kochsalami pur oder mit Knoblauch",
+   "packung": "250 g",
+   "preis": 2.99,
+   "alt_preis": 3.99,
+   "grundpreis": 11.96,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    38,
+    44,
+    62,
+    57
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Feinkostsalat Geflügelsalat",
+   "packung": "200 g",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 9.95,
+   "gp_einheit": "kg",
+   "kategorie": "Salat",
+   "bereich": [
+    74,
+    44,
+    97,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schinkenspeck geräuchert",
+   "packung": "300 g",
+   "preis": 3.87,
+   "alt_preis": null,
+   "grundpreis": 12.9,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    3,
+    61,
+    17,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Riesa",
+   "name": "Makkaroni-Chips",
+   "packung": "1 kg",
+   "preis": 1.89,
+   "alt_preis": 2.39,
+   "grundpreis": 1.89,
+   "gp_einheit": "kg",
+   "kategorie": "Teigwaren",
+   "bereich": [
+    39,
+    62,
+    50,
+    73
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Opitz",
+   "name": "Wurstspezialität Jagdwurst, gekochte Mettwurst, Hausmacher Leberwurst oder Blutwurst",
+   "packung": "160 g",
+   "preis": 1.99,
+   "alt_preis": 2.99,
+   "grundpreis": 12.44,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    52,
+    62,
+    65,
+    74
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Eingelegte Gurken mit Dill und Knoblauch",
+   "packung": "670 g",
+   "preis": 1.99,
+   "alt_preis": 2.1,
+   "grundpreis": 5.85,
+   "gp_einheit": "kg",
+   "kategorie": "Gemüse",
+   "bereich": [
+    85,
+    61,
+    98,
+    74
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dream",
+   "name": "Riesen-Mandarinen",
+   "packung": "2,2 kg",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 1.81,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    36,
+    80,
+    50,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gütefrucht",
+   "name": "Zitronen",
+   "packung": "1,5 kg",
+   "preis": 3.29,
+   "alt_preis": null,
+   "grundpreis": 2.19,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    52,
+    80,
+    68,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pom Alliance",
+   "name": "Französische Raclette Kartoffeln",
+   "packung": "2,5 kg",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 1.6,
+   "gp_einheit": "kg",
+   "kategorie": "Kartoffeln",
+   "bereich": [
+    79,
+    84,
+    94,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6f2527fc-69f2-4d7f-b6cd-21c04b1ca2a0/zoomlarge_page_8.jpg?impolicy=large"
+  },
+  {
+   "marke": "Schloss Hohenlauf",
+   "name": "Sekt trocken oder halbtrocken",
+   "packung": "0,75 l",
+   "preis": 2.39,
+   "alt_preis": 2.99,
+   "grundpreis": 3.19,
+   "gp_einheit": "l",
+   "kategorie": "Sekt",
+   "bereich": [
+    22,
+    8,
+    42,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Elephant",
+   "name": "Laugengebäck",
+   "packung": "je 160 g",
+   "preis": 1.69,
+   "alt_preis": 1.99,
+   "grundpreis": 10.56,
+   "gp_einheit": "kg",
+   "kategorie": "Gebäck",
+   "bereich": [
+    78,
+    10,
+    97,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Meggle",
+   "name": "Kräuter Butter mit verschiedenen Kräutern",
+   "packung": "je 100 g",
+   "preis": 1.49,
+   "alt_preis": 2.19,
+   "grundpreis": 14.9,
+   "gp_einheit": "kg",
+   "kategorie": "Butter",
+   "bereich": [
+    30,
+    26,
+    42,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Conte Passione",
+   "name": "Hugo Original/Limone, aromatisierter weinhaltiger Cocktail",
+   "packung": "0,75 l",
+   "preis": 1.49,
+   "alt_preis": 1.79,
+   "grundpreis": 1.99,
+   "gp_einheit": "l",
+   "kategorie": "Cocktail",
+   "bereich": [
+    80,
+    26,
+    97,
+    42
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pirulo",
+   "name": "Kaktus 4 Friends (bzw. Oreo Mini Bites)",
+   "packung": "je 90 ml",
+   "preis": 1.59,
+   "alt_preis": 2.6,
+   "grundpreis": 17.67,
+   "gp_einheit": "l",
+   "kategorie": "Dessert",
+   "bereich": [
+    8,
+    45,
+    31,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Magic Milk Mix Milchtrink-Halme",
+   "packung": "13 Stück, je 78 g",
+   "preis": 1.59,
+   "alt_preis": null,
+   "grundpreis": 20.38,
+   "gp_einheit": "kg",
+   "kategorie": "Milchtrink",
+   "bereich": [
+    57,
+    45,
+    65,
+    57
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Männer",
+   "name": "Glückspilz Spirituose",
+   "packung": "je 40 ml",
+   "preis": 3.33,
+   "alt_preis": null,
+   "grundpreis": 83.25,
+   "gp_einheit": "l",
+   "kategorie": "Spirituose",
+   "bereich": [
+    67,
+    44,
+    97,
+    57
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Nordbrand",
+   "name": "Pfefferminz Likör",
+   "packung": "0,7 l",
+   "preis": 3.99,
+   "alt_preis": 4.99,
+   "grundpreis": 5.7,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    23,
+    66,
+    31,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Delmarin",
+   "name": "Schinkenröllchen in pikantem Aspik",
+   "packung": "200 g",
+   "preis": 1.59,
+   "alt_preis": 1.99,
+   "grundpreis": 7.95,
+   "gp_einheit": "kg",
+   "kategorie": "Aufschnitt",
+   "bereich": [
+    38,
+    70,
+    49,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Chicken Box XXL, Nuggets & Wings",
+   "packung": "je 600 g",
+   "preis": 4.49,
+   "alt_preis": null,
+   "grundpreis": 7.48,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    79,
+    67,
+    97,
+    81
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Kinder",
+   "name": "Überraschungs-Ei",
+   "packung": "je 20 g",
+   "preis": 0.88,
+   "alt_preis": 1.19,
+   "grundpreis": 44.0,
+   "gp_einheit": "kg",
+   "kategorie": "Schokolade",
+   "bereich": [
+    14,
+    84,
+    33,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Dörffler",
+   "name": "Wiener Würstchen",
+   "packung": "10 Stück, 1 kg",
+   "preis": 4.99,
+   "alt_preis": 9.98,
+   "grundpreis": 9.98,
+   "gp_einheit": "kg",
+   "kategorie": "Würstchen",
+   "bereich": [
+    52,
+    84,
+    62,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Milkana",
+   "name": "Schmelzkäse, z.B. Sahne oder Käse-Vielfalt",
+   "packung": "190 g",
+   "preis": 1.99,
+   "alt_preis": 2.69,
+   "grundpreis": 10.47,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    68,
+    85,
+    97,
+    97
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/aa8f42c1-279e-466d-b578-b2fb6cc9edc7/zoomlarge_page_9.jpg?impolicy=large"
+  },
+  {
+   "marke": "Wurzener",
+   "name": "Erdnuss Flips mit Sonnenblumenöl",
+   "packung": "200 g",
+   "preis": 0.99,
+   "alt_preis": 1.59,
+   "grundpreis": 4.95,
+   "gp_einheit": "kg",
+   "kategorie": "Snack",
+   "bereich": [
+    20,
+    7,
+    44,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Glücksblatt",
+   "name": "Küchenrolle Lemonade, 3-lagig",
+   "packung": "8 Rollen",
+   "preis": 3.99,
+   "alt_preis": 5.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Küchenrolle",
+   "bereich": [
+    63,
+    2,
+    100,
+    25
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ardilla",
+   "name": "Salat-Kerne Mix",
+   "packung": "150 g",
+   "preis": 1.59,
+   "alt_preis": 1.99,
+   "grundpreis": 13.27,
+   "gp_einheit": "kg",
+   "kategorie": "Kerne",
+   "bereich": [
+    22,
+    27,
+    34,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Ernte Krone",
+   "name": "Champignons geschnitten, 3. Wahl",
+   "packung": "290 g",
+   "preis": 0.59,
+   "alt_preis": 0.79,
+   "grundpreis": 3.47,
+   "gp_einheit": "kg",
+   "kategorie": "Pilze",
+   "bereich": [
+    48,
+    27,
+    59,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Balconi",
+   "name": "Mix Max Kleine Rührkuchen",
+   "packung": "10 x 35 g",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 5.69,
+   "gp_einheit": "kg",
+   "kategorie": "Kuchen",
+   "bereich": [
+    79,
+    27,
+    100,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Livavis",
+   "name": "Kollagen Plus, Kollagenpulver",
+   "packung": "175 g",
+   "preis": 7.99,
+   "alt_preis": 9.99,
+   "grundpreis": 45.66,
+   "gp_einheit": "kg",
+   "kategorie": "Nahrungsergänzung",
+   "bereich": [
+    23,
+    43,
+    31,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sensodyne",
+   "name": "Sensitiv-Zahnpasta Fluorid",
+   "packung": "75 ml",
+   "preis": 2.95,
+   "alt_preis": 3.95,
+   "grundpreis": 39.33,
+   "gp_einheit": "l",
+   "kategorie": "Zahnpasta",
+   "bereich": [
+    51,
+    45,
+    67,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Becks",
+   "name": "Pils/Biermischgetränke, Original, Blue oder Blue Lemon alkoholfrei",
+   "packung": "0,33 l",
+   "preis": 3.49,
+   "alt_preis": 4.79,
+   "grundpreis": 1.76,
+   "gp_einheit": "l",
+   "kategorie": "Biermischgetränk",
+   "bereich": [
+    78,
+    45,
+    97,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Landliebe",
+   "name": "Konfitüre Sauerkirschen, Erdbeeren oder Aprikosen",
+   "packung": "340 g",
+   "preis": 1.99,
+   "alt_preis": 2.79,
+   "grundpreis": 5.85,
+   "gp_einheit": "kg",
+   "kategorie": "Konfitüre",
+   "bereich": [
+    3,
+    73,
+    13,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "XOX",
+   "name": "Erdnüsse XXL, gesalzen oder ungesalzen",
+   "packung": "1 kg",
+   "preis": 4.99,
+   "alt_preis": 7.99,
+   "grundpreis": 4.99,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    37,
+    72,
+    48,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Whiskas",
+   "name": "Knuspertaschen Dreamies",
+   "packung": "350 g",
+   "preis": 5.45,
+   "alt_preis": null,
+   "grundpreis": 15.57,
+   "gp_einheit": "kg",
+   "kategorie": "Katzensnack",
+   "bereich": [
+    54,
+    71,
+    66,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Perfect Fit",
+   "name": "Katzentrockenfutter, Sensitive oder Indoor",
+   "packung": "1,4 kg",
+   "preis": 5.49,
+   "alt_preis": null,
+   "grundpreis": 3.92,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    89,
+    71,
+    100,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bad Reichenhaller",
+   "name": "Gewürzsalz Kräuter, Pommes, Hähnchen oder Grill & Steak",
+   "packung": "108 g",
+   "preis": 1.29,
+   "alt_preis": 1.79,
+   "grundpreis": 11.94,
+   "gp_einheit": "kg",
+   "kategorie": "Gewürzsalz",
+   "bereich": [
+    13,
+    84,
+    22,
+    94
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "always",
+   "name": "Slipeinlagen Daily Fresh Normal",
+   "packung": "76 Stück",
+   "preis": 3.29,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hygieneartikel",
+   "bereich": [
+    35,
+    84,
+    46,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Febreze",
+   "name": "Lufterfrischer Duopack, Vanille, Apfel & Zimt oder Frühlingswiesen",
+   "packung": "2 x 185 ml",
+   "preis": 5.99,
+   "alt_preis": 3.95,
+   "grundpreis": 16.19,
+   "gp_einheit": "l",
+   "kategorie": "Lufterfrischer",
+   "bereich": [
+    63,
+    86,
+    77,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Glade",
+   "name": "Duftkerze, Blossom, Honey & Chocolate, Romantic Vanilla u.a.",
+   "packung": "1 Stück",
+   "preis": 2.49,
+   "alt_preis": 3.69,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Duftkerze",
+   "bereich": [
+    89,
+    84,
+    100,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/32454226-67e5-4518-982d-e7a42d34d1c4/zoomlarge_page_10.jpg?impolicy=large"
+  },
+  {
+   "marke": "Casa Royale",
+   "name": "Edelstahl-Pfanne Catania",
+   "packung": "Ø 20 cm (auch Ø 24 cm und Ø 28 cm)",
+   "preis": 16.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Pfanne",
+   "bereich": [
+    8,
+    3,
+    52,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "bella casa",
+   "name": "Wachstuchtischdecke",
+   "packung": "ca. 100 x 140 cm (auch 130 x 160 cm und 140 x 190 cm)",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Tischdecke",
+   "bereich": [
+    55,
+    5,
+    100,
+    23
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Casa Royale",
+   "name": "Aufbewahrungsglas",
+   "packung": "ca. 600 ml (auch 900 ml und 1500 ml)",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Aufbewahrungsglas",
+   "bereich": [
+    2,
+    28,
+    38,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Edelstahlschüssel Primo",
+   "packung": "ca. 1,6 Liter (auch 2,8 Liter und 4,8 Liter)",
+   "preis": 6.99,
+   "alt_preis": 19.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schüssel",
+   "bereich": [
+    52,
+    25,
+    100,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Casa Royale",
+   "name": "Tiefkühldosen-Set",
+   "packung": "Quadratisch 3er-Set je 0,5 l (auch weitere Sets)",
+   "preis": 3.49,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Vorratsdosen",
+   "bereich": [
+    2,
+    43,
+    33,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Casa Royale",
+   "name": "Frischhaltedosen/Party-/Salatschüssel",
+   "packung": "Frischhaltedosen quadratisch 4er-Set je ca. 900 ml (auch weitere Ausführungen)",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Frischhaltedose",
+   "bereich": [
+    35,
+    43,
+    65,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Casa Royale",
+   "name": "Edelstahldose",
+   "packung": "ca. 1,3 l (auch weitere Größen)",
+   "preis": 6.99,
+   "alt_preis": 8.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Edelstahldose",
+   "bereich": [
+    67,
+    43,
+    99,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "GOURMETmaxx",
+   "name": "LED-Glaswasserkocher",
+   "packung": "Modell 15481, 1800 Watt, Füllmenge ca. 1,8 Liter",
+   "preis": 12.99,
+   "alt_preis": 29.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wasserkocher",
+   "bereich": [
+    3,
+    65,
+    34,
+    79
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "bella casa",
+   "name": "Keramik-Wandhänger",
+   "packung": "ø 20 cm oder ø 6 cm Aufhänger",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wandteller",
+   "bereich": [
+    35,
+    64,
+    65,
+    79
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Lifetex",
+   "name": "Teppichläufer Promenade",
+   "packung": "XL 67 x 200 cm (auch XXL 67 x 300 cm)",
+   "preis": 17.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Teppichläufer",
+   "bereich": [
+    81,
+    64,
+    99,
+    79
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Mülleimer mit praktischem Deckel",
+   "packung": "ca. 45 l",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mülleimer",
+   "bereich": [
+    2,
+    80,
+    33,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "bella casa",
+   "name": "Weichschaum-Stuhlkissen Flanell",
+   "packung": "4er-Set, ca. 40 x 40 x 1,5 cm",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Stuhlkissen",
+   "bereich": [
+    34,
+    80,
+    65,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schnellladeadapter",
+   "packung": "65 Watt mit ausziehbarem Kabel",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Ladeadapter",
+   "bereich": [
+    66,
+    80,
+    100,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/7fcb64b6-33a3-4a2a-8812-4e2e0260c4f7/zoomlarge_page_11.jpg?impolicy=large"
+  },
+  {
+   "marke": "Capri-Sun",
+   "name": "Fruchtsaftgetränk Multivitamin oder Monster Alarm",
+   "packung": "10 x 0,2 l",
+   "preis": 2.99,
+   "alt_preis": 4.29,
+   "grundpreis": 1.5,
+   "gp_einheit": "l",
+   "kategorie": "Saftgetränk",
+   "bereich": [
+    14,
+    27,
+    33,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Kinder",
+   "name": "Choco Fresh Milch und Nuss",
+   "packung": "5 x 21 g (4+1 gratis)",
+   "preis": 1.49,
+   "alt_preis": 2.39,
+   "grundpreis": 14.19,
+   "gp_einheit": "kg",
+   "kategorie": "Schokolade",
+   "bereich": [
+    36,
+    25,
+    62,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Actimel XXL",
+   "name": "Actimel Classic, Granatapfel oder Erdbeere",
+   "packung": "12 x 100 g",
+   "preis": 2.79,
+   "alt_preis": 3.99,
+   "grundpreis": 2.33,
+   "gp_einheit": "kg",
+   "kategorie": "Joghurtdrink",
+   "bereich": [
+    66,
+    24,
+    93,
+    37
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bee Garden",
+   "name": "Blütenhonig flüssig oder cremig im Bügelglas",
+   "packung": "1 kg",
+   "preis": 7.99,
+   "alt_preis": 9.99,
+   "grundpreis": 7.99,
+   "gp_einheit": "kg",
+   "kategorie": "Honig",
+   "bereich": [
+    16,
+    43,
+    33,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "powerfix",
+   "name": "Knopfzellen leistungsstark",
+   "packung": "6er Pack",
+   "preis": 1.49,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Batterie",
+   "bereich": [
+    46,
+    44,
+    56,
+    53
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Wintertee Schneeträumchen oder Winterzeit",
+   "packung": "40,5 g, 18 Aufgussbeutel",
+   "preis": 1.69,
+   "alt_preis": null,
+   "grundpreis": 41.73,
+   "gp_einheit": "kg",
+   "kategorie": "Tee",
+   "bereich": [
+    76,
+    44,
+    94,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "always",
+   "name": "Discreet Einlagen Long oder Normal",
+   "packung": "48 Stück (Long) oder 54 Stück (Normal)",
+   "preis": 11.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Inkontinenzeinlagen",
+   "bereich": [
+    21,
+    62,
+    34,
+    80
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "WC Frisch",
+   "name": "WC-Stein Kraft Aktiv Kokoswasser oder Pfingstrose",
+   "packung": "50 g",
+   "preis": 1.0,
+   "alt_preis": 1.95,
+   "grundpreis": 20.0,
+   "gp_einheit": "kg",
+   "kategorie": "WC-Reiniger",
+   "bereich": [
+    46,
+    62,
+    57,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Rama",
+   "name": "Brotaufstrich XL zum Streichen, Backen und Kochen",
+   "packung": "725 g",
+   "preis": 1.99,
+   "alt_preis": 2.29,
+   "grundpreis": 2.74,
+   "gp_einheit": "kg",
+   "kategorie": "Margarine",
+   "bereich": [
+    79,
+    62,
+    94,
+    78
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "powerfix energy",
+   "name": "Profi-Akku Mignon/Micro",
+   "packung": "4er Pack",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Akku",
+   "bereich": [
+    3,
+    81,
+    20,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d15120c3-72f8-4a06-a2cd-d7b08c8049cd/zoomlarge_page_12.jpg?impolicy=large"
+  },
+  {
+   "marke": "Weißer Riese",
+   "name": "Caps Universal oder Color",
+   "packung": "je 960 g für 80 Waschladungen",
+   "preis": 11.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Waschmittel",
+   "bereich": [
+    28,
+    29,
+    40,
+    37
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Radeberger",
+   "name": "Pilsner",
+   "packung": "20 x 0,5 l",
+   "preis": 9.8,
+   "alt_preis": 17.2,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bier",
+   "bereich": [
+    36,
+    21,
+    67,
+    40
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Kerrygold",
+   "name": "Extra, gesalzen oder ungesalzen",
+   "packung": "400 g",
+   "preis": 1.99,
+   "alt_preis": 3.29,
+   "grundpreis": 4.98,
+   "gp_einheit": "kg",
+   "kategorie": "Butter",
+   "bereich": [
+    69,
+    21,
+    96,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bertolli",
+   "name": "Natives Olivenöl Extra",
+   "packung": "500 ml",
+   "preis": 5.99,
+   "alt_preis": 7.99,
+   "grundpreis": 11.98,
+   "gp_einheit": "l",
+   "kategorie": "Olivenöl",
+   "bereich": [
+    26,
+    42,
+    35,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "finish",
+   "name": "All in 1 Spülmaschinen Caps/Tabs",
+   "packung": "89 Caps",
+   "preis": 11.99,
+   "alt_preis": 7.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Spülmittel",
+   "bereich": [
+    55,
+    46,
+    67,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Whiskas",
+   "name": "Katzennassnahrung Fisch-Auswahl in Sauce",
+   "packung": "80 x 85 g",
+   "preis": 20.99,
+   "alt_preis": 8.65,
+   "grundpreis": 3.09,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    68,
+    45,
+    88,
+    58
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Heinz",
+   "name": "Tomato Ketchup",
+   "packung": "1,17 Liter",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": 2.56,
+   "gp_einheit": "l",
+   "kategorie": "Ketchup",
+   "bereich": [
+    29,
+    61,
+    39,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "duplo",
+   "name": "Big Pack",
+   "packung": "18+2 Stück",
+   "preis": 3.99,
+   "alt_preis": 3.29,
+   "grundpreis": 10.96,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    56,
+    62,
+    67,
+    76
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sheba",
+   "name": "Katzennassnahrung Geflügel-Variation in Sauce oder Fisch-Variation in Gelee",
+   "packung": "60 x 85 g",
+   "preis": 21.99,
+   "alt_preis": 8.45,
+   "grundpreis": 4.31,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    74,
+    62,
+    97,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schweinefilet, küchenfertig gewürzt",
+   "packung": "ca. 550 g",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": 7.99,
+   "gp_einheit": "kg",
+   "kategorie": "Fleisch",
+   "bereich": [
+    15,
+    80,
+    37,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Hähnchen Schenkel, natur, mit Rückenstück",
+   "packung": "ca. 2,5 kg",
+   "preis": 8.49,
+   "alt_preis": null,
+   "grundpreis": 3.4,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    37,
+    81,
+    65,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "Gut Langenhof",
+   "name": "Puten Filetstreifen, aus dem Putenbrustfilet geschnitten",
+   "packung": "800 g",
+   "preis": 8.79,
+   "alt_preis": null,
+   "grundpreis": 10.99,
+   "gp_einheit": "kg",
+   "kategorie": "Geflügel",
+   "bereich": [
+    70,
+    82,
+    97,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/ee88cd8b-ec4d-428c-9916-81bd932544b6/zoomlarge_page_13.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Fireworks Fiesta",
+   "packung": "67 Schuss",
+   "preis": 15.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    18,
+    15,
+    34,
+    27
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Hellhounds",
+   "packung": "43 Schuss",
+   "preis": 22.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    18,
+    31,
+    35,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Rocket Rallye",
+   "packung": "25 Raketen",
+   "preis": 19.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    53,
+    10,
+    97,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "COMET",
+   "name": "Rocket Paradise",
+   "packung": "20 Raketen",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    18,
+    52,
+    44,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Bombastic Boom",
+   "packung": "11 Schuss",
+   "preis": 16.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    50,
+    50,
+    99,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Metal Head",
+   "packung": "9 Raketen",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    18,
+    71,
+    44,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Nitro Drive",
+   "packung": "126 Schuss",
+   "preis": 39.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    75,
+    71,
+    99,
+    84
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Dark Thunder",
+   "packung": "50 Schuss",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    75,
+    83,
+    99,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d65f5f2a-8fa0-451f-a04e-b825a183ce16/zoomlarge_page_14.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Indian Colors",
+   "packung": "72 Schuss",
+   "preis": 69.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    7,
+    8,
+    51,
+    22
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Planet Pyro",
+   "packung": "54 Schuss",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    57,
+    9,
+    90,
+    21
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Amalfi Colors",
+   "packung": "36 Schuss",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    7,
+    31,
+    32,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Einstein",
+   "packung": "58 Schuss",
+   "preis": 29.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    36,
+    34,
+    55,
+    44
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Fire Rider",
+   "packung": "68 Schuss",
+   "preis": 39.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    69,
+    33,
+    92,
+    44
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Color Thunder Storm",
+   "packung": "49 Schuss",
+   "preis": 16.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    7,
+    56,
+    32,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Amsterdam",
+   "packung": "19 Schuss",
+   "preis": 19.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    35,
+    56,
+    59,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Silver Moon",
+   "packung": "25 Schuss",
+   "preis": 19.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    71,
+    56,
+    92,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Rude Awakening",
+   "packung": "25 Schuss",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    7,
+    76,
+    31,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Crackling Inferno",
+   "packung": "100 Schuss",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    35,
+    78,
+    58,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Don Kravallo",
+   "packung": "26 Schuss",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    71,
+    77,
+    92,
+    87
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3c990082-a657-4048-a9bb-11e5a63e5c51/zoomlarge_page_15.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Big Monster",
+   "packung": "144-Schuss-Batterie",
+   "preis": 99.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    9,
+    5,
+    34,
+    20
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Metal Shots",
+   "packung": "150-Schuss-Batterie",
+   "preis": 59.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    65,
+    5,
+    90,
+    17
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Fight of the Titans",
+   "packung": "174-Schuss-Batterie",
+   "preis": 59.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    22,
+    25,
+    39,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Futuristic Salvo",
+   "packung": "133 Schuss",
+   "preis": 99.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    64,
+    25,
+    89,
+    33
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "ZENA",
+   "name": "Tails 2 Burst",
+   "packung": "100-Schuss-Batterie",
+   "preis": 115.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    9,
+    42,
+    28,
+    52
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Beast of Burden",
+   "packung": "133 Schuss XXL-Showbox",
+   "preis": 59.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    66,
+    42,
+    89,
+    51
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Explosion X",
+   "packung": "3er-Batterie-Verbund mit 120 Schuss",
+   "preis": 79.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    19,
+    60,
+    44,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Chainsaw Box",
+   "packung": "86-Schuss-Power-Box",
+   "preis": 79.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    67,
+    60,
+    90,
+    70
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Knalldrang",
+   "packung": "81-Schuss-Batterie",
+   "preis": 69.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    5,
+    78,
+    22,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Mr. Detective",
+   "packung": "40-Schuss-Batterie",
+   "preis": 39.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    42,
+    78,
+    62,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Rising Fire",
+   "packung": "Feuerwerksbatterie mit 18 Schuss",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    73,
+    78,
+    90,
+    88
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/0c61e537-08d4-48e7-a1c7-64a54ec2af1b/zoomlarge_page_16.jpg?impolicy=large"
+  },
+  {
+   "marke": "Platinum",
+   "name": "Light Impulse",
+   "packung": "48 Schuss",
+   "preis": 34.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    11,
+    5,
+    49,
+    27
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Sky Pirates",
+   "packung": "104 Effekte",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    59,
+    8,
+    91,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Retro Vibe",
+   "packung": "24 Schuss",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    11,
+    30,
+    31,
+    47
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Future Cyborg",
+   "packung": "25 Schuss",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    45,
+    30,
+    65,
+    46
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "King Kongs",
+   "packung": "40 Stück",
+   "preis": 17.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    68,
+    30,
+    99,
+    45
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "LESLI",
+   "name": "Sky Tripper",
+   "packung": "25 Schuss",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    8,
+    52,
+    29,
+    67
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Magic",
+   "packung": "9 Schuss",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    42,
+    52,
+    59,
+    65
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Flex",
+   "packung": "20 Schuss",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    71,
+    53,
+    95,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "Rehmann",
+   "name": "Solar Flare",
+   "packung": "16 Schuss",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    10,
+    75,
+    29,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "X-Tail Rockets",
+   "packung": "3 Raketen",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    36,
+    75,
+    54,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "HyperNova",
+   "packung": "11 Raketen",
+   "preis": 13.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    84,
+    74,
+    92,
+    96
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/22e8e98e-956b-4a0c-a509-980f318b67ea/zoomlarge_page_17.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Dahlia Symphony",
+   "packung": "20 Schuss",
+   "preis": 29.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    15,
+    8,
+    42,
+    26
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Grandezza",
+   "packung": "54 Schuss",
+   "preis": 22.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    60,
+    8,
+    83,
+    26
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Sumo Games",
+   "packung": "100 Schuss",
+   "preis": 29.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    5,
+    27,
+    31,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Mystery Colours",
+   "packung": "381 Effekte",
+   "preis": 19.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    38,
+    30,
+    60,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Valhalla Calling",
+   "packung": "36 Schuss",
+   "preis": 16.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    67,
+    29,
+    90,
+    43
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Triple Party",
+   "packung": "75 Schuss",
+   "preis": 19.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    3,
+    50,
+    31,
+    65
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Double Pyro",
+   "packung": "2x19 Schuss",
+   "preis": 16.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    33,
+    52,
+    51,
+    65
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Schwester Pyro",
+   "packung": "16 Schuss",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    69,
+    53,
+    95,
+    65
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Pixy",
+   "packung": "16 Schuss",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    3,
+    80,
+    20,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "The Force",
+   "packung": "17 Schuss",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    33,
+    80,
+    46,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Flowmotion",
+   "packung": "25 Schuss",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    58,
+    80,
+    72,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Troll Hunter",
+   "packung": "87 Effekte",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    79,
+    80,
+    95,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/2bdc9560-2539-420a-94d4-10bb68e25420/zoomlarge_page_18.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Supreme Double Shots",
+   "packung": "10-teilig",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    17,
+    9,
+    50,
+    21
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Five Shots",
+   "packung": "Großkaliber",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    66,
+    2,
+    100,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Supreme Shots",
+   "packung": "3-teilig",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    13,
+    29,
+    34,
+    37
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Moonlight Fantasy",
+   "packung": "11-teilige Batterie-Sortiment",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    36,
+    27,
+    64,
+    39
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "One X Three",
+   "packung": "3-teilig",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    77,
+    28,
+    99,
+    36
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Shooting Stars",
+   "packung": "10-teilig",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    4,
+    42,
+    32,
+    52
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Himmelsglitzer",
+   "packung": "3er-Fontänen",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    48,
+    42,
+    60,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Unicorn Fire",
+   "packung": "25 Effekte",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    78,
+    43,
+    92,
+    53
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Funkenflug",
+   "packung": "3er-Batterie",
+   "preis": 7.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    15,
+    58,
+    28,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Funky Fountain",
+   "packung": "3er-Batterie",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    47,
+    58,
+    59,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Unicorn Fountain",
+   "packung": "3er-Batterie",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    80,
+    58,
+    92,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Night Strike",
+   "packung": "je Artikel",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    13,
+    72,
+    31,
+    83
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "XXL-Crackling-Balls",
+   "packung": "6-teilig",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    50,
+    72,
+    72,
+    83
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "China Böller D",
+   "packung": "3 x 4 Böller",
+   "preis": 3.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    83,
+    73,
+    99,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Keep it Real",
+   "packung": "3-teilig",
+   "preis": 14.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    13,
+    85,
+    32,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Götterblitz",
+   "packung": "4-teilig",
+   "preis": 4.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    38,
+    85,
+    64,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "NICO",
+   "name": "Shogun Strike",
+   "packung": "10-teilig",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    86,
+    84,
+    99,
+    94
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/731131cd-25f3-4665-a727-39692eba98e3/zoomlarge_page_19.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Kompakttraktor MT25",
+   "packung": "",
+   "preis": 7699.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Traktor",
+   "bereich": [
+    17,
+    12,
+    47,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Minibagger EXC815 XXL Set",
+   "packung": "",
+   "preis": 3999.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Minibagger",
+   "bereich": [
+    52,
+    12,
+    80,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Meterholzspalter 15t Compact 15t",
+   "packung": "",
+   "preis": 899.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Holzspalter",
+   "bereich": [
+    3,
+    26,
+    15,
+    34
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Holzspalter HL760LS",
+   "packung": "",
+   "preis": 279.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Holzspalter",
+   "bereich": [
+    25,
+    26,
+    38,
+    34
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Güde",
+   "name": "Allradumper GAD 400.1/4x4",
+   "packung": "",
+   "preis": 1099.0,
+   "alt_preis": 1699.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Dumper",
+   "bereich": [
+    52,
+    27,
+    67,
+    35
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Benzin-Kettensäge CSP300 SE",
+   "packung": "",
+   "preis": 99.0,
+   "alt_preis": 349.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kettensäge",
+   "bereich": [
+    73,
+    26,
+    84,
+    35
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Valla",
+   "name": "WPC-Sichtschutzzaun Valla",
+   "packung": "",
+   "preis": 799.0,
+   "alt_preis": 1399.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Sichtschutzzaun",
+   "bereich": [
+    3,
+    48,
+    24,
+    56
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Terrassendach/Veranda HOME 434x303x258",
+   "packung": "",
+   "preis": 899.0,
+   "alt_preis": 1799.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Terrassendach",
+   "bereich": [
+    3,
+    58,
+    25,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Alu-Gewächshaus ca. 375x190x184",
+   "packung": "",
+   "preis": 299.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gewächshaus",
+   "bereich": [
+    73,
+    47,
+    97,
+    60
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Skylight 7 m² Metallgerätehaus",
+   "packung": "",
+   "preis": 1199.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gerätehaus",
+   "bereich": [
+    52,
+    61,
+    71,
+    70
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "3or-Mülltonnenverkleidung cubo",
+   "packung": "",
+   "preis": 449.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mülltonnenverkleidung",
+   "bereich": [
+    75,
+    61,
+    92,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Güde",
+   "name": "Bautrockner GBT 50.2",
+   "packung": "",
+   "preis": 399.0,
+   "alt_preis": 749.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bautrockner",
+   "bereich": [
+    3,
+    74,
+    15,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "HYUNDAI",
+   "name": "Inverter-Generator HY2300Si D",
+   "packung": "",
+   "preis": 359.0,
+   "alt_preis": 429.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Generator",
+   "bereich": [
+    26,
+    74,
+    38,
+    83
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Kompressor HC53DC",
+   "packung": "",
+   "preis": 199.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kompressor",
+   "bereich": [
+    53,
+    74,
+    66,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Einhell",
+   "name": "Zug-Kapp-Gehrungssäge TE-SM 8 L Dual",
+   "packung": "",
+   "preis": 149.0,
+   "alt_preis": 224.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kappsäge",
+   "bereich": [
+    75,
+    74,
+    93,
+    82
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Werkstatt-Set 6tlg.",
+   "packung": "",
+   "preis": 599.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Werkstatt-Set",
+   "bereich": [
+    3,
+    83,
+    22,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Prestige Works",
+   "name": "Werkstattwagen 70tlg. TW1100",
+   "packung": "",
+   "preis": 269.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Werkzeugwagen",
+   "bereich": [
+    28,
+    84,
+    46,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Tischfräsmaschine HF50",
+   "packung": "",
+   "preis": 199.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fräsmaschine",
+   "bereich": [
+    53,
+    85,
+    67,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "Scheppach",
+   "name": "Tischbohrmaschine DP19Vario",
+   "packung": "",
+   "preis": 179.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bohrmaschine",
+   "bereich": [
+    75,
+    83,
+    92,
+    94
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/af07599b-f74f-42cd-8eb5-a1be16ac5370/zoomlarge_page_20.jpg?impolicy=large"
+  },
+  {
+   "marke": "SUNSHARE",
+   "name": "Batterie-Speicher Glory 1,5kWh",
+   "packung": "",
+   "preis": 399.0,
+   "alt_preis": 699.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Batteriespeicher",
+   "bereich": [
+    6,
+    10,
+    30,
+    17
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "OLIKITEL",
+   "name": "Powerstation P5000 PRO",
+   "packung": "",
+   "preis": 1989.0,
+   "alt_preis": 3287.5,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Powerstation",
+   "bereich": [
+    30,
+    9,
+    43,
+    19
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "Greenland",
+   "name": "Metallgeräteschuppen Alaska",
+   "packung": "",
+   "preis": 399.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gartenschuppen",
+   "bereich": [
+    53,
+    9,
+    73,
+    18
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "Greenland",
+   "name": "Metallgeräteschuppen",
+   "packung": "",
+   "preis": 899.0,
+   "alt_preis": 1499.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gartenschuppen",
+   "bereich": [
+    75,
+    9,
+    99,
+    18
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "TECHNAXX",
+   "name": "Wildkamera 1080p TX-256",
+   "packung": "",
+   "preis": 39.99,
+   "alt_preis": 69.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wildkamera",
+   "bereich": [
+    5,
+    21,
+    28,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "HD TOOLS",
+   "name": "Kupfer-Dachschutz",
+   "packung": "",
+   "preis": 39.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Dachschutz",
+   "bereich": [
+    30,
+    22,
+    49,
+    28
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Paletten-Hubwagen 2,5t",
+   "packung": "",
+   "preis": 279.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hubwagen",
+   "bereich": [
+    53,
+    22,
+    73,
+    29
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "KRAFT",
+   "name": "Hochhubwagen 1.000 kg",
+   "packung": "",
+   "preis": 899.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hubwagen",
+   "bereich": [
+    76,
+    22,
+    92,
+    29
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Elektr. TV-Massagesessel",
+   "packung": "",
+   "preis": 299.0,
+   "alt_preis": 699.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Massagesessel",
+   "bereich": [
+    7,
+    42,
+    20,
+    51
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Elektr. Massagesessel",
+   "packung": "",
+   "preis": 799.0,
+   "alt_preis": 1999.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Massagesessel",
+   "bereich": [
+    30,
+    41,
+    42,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Kassettenbett",
+   "packung": "",
+   "preis": 29.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bettdecke",
+   "bereich": [
+    53,
+    41,
+    68,
+    50
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "7-Zonen-Komfortschaummatratze AH12, 1+1 gratis",
+   "packung": "",
+   "preis": 89.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Matratze",
+   "bereich": [
+    77,
+    40,
+    91,
+    52
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Relaxsofa-Set 3tlg.",
+   "packung": "",
+   "preis": 799.0,
+   "alt_preis": 1999.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Sofa",
+   "bereich": [
+    7,
+    55,
+    25,
+    63
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Relaxsessel",
+   "packung": "",
+   "preis": 229.0,
+   "alt_preis": 459.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Sessel",
+   "bereich": [
+    30,
+    55,
+    42,
+    64
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "ORTHO KOMFORT",
+   "name": "Visco-Nackenstützkissen",
+   "packung": "",
+   "preis": 34.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kissen",
+   "bereich": [
+    53,
+    55,
+    65,
+    62
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "SEVERIN",
+   "name": "Zyklon-Staubsauger HV 7152",
+   "packung": "",
+   "preis": 69.99,
+   "alt_preis": 119.9,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Staubsauger",
+   "bereich": [
+    77,
+    53,
+    91,
+    66
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "ECO-WAY",
+   "name": "Elektro-Senioren-mobil OENNIS 4.0",
+   "packung": "",
+   "preis": 1899.0,
+   "alt_preis": 2399.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Elektromobil",
+   "bereich": [
+    14,
+    84,
+    26,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Elektro-Carbon-Faltrollstuhl ATS2326",
+   "packung": "",
+   "preis": 1289.0,
+   "alt_preis": 1678.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Rollstuhl",
+   "bereich": [
+    30,
+    84,
+    40,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Saunahaus Telo 6",
+   "packung": "",
+   "preis": 3199.0,
+   "alt_preis": 4269.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Saunahaus",
+   "bereich": [
+    54,
+    83,
+    66,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "STRATOS",
+   "name": "Lenkschlitten",
+   "packung": "",
+   "preis": 59.99,
+   "alt_preis": 89.9,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schlitten",
+   "bereich": [
+    77,
+    84,
+    91,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "TECH-CRAFT",
+   "name": "Kraftstofftrolley 53 Liter",
+   "packung": "53 Liter",
+   "preis": 129.0,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kanister",
+   "bereich": [
+    7,
+    84,
+    20,
+    95
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Wirbelsäulenorthese",
+   "packung": "",
+   "preis": 29.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Orthese",
+   "bereich": [
+    30,
+    84,
+    43,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "LG",
+   "name": "Waschtrockner V7WD96H1A",
+   "packung": "",
+   "preis": 549.0,
+   "alt_preis": 999.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Waschtrockner",
+   "bereich": [
+    56,
+    85,
+    66,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "HOME",
+   "name": "Edelstahltisch 2 Türen & Schubladen",
+   "packung": "",
+   "preis": 299.0,
+   "alt_preis": 639.0,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Tisch",
+   "bereich": [
+    77,
+    84,
+    91,
+    92
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/3dc94ce6-14bf-470c-8b5a-8b1431463524/zoomlarge_page_21.jpg?impolicy=large"
+  },
+  {
+   "marke": "Norma Connect",
+   "name": "Smart S 5G",
+   "packung": "25 GB",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mobilfunktarif",
+   "bereich": null,
+   "seiten_bild": "https://content-media.bonial.biz/ef1148ca-5dee-4e66-a631-202ea1bf40fb/zoomlarge_page_22.jpg?impolicy=large"
+  },
+  {
+   "marke": "Norma Connect",
+   "name": "Smart M 5G",
+   "packung": "50 GB",
+   "preis": 13.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mobilfunktarif",
+   "bereich": null,
+   "seiten_bild": "https://content-media.bonial.biz/ef1148ca-5dee-4e66-a631-202ea1bf40fb/zoomlarge_page_22.jpg?impolicy=large"
+  },
+  {
+   "marke": "Norma Connect",
+   "name": "Smart L 5G",
+   "packung": "100 GB",
+   "preis": 18.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mobilfunktarif",
+   "bereich": null,
+   "seiten_bild": "https://content-media.bonial.biz/ef1148ca-5dee-4e66-a631-202ea1bf40fb/zoomlarge_page_22.jpg?impolicy=large"
+  },
+  {
+   "marke": "Norma Connect",
+   "name": "Smart Halbjahres",
+   "packung": "25 GB",
+   "preis": 29.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Mobilfunktarif",
+   "bereich": null,
+   "seiten_bild": "https://content-media.bonial.biz/ef1148ca-5dee-4e66-a631-202ea1bf40fb/zoomlarge_page_22.jpg?impolicy=large"
+  },
+  {
+   "marke": "MAUI",
+   "name": "Komfort-Hausschuhe für Damen und Herren",
+   "packung": "1 Paar",
+   "preis": 11.99,
+   "alt_preis": 22.95,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Hausschuhe",
+   "bereich": [
+    11,
+    33,
+    95,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/4de45a5d-b8c8-4f9b-9c68-5fadfc715b77/zoomlarge_page_23.jpg?impolicy=large"
+  },
+  {
+   "marke": "Rösta",
+   "name": "Röstkaffee Fein & Mild, Entkoffeiniert oder Gold",
+   "packung": "je 500 g",
+   "preis": 4.99,
+   "alt_preis": 5.49,
+   "grundpreis": 9.98,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    11,
+    30,
+    32,
+    46
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Caffeciao",
+   "name": "Espresso oder Espresso Intenso",
+   "packung": "je 1 kg",
+   "preis": 9.99,
+   "alt_preis": 10.99,
+   "grundpreis": 9.99,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    39,
+    29,
+    59,
+    44
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Caffeciao",
+   "name": "Caffè Gustoso / Crema Gustoso",
+   "packung": "je 1 kg",
+   "preis": 8.99,
+   "alt_preis": 9.99,
+   "grundpreis": 8.99,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    74,
+    29,
+    93,
+    45
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Caffeciao",
+   "name": "Caffè Classico",
+   "packung": "je 1 kg",
+   "preis": 7.99,
+   "alt_preis": 9.49,
+   "grundpreis": 7.99,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    16,
+    50,
+    28,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Caffeciao",
+   "name": "Caffè Crema & Aroma",
+   "packung": "je 1 kg",
+   "preis": 9.99,
+   "alt_preis": 10.99,
+   "grundpreis": 9.99,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    47,
+    50,
+    61,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Caffeciao",
+   "name": "Caffè Crema Dolce",
+   "packung": "je 1 kg",
+   "preis": 9.99,
+   "alt_preis": 10.99,
+   "grundpreis": 9.99,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    82,
+    50,
+    93,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Bio Sonne",
+   "name": "Bio-Röstkaffee 100% Arabica gemahlen",
+   "packung": "je 500 g",
+   "preis": 6.79,
+   "alt_preis": 7.29,
+   "grundpreis": 13.58,
+   "gp_einheit": "kg",
+   "kategorie": "Kaffee",
+   "bereich": [
+    16,
+    75,
+    28,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Trimm",
+   "name": "Orangen/Ananas Direktsaft",
+   "packung": "je 1 l, ohne Pfand",
+   "preis": 2.19,
+   "alt_preis": 2.45,
+   "grundpreis": 2.19,
+   "gp_einheit": "l",
+   "kategorie": "Saft",
+   "bereich": [
+    46,
+    74,
+    62,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Trimm",
+   "name": "Orangen Direktsaft",
+   "packung": "je 1 l, zzgl. -,25 Pfand",
+   "preis": 2.49,
+   "alt_preis": 2.59,
+   "grundpreis": 2.49,
+   "gp_einheit": "l",
+   "kategorie": "Saft",
+   "bereich": [
+    84,
+    74,
+    93,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/1a72e2f8-bdb5-4526-8780-e87079f0a875/zoomlarge_page_24.jpg?impolicy=large"
+  },
+  {
+   "marke": "Backen",
+   "name": "Backpulver",
+   "packung": "je 10x15 g",
+   "preis": 0.45,
+   "alt_preis": 0.55,
+   "grundpreis": 0.09,
+   "gp_einheit": "kg",
+   "kategorie": "Backpulver",
+   "bereich": [
+    79,
+    8,
+    95,
+    24
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Backen",
+   "name": "Hefe",
+   "packung": "je 6x7 g",
+   "preis": 0.49,
+   "alt_preis": 0.69,
+   "grundpreis": 0.16,
+   "gp_einheit": "kg",
+   "kategorie": "Hefe",
+   "bereich": [
+    18,
+    26,
+    32,
+    37
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sauberkuss",
+   "name": "Feuchte Allzwecktücher, antibakteriell",
+   "packung": "je 80 Stück",
+   "preis": 0.99,
+   "alt_preis": 1.49,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuchttücher",
+   "bereich": [
+    36,
+    27,
+    51,
+    37
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "multiTEC",
+   "name": "Recycling Zugbandsäcke",
+   "packung": "je 33x60 l / 20x120 l",
+   "preis": 2.29,
+   "alt_preis": 2.49,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Müllsäcke",
+   "bereich": [
+    79,
+    27,
+    94,
+    38
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "multiTEC",
+   "name": "Frischhaltefolie",
+   "packung": "je 75 m",
+   "preis": 0.79,
+   "alt_preis": 0.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Frischhaltefolie",
+   "bereich": [
+    5,
+    45,
+    19,
+    54
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "multiTEC",
+   "name": "Allzweck-/Gefrierbeutel mit Zip",
+   "packung": "je 15x3 l / 20x1 l",
+   "preis": 1.29,
+   "alt_preis": 1.49,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gefrierbeutel",
+   "bereich": [
+    38,
+    44,
+    52,
+    55
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "multiTEC",
+   "name": "Müllbeutel mit Tragegriffen",
+   "packung": "je 50x25 l",
+   "preis": 0.99,
+   "alt_preis": 1.15,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Müllbeutel",
+   "bereich": [
+    71,
+    44,
+    87,
+    55
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Sinnack",
+   "name": "Kaiserbrötchen, versch. Sorten",
+   "packung": "je 4x55 g",
+   "preis": 0.69,
+   "alt_preis": 0.79,
+   "grundpreis": 3.14,
+   "gp_einheit": "kg",
+   "kategorie": "Brötchen",
+   "bereich": [
+    16,
+    62,
+    32,
+    72
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Eiweißbrot",
+   "packung": "je 500 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 3.58,
+   "gp_einheit": "kg",
+   "kategorie": "Brot",
+   "bereich": [
+    51,
+    60,
+    63,
+    75
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Croissants mit Nuss-Nougat Creme",
+   "packung": "je 5x48 g",
+   "preis": 1.39,
+   "alt_preis": 1.49,
+   "grundpreis": 5.79,
+   "gp_einheit": "kg",
+   "kategorie": "Croissants",
+   "bereich": [
+    69,
+    61,
+    90,
+    69
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Goldblume",
+   "name": "Baguette-Brötchen",
+   "packung": "je 6 x 50 g oder 4 x 75 g",
+   "preis": 0.59,
+   "alt_preis": 0.69,
+   "grundpreis": 1.97,
+   "gp_einheit": "kg",
+   "kategorie": "Brötchen",
+   "bereich": [
+    18,
+    77,
+    31,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Goldblume",
+   "name": "Milchbrötchen",
+   "packung": "je 12x40 g",
+   "preis": 1.69,
+   "alt_preis": 1.85,
+   "grundpreis": 3.52,
+   "gp_einheit": "kg",
+   "kategorie": "Brötchen",
+   "bereich": [
+    50,
+    76,
+    64,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Mühlenherz",
+   "name": "Paniermehl",
+   "packung": "je 1 kg",
+   "preis": 1.49,
+   "alt_preis": 1.69,
+   "grundpreis": 1.49,
+   "gp_einheit": "kg",
+   "kategorie": "Paniermehl",
+   "bereich": [
+    81,
+    77,
+    93,
+    91
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/d5fe1c07-2129-4594-93b5-52fc0f281b94/zoomlarge_page_25.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Erdnüsse geröstet & gesalzen",
+   "packung": "500 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 3.58,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    21,
+    32,
+    49,
+    61
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6df49606-6813-4730-8be5-9fc9931857b9/zoomlarge_page_26.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Erdnüsse geröstet, ohne Salz",
+   "packung": "500 g",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 3.58,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    69,
+    32,
+    96,
+    61
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6df49606-6813-4730-8be5-9fc9931857b9/zoomlarge_page_26.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Erdnüsse geröstet & gesalzen",
+   "packung": "200 g",
+   "preis": 0.79,
+   "alt_preis": 0.99,
+   "grundpreis": 3.95,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    19,
+    64,
+    47,
+    89
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6df49606-6813-4730-8be5-9fc9931857b9/zoomlarge_page_26.jpg?impolicy=large"
+  },
+  {
+   "marke": "Pfiff",
+   "name": "Cashews, verschiedene Sorten",
+   "packung": "150 g",
+   "preis": 1.95,
+   "alt_preis": 2.25,
+   "grundpreis": 13.0,
+   "gp_einheit": "kg",
+   "kategorie": "Nüsse",
+   "bereich": [
+    54,
+    68,
+    93,
+    90
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/6df49606-6813-4730-8be5-9fc9931857b9/zoomlarge_page_26.jpg?impolicy=large"
+  }
+ ]
+}

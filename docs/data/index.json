@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T08:38+01:00",
+ "stand": "2026-12-25T18:15+01:00",
  "regionen": [
   {
    "id": "steinfurt",
@@ -7,11 +7,12 @@
    "maerkte": [
     "Aldi",
     "E center",
+    "Edeka Altenberge/Greven",
     "Kaufland",
     "Lidl",
     "Rossmann"
    ],
-   "anzahl": 1677
+   "anzahl": 2086
   },
   {
    "id": "winsen",
@@ -21,9 +22,10 @@
     "famila",
     "Kaufland",
     "Lidl",
+    "Norma",
     "Rossmann"
    ],
-   "anzahl": 1820
+   "anzahl": 2154
   },
   {
    "id": "harburg",
