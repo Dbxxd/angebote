@@ -1,54 +1,41 @@
 {
- "stand": "2026-12-24T18:18+01:00",
+ "stand": "2026-12-25T08:38+01:00",
  "regionen": [
   {
    "id": "steinfurt",
    "name": "Emsdetten / Steinfurt",
    "maerkte": [
     "Aldi",
-    "Combi",
     "E center",
-    "Edeka Altenberge/Greven",
+    "Kaufland",
     "Lidl",
-    "Netto",
-    "Penny",
     "Rossmann"
    ],
-   "anzahl": 2800
+   "anzahl": 1677
   },
   {
    "id": "winsen",
    "name": "Winsen (Luhe)",
    "maerkte": [
     "Aldi",
-    "budni",
-    "Edeka",
     "famila",
+    "Kaufland",
     "Lidl",
-    "Netto",
-    "Norma",
-    "Penny",
-    "Rewe",
     "Rossmann"
    ],
-   "anzahl": 3354
+   "anzahl": 1820
   },
   {
    "id": "harburg",
    "name": "Hamburg-Harburg",
    "maerkte": [
     "Aldi",
-    "budni",
     "dm",
-    "Edeka",
+    "Kaufland",
     "Lidl",
-    "nahkauf",
-    "Netto",
-    "Penny",
-    "Rewe",
     "Rossmann"
    ],
-   "anzahl": 3173
+   "anzahl": 1545
   }
  ]
 }
