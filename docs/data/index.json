@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T18:15+01:00",
+ "stand": "2026-12-26T08:14+01:00",
  "regionen": [
   {
    "id": "steinfurt",
@@ -12,7 +12,7 @@
     "Lidl",
     "Rossmann"
    ],
-   "anzahl": 2086
+   "anzahl": 2043
   },
   {
    "id": "winsen",
@@ -25,7 +25,7 @@
     "Norma",
     "Rossmann"
    ],
-   "anzahl": 2154
+   "anzahl": 2111
   },
   {
    "id": "harburg",
@@ -37,7 +37,7 @@
     "Lidl",
     "Rossmann"
    ],
-   "anzahl": 1545
+   "anzahl": 1502
   }
  ]
 }
