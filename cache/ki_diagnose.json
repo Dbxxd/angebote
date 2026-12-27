@@ -53,7 +53,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 28,
-   "score": 0.00068,
+   "score": 9e-05,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -72,7 +72,26 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 24,
-   "score": 0.0052,
+   "score": 0.00775,
+   "contentBadges": "list",
+   "externalTracking": "dict"
+  },
+  "5f76f528-a700-4824-b6aa-8cb65c0b2d59": {
+   "title": "Aktuelle Angebote",
+   "type": "BROCHURE",
+   "id": 2501371218,
+   "contentId": "5f76f528-a700-4824-b6aa-8cb65c0b2d59",
+   "publishedFrom": "2026-12-26T23:00:00.000+0000",
+   "publishedUntil": "2026-12-31T12:00:00.000+0000",
+   "validFrom": "2026-12-26T23:00:00.000+0000",
+   "validUntil": "2026-12-31T12:00:00.000+0000",
+   "hideValidityDate": false,
+   "adFormat": "ad_format__brochure_card_cover",
+   "adPlacement": "ad_placement__seo_brochure_box",
+   "pages": "list",
+   "publisher": "dict",
+   "pageCount": 1,
+   "score": 0.00323,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -171,5 +190,25 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
+ },
+ "Edeka Altenberge/Greven 5f76f528-a700-4824-b6aa-8cb65c0b2d59": {
+  "titel": "Aktuelle Angebote",
+  "seiten_api": 1,
+  "bilder": 1,
+  "bildgroessen": [
+   "1600x1600",
+   "2800x2800",
+   "75x96",
+   "768x1024"
+  ],
+  "seitenschluessel": [
+   "images",
+   "linkOuts",
+   "number",
+   "offers"
+  ],
+  "je_seite": [
+   3
+  ]
  }
 }

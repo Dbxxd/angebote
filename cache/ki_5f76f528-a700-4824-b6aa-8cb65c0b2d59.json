@@ -1,0 +1,64 @@
+{
+ "version": 2,
+ "markt": "Edeka Altenberge/Greven",
+ "prospekt": {
+  "id": "5f76f528-a700-4824-b6aa-8cb65c0b2d59",
+  "titel": "Aktuelle Angebote",
+  "von": "2026-12-27",
+  "bis": "2026-12-31"
+ },
+ "modell": "claude-haiku-5-5",
+ "angebote": [
+  {
+   "marke": "Comet",
+   "name": "Rocket Universe",
+   "packung": "Je Set",
+   "preis": 24.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    55,
+    1,
+    98,
+    30
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8c8a3804-c4bd-43c1-b558-d17157fdaeba/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "",
+   "name": "Family Star",
+   "packung": "Je Set",
+   "preis": 8.88,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    61,
+    42,
+    98,
+    68
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8c8a3804-c4bd-43c1-b558-d17157fdaeba/zoomlarge_page_0.jpg?impolicy=large"
+  },
+  {
+   "marke": "Comet",
+   "name": "Speed Revolution",
+   "packung": "Je Stück",
+   "preis": 12.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Feuerwerk",
+   "bereich": [
+    20,
+    61,
+    52,
+    93
+   ],
+   "seiten_bild": "https://content-media.bonial.biz/8c8a3804-c4bd-43c1-b558-d17157fdaeba/zoomlarge_page_0.jpg?impolicy=large"
+  }
+ ]
+}
