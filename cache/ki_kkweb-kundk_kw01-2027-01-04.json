@@ -1,0 +1,2478 @@
+{
+ "version": 2,
+ "markt": "K+K",
+ "prospekt": {
+  "id": "kkweb-kundk_kw01-2027-01-04",
+  "titel": "k+k_kw 01",
+  "von": "2027-01-04",
+  "bis": "2027-01-09"
+ },
+ "modell": "claude-haiku-5-5",
+ "angebote": [
+  {
+   "marke": "Jeden Tag",
+   "name": "Frische fettarme Milch 1,5%",
+   "packung": "1-l-Packung",
+   "preis": 0.79,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Milch",
+   "bereich": [
+    44,
+    1,
+    53,
+    18
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Frische Vollmilch 3,5%",
+   "packung": "1-l-Packung",
+   "preis": 0.89,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Milch",
+   "bereich": [
+    52,
+    1,
+    62,
+    18
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Deutsche Markenbutter",
+   "packung": "250-g-Packung",
+   "preis": 0.99,
+   "alt_preis": null,
+   "grundpreis": 3.96,
+   "gp_einheit": "kg",
+   "kategorie": "Butter",
+   "bereich": [
+    61,
+    5,
+    80,
+    19
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Gouda gerieben",
+   "packung": "250-g-Packung",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": 7.16,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    81,
+    6,
+    98,
+    19
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "dr. lander",
+   "name": "Herzhafter Fleischkäse, fein, backofenfertig",
+   "packung": "600-g-Schale",
+   "preis": 4.5,
+   "alt_preis": null,
+   "grundpreis": 7.5,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    1,
+    23,
+    21,
+    35
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Kasseler Schweinerückenbraten ohne Knochen, am Stück",
+   "packung": "1000 g",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    30,
+    21,
+    49,
+    30
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "",
+   "name": "1a Schnitzel aus der Schweineoberschale",
+   "packung": "1000 g",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    30,
+    32,
+    49,
+    39
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Dole",
+   "name": "Ananas Premium, extra süß, Kl. 1",
+   "packung": "je Stück",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Obst",
+   "bereich": [
+    68,
+    22,
+    79,
+    34
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Premium Cherry-Strauchtomaten, rot oder gelb",
+   "packung": "300-g-Schale",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": 9.97,
+   "gp_einheit": "kg",
+   "kategorie": "Gemüse",
+   "bereich": [
+    64,
+    35,
+    78,
+    41
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Mandarinen lose, Sorte Clemenvilla",
+   "packung": "1 kg",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": 2.99,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    78,
+    24,
+    94,
+    38
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "FRoSTA",
+   "name": "Fertiggerichte, versch. Sorten",
+   "packung": "450-g-500-g-Beutel",
+   "preis": 2.99,
+   "alt_preis": 4.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    5,
+    45,
+    21,
+    57
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Bistro Baguettes, versch. Sorten",
+   "packung": "250-g-Packung",
+   "preis": 1.49,
+   "alt_preis": 2.29,
+   "grundpreis": 5.96,
+   "gp_einheit": "kg",
+   "kategorie": "Backwaren",
+   "bereich": [
+    32,
+    45,
+    52,
+    56
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Ehrmann",
+   "name": "High Protein Pudding, versch. Sorten",
+   "packung": "200-g-Becher",
+   "preis": 0.99,
+   "alt_preis": 1.49,
+   "grundpreis": 4.95,
+   "gp_einheit": "kg",
+   "kategorie": "Dessert",
+   "bereich": [
+    56,
+    48,
+    69,
+    59
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Lieken Urkorn",
+   "name": "Fit und Vital Brote",
+   "packung": "400-500-g-Packung",
+   "preis": 1.29,
+   "alt_preis": 1.89,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Brot",
+   "bereich": [
+    78,
+    42,
+    100,
+    58
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Barilla",
+   "name": "Blue Box Spaghetti, versch. Sorten",
+   "packung": "500-g-Packung",
+   "preis": 1.0,
+   "alt_preis": 1.39,
+   "grundpreis": 2.0,
+   "gp_einheit": "kg",
+   "kategorie": "Nudeln",
+   "bereich": [
+    12,
+    66,
+    33,
+    76
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Knorr",
+   "name": "Fix, versch. Sorten",
+   "packung": "Beutel",
+   "preis": 0.49,
+   "alt_preis": 1.09,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    33,
+    62,
+    44,
+    73
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Pringles",
+   "name": "Original und andere Sorten",
+   "packung": "160-185-g-Dose",
+   "preis": 1.79,
+   "alt_preis": 2.79,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Chips",
+   "bereich": [
+    65,
+    59,
+    79,
+    76
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Coca-Cola",
+   "name": "Coca-Cola und andere Sorten",
+   "packung": "1,25-l-Flasche",
+   "preis": 0.99,
+   "alt_preis": 1.79,
+   "grundpreis": 0.79,
+   "gp_einheit": "l",
+   "kategorie": "Limonade",
+   "bereich": [
+    84,
+    60,
+    100,
+    73
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Rauch",
+   "name": "happy day Säfte, verschiedene Sorten",
+   "packung": "1-l-Tetrapack",
+   "preis": 1.79,
+   "alt_preis": 2.69,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Saft",
+   "bereich": [
+    1,
+    77,
+    11,
+    91
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Rotkäppchen",
+   "name": "Sekt oder Fruchtsecco, versch. Sorten",
+   "packung": "0,75-l-Flasche",
+   "preis": 2.99,
+   "alt_preis": 4.99,
+   "grundpreis": 3.99,
+   "gp_einheit": "l",
+   "kategorie": "Sekt",
+   "bereich": [
+    18,
+    76,
+    29,
+    91
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Freixenet",
+   "name": "Mederano oder Mia Weine, versch. Sorten und Mederano Glühwein",
+   "packung": "0,75-l-Flasche",
+   "preis": 2.99,
+   "alt_preis": 4.49,
+   "grundpreis": 3.99,
+   "gp_einheit": "l",
+   "kategorie": "Wein",
+   "bereich": [
+    34,
+    76,
+    46,
+    91
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "Veltins",
+   "name": "Pilsener, Pülleken oder Helles Lager",
+   "packung": "24 Flaschen à 0,33 l bzw. 0,5 l bzw. 0,275 l",
+   "preis": 13.99,
+   "alt_preis": 16.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Bier",
+   "bereich": [
+    62,
+    76,
+    84,
+    91
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_1.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Schweinegehacktes, frisch durchgedreht",
+   "packung": "1000g",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    33,
+    8,
+    58,
+    18
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "1a Schnitzel aus der Schweineoberschale",
+   "packung": "1000g",
+   "preis": 8.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    63,
+    0,
+    100,
+    20
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "1a Schinkenbraten, vom Schwein am Stück",
+   "packung": "1000g",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    7,
+    27,
+    34,
+    42
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Dicke fleischige Bratrippe, vom Schwein am Stück",
+   "packung": "1000g",
+   "preis": 6.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    36,
+    28,
+    65,
+    44
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Kasseler, Schweinerückenbraten ohne Knochen",
+   "packung": "1000g",
+   "preis": 9.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    67,
+    23,
+    99,
+    42
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Herzhafter Fleischkäse, fein, backofenfertig",
+   "packung": "600g Schale",
+   "preis": 4.5,
+   "alt_preis": null,
+   "grundpreis": 7.5,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    14,
+    58,
+    48,
+    76
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Bolognese oder Chili Con Carne, fix und fertig",
+   "packung": "500g Schlauchbeutel",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": 11.98,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    52,
+    49,
+    98,
+    75
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Sauerkrautpfanne mit Kasseler, vom Schwein",
+   "packung": "1000g",
+   "preis": 5.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    0,
+    78,
+    49,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Gyros, Schweinefleisch in Streifen, küchenfertig zubereitet",
+   "packung": "100g",
+   "preis": 1.09,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fleisch",
+   "bereich": [
+    59,
+    80,
+    100,
+    100
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_2.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Mediterrano Salami, am Stück oder geschnitten",
+   "packung": "100g",
+   "preis": 2.29,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wurst",
+   "bereich": [
+    20,
+    5,
+    47,
+    25
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Frischwurstaufschnitt, verschiedene Sorten",
+   "packung": "100g",
+   "preis": 1.39,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wurst",
+   "bereich": [
+    55,
+    6,
+    96,
+    22
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Nussschinken, geräuchert und ungeräuchert",
+   "packung": "100g",
+   "preis": 2.29,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Schinken",
+   "bereich": [
+    17,
+    26,
+    46,
+    41
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Wiener Würstchen im zarten Saitling",
+   "packung": "100g",
+   "preis": 1.39,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wurst",
+   "bereich": [
+    61,
+    23,
+    96,
+    37
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Schweinelachsbratenaufschnitt, Gyros-, Pfeffer-, Kasseler- mit und ohne Kräuter, Schweinebratenaufschnitt",
+   "packung": "100g",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wurst",
+   "bereich": [
+    4,
+    47,
+    47,
+    68
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Zwiebelleberwurst, herzhaft gewürzt",
+   "packung": "100g",
+   "preis": 1.29,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wurst",
+   "bereich": [
+    67,
+    59,
+    88,
+    73
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "drilander",
+   "name": "Mettwürstchen, geräuchert und ungeräuchert, Lose Ware",
+   "packung": "100g",
+   "preis": 1.29,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Wurst",
+   "bereich": [
+    58,
+    77,
+    96,
+    95
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "Leerdammer",
+   "name": "Leerdammer Original, 45% Fett i. Tr.",
+   "packung": "100g",
+   "preis": 1.69,
+   "alt_preis": 1.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Käse",
+   "bereich": [
+    0,
+    79,
+    44,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_3.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Mandarinen (Clemenvilla)",
+   "packung": "1kg",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Obst",
+   "bereich": [
+    66,
+    13,
+    98,
+    29
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Helle Tafeltrauben",
+   "packung": "500g Packung",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": 5.98,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    3,
+    33,
+    34,
+    47
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "Dole",
+   "name": "Ananas Premium",
+   "packung": "je Stück",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Obst",
+   "bereich": [
+    47,
+    31,
+    66,
+    50
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "Bloss",
+   "name": "Tafeläpfel",
+   "packung": "1kg",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Obst",
+   "bereich": [
+    77,
+    35,
+    97,
+    50
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Bio-Zitronen",
+   "packung": "500g Netz",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": 3.98,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    5,
+    54,
+    33,
+    67
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Premium Cherrystrauchtomaten",
+   "packung": "300g Schale",
+   "preis": 2.99,
+   "alt_preis": null,
+   "grundpreis": 9.97,
+   "gp_einheit": "kg",
+   "kategorie": "Gemüse",
+   "bereich": [
+    43,
+    58,
+    65,
+    71
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Kiwi Gold",
+   "packung": "2er Packung",
+   "preis": 1.49,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Obst",
+   "bereich": [
+    69,
+    53,
+    97,
+    72
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Eisbergsalat",
+   "packung": "je Stück",
+   "preis": 1.49,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gemüse",
+   "bereich": [
+    3,
+    80,
+    33,
+    93
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Qualitätskartoffeln Drillinge",
+   "packung": "1kg Netz",
+   "preis": 1.99,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gemüse",
+   "bereich": [
+    36,
+    78,
+    66,
+    93
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "",
+   "name": "Lauchzwiebeln",
+   "packung": "je Bund",
+   "preis": 0.79,
+   "alt_preis": null,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gemüse",
+   "bereich": [
+    78,
+    74,
+    99,
+    92
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_4.jpg"
+  },
+  {
+   "marke": "iglo",
+   "name": "Fischstäbchen oder Backfisch-Stäbchen",
+   "packung": "15 Stück = 450g oder 13 Stück = 364g Packung",
+   "preis": 2.99,
+   "alt_preis": 4.89,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Fisch",
+   "bereich": [
+    3,
+    2,
+    55,
+    27
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Suprema, verschiedene Sorten",
+   "packung": "475g – 540g Packung",
+   "preis": 3.99,
+   "alt_preis": 5.49,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Pizza",
+   "bereich": [
+    68,
+    5,
+    98,
+    26
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Bistro Baguettes, versch. Sorten",
+   "packung": "250g Packung",
+   "preis": 1.49,
+   "alt_preis": 2.29,
+   "grundpreis": 5.96,
+   "gp_einheit": "kg",
+   "kategorie": "Baguette",
+   "bereich": [
+    21,
+    29,
+    60,
+    38
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "agrarfrost",
+   "name": "Kroketten Lust oder Kartoffel Lust Kartoffelpuffer",
+   "packung": "600g Beutel",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": 3.32,
+   "gp_einheit": "kg",
+   "kategorie": "Kartoffelprodukt",
+   "bereich": [
+    11,
+    38,
+    61,
+    57
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "FRoSTA",
+   "name": "Veggie, verschiedene Sorten",
+   "packung": "500g Beutel",
+   "preis": 2.99,
+   "alt_preis": 4.69,
+   "grundpreis": 5.98,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    74,
+    30,
+    97,
+    46
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Korn Mark",
+   "name": "Sandwich Weizen oder Vollkorn",
+   "packung": "750g Packung",
+   "preis": 1.49,
+   "alt_preis": null,
+   "grundpreis": 1.99,
+   "gp_einheit": "kg",
+   "kategorie": "Brot",
+   "bereich": [
+    10,
+    72,
+    25,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Langnese",
+   "name": "Flotte Biene, verschiedene Sorten",
+   "packung": "250g Flasche",
+   "preis": 2.99,
+   "alt_preis": 3.79,
+   "grundpreis": 11.96,
+   "gp_einheit": "kg",
+   "kategorie": "Honig",
+   "bereich": [
+    33,
+    58,
+    62,
+    82
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Langnese",
+   "name": "Flotte Biene Frühlingsblüten- und Waldhonig",
+   "packung": "250g Flasche",
+   "preis": 3.49,
+   "alt_preis": 3.99,
+   "grundpreis": 13.96,
+   "gp_einheit": "kg",
+   "kategorie": "Honig",
+   "bereich": [
+    52,
+    60,
+    63,
+    74
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Lieken Urkorn",
+   "name": "Fit und Vital Brote",
+   "packung": "400g – 500g Packung",
+   "preis": 1.29,
+   "alt_preis": 1.89,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Brot",
+   "bereich": [
+    41,
+    80,
+    63,
+    98
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Mestemacher",
+   "name": "High Protein",
+   "packung": "250g Packung",
+   "preis": 1.69,
+   "alt_preis": 1.99,
+   "grundpreis": 6.76,
+   "gp_einheit": "kg",
+   "kategorie": "Brot",
+   "bereich": [
+    80,
+    88,
+    98,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_5.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Naturjoghurt, fettarm",
+   "packung": "500g Becher",
+   "preis": 0.79,
+   "alt_preis": null,
+   "grundpreis": 1.58,
+   "gp_einheit": "kg",
+   "kategorie": "Joghurt",
+   "bereich": [
+    14,
+    19,
+    30,
+    43
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Naturjoghurt, mild",
+   "packung": "500g Becher",
+   "preis": 0.89,
+   "alt_preis": null,
+   "grundpreis": 1.78,
+   "gp_einheit": "kg",
+   "kategorie": "Joghurt",
+   "bereich": [
+    35,
+    17,
+    47,
+    37
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Smoothie, verschiedene Sorten",
+   "packung": "250g Flasche",
+   "preis": 1.19,
+   "alt_preis": null,
+   "grundpreis": 4.76,
+   "gp_einheit": "kg",
+   "kategorie": "Saft",
+   "bereich": [
+    54,
+    16,
+    84,
+    37
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Sonnenblumen Margarine",
+   "packung": "500g Packung",
+   "preis": 1.49,
+   "alt_preis": null,
+   "grundpreis": 2.98,
+   "gp_einheit": "kg",
+   "kategorie": "Margarine",
+   "bereich": [
+    71,
+    41,
+    96,
+    55
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Sonnenmais",
+   "packung": "425ml Dose",
+   "preis": 0.99,
+   "alt_preis": null,
+   "grundpreis": 3.47,
+   "gp_einheit": "kg",
+   "kategorie": "Konserve",
+   "bereich": [
+    13,
+    56,
+    30,
+    71
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Speisequark mager",
+   "packung": "500g Becher",
+   "preis": 1.19,
+   "alt_preis": null,
+   "grundpreis": 2.38,
+   "gp_einheit": "kg",
+   "kategorie": "Quark",
+   "bereich": [
+    42,
+    54,
+    61,
+    72
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Frischkäse, verschiedene Sorten",
+   "packung": "300g Schale",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": 5.97,
+   "gp_einheit": "kg",
+   "kategorie": "Frischkäse",
+   "bereich": [
+    74,
+    60,
+    94,
+    71
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Erbsen mit Möhrchen",
+   "packung": "425ml Dose",
+   "preis": 0.89,
+   "alt_preis": null,
+   "grundpreis": 3.39,
+   "gp_einheit": "kg",
+   "kategorie": "Konserve",
+   "bereich": [
+    14,
+    75,
+    27,
+    94
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Gouda gerieben",
+   "packung": "250g Packung",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": 7.16,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    42,
+    75,
+    62,
+    95
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Gouda jung Scheiben",
+   "packung": "250g Packung",
+   "preis": 1.79,
+   "alt_preis": null,
+   "grundpreis": 7.16,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    79,
+    75,
+    95,
+    96
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "Jeden Tag",
+   "name": "Gemüsebeutel, verschiedene Sorten (außer Broccoli)",
+   "packung": "1kg Beutel",
+   "preis": 2.49,
+   "alt_preis": null,
+   "grundpreis": 2.49,
+   "gp_einheit": "kg",
+   "kategorie": "Tiefkühlgemüse",
+   "bereich": [
+    6,
+    78,
+    96,
+    98
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_6.jpg"
+  },
+  {
+   "marke": "alpro",
+   "name": "Soja-Joghurtalternative",
+   "packung": "400g Becher",
+   "preis": 1.69,
+   "alt_preis": 1.99,
+   "grundpreis": 4.23,
+   "gp_einheit": "kg",
+   "kategorie": "Joghurt",
+   "bereich": [
+    13,
+    5,
+    55,
+    24
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Ehrmann",
+   "name": "High Protein Pudding",
+   "packung": "200g Becher",
+   "preis": 0.99,
+   "alt_preis": 1.49,
+   "grundpreis": 4.95,
+   "gp_einheit": "kg",
+   "kategorie": "Pudding",
+   "bereich": [
+    12,
+    23,
+    33,
+    40
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Rotkäppchen",
+   "name": "Camembert Natur",
+   "packung": "125g Packung",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 14.32,
+   "gp_einheit": "kg",
+   "kategorie": "Käse",
+   "bereich": [
+    40,
+    26,
+    55,
+    38
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "JAMÓN SERRANO",
+   "name": "Schinken",
+   "packung": "80g Packung",
+   "preis": 1.79,
+   "alt_preis": 1.99,
+   "grundpreis": 22.38,
+   "gp_einheit": "kg",
+   "kategorie": "Schinken",
+   "bereich": [
+    13,
+    41,
+    31,
+    56
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "MÜLLER's",
+   "name": "Heidefrühstück original",
+   "packung": "80g Packung",
+   "preis": 1.49,
+   "alt_preis": 1.69,
+   "grundpreis": 18.63,
+   "gp_einheit": "kg",
+   "kategorie": "Wurst",
+   "bereich": [
+    41,
+    42,
+    54,
+    56
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "HENGLEIN",
+   "name": "Reibekuchenteig",
+   "packung": "1kg Eimer",
+   "preis": 2.79,
+   "alt_preis": 3.49,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Teig",
+   "bereich": [
+    77,
+    8,
+    98,
+    26
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "agrarfrost",
+   "name": "Kartoffel Lust Kartoffelpuffer",
+   "packung": "600g Packung",
+   "preis": 1.99,
+   "alt_preis": 2.69,
+   "grundpreis": 3.32,
+   "gp_einheit": "kg",
+   "kategorie": "Kartoffelpuffer",
+   "bereich": [
+    67,
+    27,
+    98,
+    38
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "HAK Pink Lady",
+   "name": "Apfelmus",
+   "packung": "370ml Glas",
+   "preis": 1.49,
+   "alt_preis": 2.49,
+   "grundpreis": 4.03,
+   "gp_einheit": "l",
+   "kategorie": "Apfelmus",
+   "bereich": [
+    83,
+    43,
+    98,
+    57
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Vitalis Müsli oder Paula Müslispaß",
+   "packung": "330g – 600g Packung",
+   "preis": 2.99,
+   "alt_preis": 3.99,
+   "grundpreis": 4.98,
+   "gp_einheit": "kg",
+   "kategorie": "Müsli",
+   "bereich": [
+    16,
+    60,
+    44,
+    78
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Meßmer",
+   "name": "Ländertees, Wohlfühltees",
+   "packung": "20er Beutel / Packung",
+   "preis": 1.79,
+   "alt_preis": 2.45,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Tee",
+   "bereich": [
+    66,
+    58,
+    96,
+    82
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Kellogg's",
+   "name": "Cerealien",
+   "packung": "375g – 500g Packung",
+   "preis": 3.49,
+   "alt_preis": 4.49,
+   "grundpreis": 6.98,
+   "gp_einheit": "kg",
+   "kategorie": "Cerealien",
+   "bereich": [
+    12,
+    79,
+    29,
+    98
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Kölln",
+   "name": "Flocken oder Echte Kölln Kernige",
+   "packung": "500g Packung",
+   "preis": 1.39,
+   "alt_preis": 1.69,
+   "grundpreis": 2.78,
+   "gp_einheit": "kg",
+   "kategorie": "Haferflocken",
+   "bereich": [
+    37,
+    79,
+    60,
+    98
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "TEEKANNE",
+   "name": "Kräuter- oder Früchtetee",
+   "packung": "40er / 50er Beutel / Packung",
+   "preis": 2.99,
+   "alt_preis": 3.49,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Tee",
+   "bereich": [
+    74,
+    85,
+    96,
+    96
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_7.jpg"
+  },
+  {
+   "marke": "Knorr",
+   "name": "Fix",
+   "packung": "je Beutel",
+   "preis": 0.49,
+   "alt_preis": 1.09,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    14,
+    20,
+    30,
+    34
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Knorr",
+   "name": "Salatkrönung",
+   "packung": "5er Beutel",
+   "preis": 0.99,
+   "alt_preis": 1.59,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Gewürz",
+   "bereich": [
+    14,
+    34,
+    40,
+    46
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Knorr",
+   "name": "Feinschmecker Suppen",
+   "packung": "je Beutel",
+   "preis": 1.19,
+   "alt_preis": 1.59,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Suppe",
+   "bereich": [
+    15,
+    47,
+    47,
+    61
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Barilla",
+   "name": "Blue Box Spaghetti (5 für 5.00)",
+   "packung": "500g Packung",
+   "preis": 5.0,
+   "alt_preis": 9.95,
+   "grundpreis": 2.0,
+   "gp_einheit": "kg",
+   "kategorie": "Nudeln",
+   "bereich": [
+    41,
+    12,
+    75,
+    36
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Barilla",
+   "name": "klassische Saucen",
+   "packung": "400g Glas",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 6.23,
+   "gp_einheit": "kg",
+   "kategorie": "Soße",
+   "bereich": [
+    83,
+    18,
+    95,
+    34
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Erasco",
+   "name": "Hühner-Nudeltopf",
+   "packung": "800g Dose",
+   "preis": 2.49,
+   "alt_preis": 3.39,
+   "grundpreis": 3.11,
+   "gp_einheit": "kg",
+   "kategorie": "Eintopf",
+   "bereich": [
+    49,
+    38,
+    89,
+    60
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Kinder",
+   "name": "Tronky",
+   "packung": "5er 90g Packung",
+   "preis": 1.99,
+   "alt_preis": 2.39,
+   "grundpreis": 22.11,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    16,
+    68,
+    31,
+    79
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Kinder",
+   "name": "Happy Hippo Cacao oder Haselnuss",
+   "packung": "5er 103,5g Packung",
+   "preis": 1.99,
+   "alt_preis": 2.69,
+   "grundpreis": 19.23,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    45,
+    65,
+    68,
+    83
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Kinder",
+   "name": "Country",
+   "packung": "9er 211,5g Packung",
+   "preis": 2.99,
+   "alt_preis": 3.49,
+   "grundpreis": 14.14,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    13,
+    81,
+    34,
+    94
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "hanuta",
+   "name": "hanuta",
+   "packung": "10er 220g Packung",
+   "preis": 2.79,
+   "alt_preis": 3.29,
+   "grundpreis": 12.68,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    40,
+    83,
+    67,
+    96
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "DeBeukelaer",
+   "name": "Prinzen Rolle Schoko und andere Sorten",
+   "packung": "352g – 400g Rolle",
+   "preis": 1.99,
+   "alt_preis": 2.49,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Keks",
+   "bereich": [
+    75,
+    64,
+    100,
+    96
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_8.jpg"
+  },
+  {
+   "marke": "Mirácoli",
+   "name": "Spaghetti oder Maccaroni",
+   "packung": "360-380-g-Packung",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Fertiggericht",
+   "bereich": [
+    13,
+    3,
+    23,
+    33
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Sonnen Bassermann",
+   "name": "Ochsenschwanz-Suppe und andere Sorten",
+   "packung": "384-ml-Dose",
+   "preis": 1.99,
+   "alt_preis": 2.59,
+   "grundpreis": 5.18,
+   "gp_einheit": "l",
+   "kategorie": "Suppe",
+   "bereich": [
+    35,
+    9,
+    50,
+    31
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Müller's Mühle",
+   "name": "Teller Linsen und andere Sorten",
+   "packung": "500-g-Packung",
+   "preis": 1.99,
+   "alt_preis": 2.69,
+   "grundpreis": 3.98,
+   "gp_einheit": "kg",
+   "kategorie": "Hülsenfrüchte",
+   "bereich": [
+    60,
+    9,
+    96,
+    33
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Heinz",
+   "name": "Beanz verschiedene Sorten",
+   "packung": "415-g-Dose",
+   "preis": 1.49,
+   "alt_preis": 2.29,
+   "grundpreis": 3.59,
+   "gp_einheit": "kg",
+   "kategorie": "Konserven",
+   "bereich": [
+    21,
+    35,
+    46,
+    56
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Werder",
+   "name": "Paprika Sauce oder Paprika Sauce Hot",
+   "packung": "500-g-Glas",
+   "preis": 1.49,
+   "alt_preis": 1.99,
+   "grundpreis": 2.98,
+   "gp_einheit": "kg",
+   "kategorie": "Soße",
+   "bereich": [
+    63,
+    34,
+    89,
+    57
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Mikado",
+   "name": "Pflaumen halbe Frucht, leicht gezuckert",
+   "packung": "720-ml-Glas",
+   "preis": 1.11,
+   "alt_preis": 1.39,
+   "grundpreis": 2.88,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    12,
+    59,
+    27,
+    87
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Del Monte",
+   "name": "Mandarin-Orangen in Saft oder leicht gezuckert",
+   "packung": "314-ml-Dose",
+   "preis": 1.59,
+   "alt_preis": 1.99,
+   "grundpreis": 9.09,
+   "gp_einheit": "kg",
+   "kategorie": "Obst",
+   "bereich": [
+    39,
+    51,
+    53,
+    87
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Dr. Oetker",
+   "name": "Paradies Creme verschiedene Sorten",
+   "packung": "60-74-g-Packung",
+   "preis": 0.99,
+   "alt_preis": 1.29,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Dessert",
+   "bereich": [
+    69,
+    60,
+    94,
+    84
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "reis-fit",
+   "name": "Risbellis versch. Sorten",
+   "packung": "40-g-Packung",
+   "preis": 0.99,
+   "alt_preis": 1.39,
+   "grundpreis": 24.75,
+   "gp_einheit": "kg",
+   "kategorie": "Snack",
+   "bereich": [
+    13,
+    83,
+    37,
+    98
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "FRITT",
+   "name": "Kaustreifen versch. Sorten, 6er",
+   "packung": "6er à 70-g-Packung",
+   "preis": 0.69,
+   "alt_preis": 0.95,
+   "grundpreis": 9.86,
+   "gp_einheit": "kg",
+   "kategorie": "Süßware",
+   "bereich": [
+    48,
+    84,
+    60,
+    100
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Maryland",
+   "name": "Snack Nüsse oder Studentenfutter verschiedene Sorten",
+   "packung": "275-300-g-Dose",
+   "preis": 2.99,
+   "alt_preis": 3.79,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Snack",
+   "bereich": [
+    72,
+    82,
+    96,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "TUC",
+   "name": "Original und andere Sorten",
+   "packung": "100-g-Packung",
+   "preis": 0.99,
+   "alt_preis": 1.49,
+   "grundpreis": 9.9,
+   "gp_einheit": "kg",
+   "kategorie": "Kräcker",
+   "bereich": [
+    13,
+    85,
+    38,
+    98
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Doritos",
+   "name": "Nacho Cheese und andere Sorten",
+   "packung": "110-g-Beutel",
+   "preis": 1.49,
+   "alt_preis": 1.99,
+   "grundpreis": 13.55,
+   "gp_einheit": "kg",
+   "kategorie": "Chips",
+   "bereich": [
+    45,
+    85,
+    61,
+    100
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "Pringles",
+   "name": "Original und andere Sorten",
+   "packung": "160-185-g-Dose",
+   "preis": 1.79,
+   "alt_preis": 2.79,
+   "grundpreis": null,
+   "gp_einheit": "kg",
+   "kategorie": "Chips",
+   "bereich": [
+    71,
+    88,
+    96,
+    100
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_9.jpg"
+  },
+  {
+   "marke": "NIVEA",
+   "name": "Pflegedusche",
+   "packung": "250ml Flasche",
+   "preis": 1.99,
+   "alt_preis": 2.69,
+   "grundpreis": 7.96,
+   "gp_einheit": "l",
+   "kategorie": "Duschgel",
+   "bereich": [
+    11,
+    3,
+    32,
+    21
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "NIVEA",
+   "name": "Deospray",
+   "packung": "150ml",
+   "preis": 2.49,
+   "alt_preis": 3.79,
+   "grundpreis": 16.6,
+   "gp_einheit": "l",
+   "kategorie": "Deodorant",
+   "bereich": [
+    52,
+    3,
+    57,
+    21
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "NIVEA",
+   "name": "Roll-on",
+   "packung": "50ml Dose",
+   "preis": 3.49,
+   "alt_preis": 4.29,
+   "grundpreis": 69.8,
+   "gp_einheit": "l",
+   "kategorie": "Deodorant",
+   "bereich": [
+    42,
+    8,
+    50,
+    21
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Schwarzkopf GLISS",
+   "name": "Kur Shampoo oder Spülung",
+   "packung": "250ml / 200ml Flasche",
+   "preis": 2.49,
+   "alt_preis": 2.99,
+   "grundpreis": 9.96,
+   "gp_einheit": "l",
+   "kategorie": "Haarpflege",
+   "bereich": [
+    80,
+    3,
+    97,
+    21
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Odol med 3",
+   "name": "Zahnpasta Advanced",
+   "packung": "75ml Tube",
+   "preis": 2.29,
+   "alt_preis": 2.99,
+   "grundpreis": 30.53,
+   "gp_einheit": "l",
+   "kategorie": "Zahnpasta",
+   "bereich": [
+    3,
+    30,
+    32,
+    42
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "LISTERINE",
+   "name": "Mundspülung Basis",
+   "packung": "500ml Flasche",
+   "preis": 2.99,
+   "alt_preis": 3.99,
+   "grundpreis": 5.98,
+   "gp_einheit": "l",
+   "kategorie": "Mundspülung",
+   "bereich": [
+    44,
+    23,
+    61,
+    41
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "head & shoulders",
+   "name": "Shampoo oder 2in1",
+   "packung": "250ml / 225ml Flasche",
+   "preis": 3.49,
+   "alt_preis": 4.29,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Shampoo",
+   "bereich": [
+    80,
+    23,
+    97,
+    41
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "ARIEL",
+   "name": "Waschmittel Pulver / Flüssig oder All-in-1 Pods",
+   "packung": "15 WL / 20 WL",
+   "preis": 4.99,
+   "alt_preis": 6.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Waschmittel",
+   "bereich": [
+    3,
+    50,
+    32,
+    63
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Persil",
+   "name": "Waschmittel Pulver oder Flüssig",
+   "packung": "50 WL / 45 WL",
+   "preis": 9.99,
+   "alt_preis": 15.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Waschmittel",
+   "bereich": [
+    47,
+    44,
+    64,
+    62
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Kuschelweich",
+   "name": "Weichspüler",
+   "packung": "43 WL",
+   "preis": 1.69,
+   "alt_preis": 1.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Weichspüler",
+   "bereich": [
+    78,
+    44,
+    97,
+    62
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "SAGROTAN",
+   "name": "Reiniger",
+   "packung": "750ml / 1,5l Flasche",
+   "preis": 2.79,
+   "alt_preis": 3.79,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Reiniger",
+   "bereich": [
+    12,
+    65,
+    32,
+    79
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Domestos",
+   "name": "WC Gel",
+   "packung": "750ml Flasche",
+   "preis": 1.69,
+   "alt_preis": 2.19,
+   "grundpreis": 2.25,
+   "gp_einheit": "l",
+   "kategorie": "WC-Reiniger",
+   "bereich": [
+    50,
+    65,
+    64,
+    83
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Domestos",
+   "name": "WC Stein",
+   "packung": "55g Packung",
+   "preis": 1.29,
+   "alt_preis": 1.99,
+   "grundpreis": 23.46,
+   "gp_einheit": "kg",
+   "kategorie": "WC-Reiniger",
+   "bereich": [
+    76,
+    64,
+    97,
+    80
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "PURINA GOURMET",
+   "name": "Nassnahrung für Katzen Gold oder Perle",
+   "packung": "85g Dose / Pouch",
+   "preis": 0.49,
+   "alt_preis": 0.69,
+   "grundpreis": 5.77,
+   "gp_einheit": "kg",
+   "kategorie": "Katzenfutter",
+   "bereich": [
+    3,
+    85,
+    23,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Cesar",
+   "name": "Nassnahrung für Hunde",
+   "packung": "150g Schale",
+   "preis": 0.79,
+   "alt_preis": 0.99,
+   "grundpreis": 5.27,
+   "gp_einheit": "kg",
+   "kategorie": "Hundefutter",
+   "bereich": [
+    42,
+    85,
+    64,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "HiPP",
+   "name": "Hippis",
+   "packung": "100g Quetschbeutel",
+   "preis": 1.11,
+   "alt_preis": 1.29,
+   "grundpreis": 11.1,
+   "gp_einheit": "kg",
+   "kategorie": "Babynahrung",
+   "bereich": [
+    76,
+    85,
+    97,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_10.jpg"
+  },
+  {
+   "marke": "Rotwild",
+   "name": "Dornfelder halbtrocken",
+   "packung": "0,75l Flasche",
+   "preis": 2.99,
+   "alt_preis": 3.99,
+   "grundpreis": 3.99,
+   "gp_einheit": "l",
+   "kategorie": "Wein",
+   "bereich": [
+    10,
+    6,
+    19,
+    35
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Leonhard Müller",
+   "name": "Weißer Burgunder trocken",
+   "packung": "0,75l Flasche",
+   "preis": 2.99,
+   "alt_preis": 3.99,
+   "grundpreis": 3.99,
+   "gp_einheit": "l",
+   "kategorie": "Wein",
+   "bereich": [
+    26,
+    6,
+    37,
+    35
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Freixenet",
+   "name": "Mederano oder Mia Weine",
+   "packung": "0,75l Flasche",
+   "preis": 2.99,
+   "alt_preis": 4.49,
+   "grundpreis": 3.99,
+   "gp_einheit": "l",
+   "kategorie": "Wein",
+   "bereich": [
+    44,
+    6,
+    72,
+    35
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Gerstacker",
+   "name": "Nürnberger Christkindles Glühwein",
+   "packung": "1l Flasche",
+   "preis": 3.49,
+   "alt_preis": 3.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Glühwein",
+   "bereich": [
+    86,
+    5,
+    98,
+    35
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Verpoorten",
+   "name": "Eierlikör",
+   "packung": "0,7l Flasche",
+   "preis": 10.99,
+   "alt_preis": 13.99,
+   "grundpreis": 15.7,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    12,
+    38,
+    22,
+    66
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Lillet",
+   "name": "Blanc oder Rosé",
+   "packung": "0,75l Flasche",
+   "preis": 12.99,
+   "alt_preis": 15.99,
+   "grundpreis": 17.32,
+   "gp_einheit": "l",
+   "kategorie": "Aperitif",
+   "bereich": [
+    37,
+    38,
+    63,
+    66
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Rotkäppchen",
+   "name": "Sekt oder Fruchtsecco",
+   "packung": "0,75l Flasche",
+   "preis": 2.99,
+   "alt_preis": 4.99,
+   "grundpreis": 3.99,
+   "gp_einheit": "l",
+   "kategorie": "Sekt",
+   "bereich": [
+    74,
+    38,
+    97,
+    66
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Gorbatschow",
+   "name": "Wodka",
+   "packung": "0,7l Flasche",
+   "preis": 6.99,
+   "alt_preis": 9.79,
+   "grundpreis": 9.99,
+   "gp_einheit": "l",
+   "kategorie": "Spirituose",
+   "bereich": [
+    10,
+    70,
+    20,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Wollbrink",
+   "name": "Saure Kirsche oder Pflaume",
+   "packung": "0,7l Flasche",
+   "preis": 4.49,
+   "alt_preis": 5.99,
+   "grundpreis": 6.41,
+   "gp_einheit": "l",
+   "kategorie": "Likör",
+   "bereich": [
+    31,
+    70,
+    42,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Strothmann",
+   "name": "Weizenkorn",
+   "packung": "0,7l Flasche",
+   "preis": 5.49,
+   "alt_preis": 7.29,
+   "grundpreis": 7.84,
+   "gp_einheit": "l",
+   "kategorie": "Spirituose",
+   "bereich": [
+    50,
+    70,
+    60,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Strothmann",
+   "name": "Kräuter",
+   "packung": "0,7l Flasche",
+   "preis": 5.99,
+   "alt_preis": 7.79,
+   "grundpreis": 8.56,
+   "gp_einheit": "l",
+   "kategorie": "Spirituose",
+   "bereich": [
+    63,
+    70,
+    73,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Jim Beam",
+   "name": "Bourbon Whiskey White, Honey und andere Sorten",
+   "packung": "0,7l Flasche",
+   "preis": 11.99,
+   "alt_preis": 15.99,
+   "grundpreis": 17.13,
+   "gp_einheit": "l",
+   "kategorie": "Spirituose",
+   "bereich": [
+    85,
+    70,
+    97,
+    97
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_11.jpg"
+  },
+  {
+   "marke": "Melitta",
+   "name": "Bella Crema Bohnen",
+   "packung": "1 kg",
+   "preis": 11.99,
+   "alt_preis": 17.99,
+   "grundpreis": null,
+   "gp_einheit": "",
+   "kategorie": "Kaffee",
+   "bereich": [
+    54,
+    1,
+    94,
+    27
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Burgwallbronn",
+   "name": "First Class Classic, Medium oder Naturelle",
+   "packung": "12 PET-Flaschen à 1 l",
+   "preis": 4.99,
+   "alt_preis": 5.99,
+   "grundpreis": 0.42,
+   "gp_einheit": "l",
+   "kategorie": "Mineralwasser",
+   "bereich": [
+    5,
+    35,
+    38,
+    55
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Rheinfels Quelle",
+   "name": "Klassik, Medium oder Lemon",
+   "packung": "12 Glasflaschen à 0,7 l / 12 PET-Flaschen à 0,75 l",
+   "preis": 5.99,
+   "alt_preis": 6.49,
+   "grundpreis": 0.71,
+   "gp_einheit": "l",
+   "kategorie": "Mineralwasser",
+   "bereich": [
+    38,
+    35,
+    69,
+    56
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Volvic",
+   "name": "Naturell",
+   "packung": "6 x 1,5 l PET-Flaschen",
+   "preis": 4.99,
+   "alt_preis": 8.34,
+   "grundpreis": 0.55,
+   "gp_einheit": "l",
+   "kategorie": "Mineralwasser",
+   "bereich": [
+    77,
+    28,
+    99,
+    55
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Powerade",
+   "name": "Mountain Blast",
+   "packung": "0,5 l Flasche",
+   "preis": 1.11,
+   "alt_preis": 1.79,
+   "grundpreis": 2.22,
+   "gp_einheit": "l",
+   "kategorie": "Sportgetränk",
+   "bereich": [
+    6,
+    36,
+    36,
+    66
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Erdinger",
+   "name": "Alkoholfrei, versch. Sorten",
+   "packung": "6er Träger à 0,33 l Flaschen",
+   "preis": 4.49,
+   "alt_preis": 5.99,
+   "grundpreis": 2.27,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    27,
+    62,
+    60,
+    86
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Veltins",
+   "name": "Pilsener 0,0%, Radler 0,0% und Pülleken 0,0% oder Fassbrause, versch. Sorten",
+   "packung": "6er Träger à 0,33 l Flaschen",
+   "preis": 4.49,
+   "alt_preis": 4.99,
+   "grundpreis": 2.27,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    67,
+    62,
+    98,
+    88
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Paulaner",
+   "name": "Spezi",
+   "packung": "20 Flaschen à 0,5 l",
+   "preis": 12.99,
+   "alt_preis": 17.99,
+   "grundpreis": 1.3,
+   "gp_einheit": "l",
+   "kategorie": "Erfrischungsgetränk",
+   "bereich": [
+    30,
+    80,
+    62,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  },
+  {
+   "marke": "Kronsberg",
+   "name": "Pilsener, Kiste (Gratis-Zugabe berücksichtigt, ohne Pfand)",
+   "packung": "24/20 Flaschen à 0,33 l / 0,5 l",
+   "preis": 4.5,
+   "alt_preis": 9.99,
+   "grundpreis": 1.14,
+   "gp_einheit": "l",
+   "kategorie": "Bier",
+   "bereich": [
+    72,
+    80,
+    99,
+    99
+   ],
+   "seiten_bild": "https://www.klaas-und-kock.de/kataloge/blaetterkatalog/catalogs/kundk_kw01/large/bk_12.jpg"
+  }
+ ]
+}

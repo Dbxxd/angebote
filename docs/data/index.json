@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T17:58+01:00",
+ "stand": "2026-12-28T09:03+01:00",
  "regionen": [
   {
    "id": "steinfurt",
@@ -9,13 +9,14 @@
     "Combi",
     "E center",
     "Edeka Altenberge/Greven",
+    "K+K",
     "Kaufland",
     "Lidl",
     "Netto",
     "Penny",
     "Rossmann"
    ],
-   "anzahl": 3323
+   "anzahl": 3467
   },
   {
    "id": "winsen",

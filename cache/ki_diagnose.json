@@ -19,25 +19,6 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   },
-  "7868eef3-459e-4933-945c-2aea583e066c": {
-   "title": "jetzt bis zu 15€ SPAREN",
-   "type": "DYNAMIC",
-   "id": 2501326935,
-   "contentId": "7868eef3-459e-4933-945c-2aea583e066c",
-   "publishedFrom": "2026-11-22T23:00:00.000+0000",
-   "publishedUntil": "2026-12-27T22:00:00.000+0000",
-   "validFrom": "2026-11-22T23:00:00.000+0000",
-   "validUntil": "2026-12-27T22:00:00.000+0000",
-   "hideValidityDate": false,
-   "adFormat": "ad_format__brochure_card_cover",
-   "adPlacement": "ad_placement__seo_brochure_box",
-   "pages": "list",
-   "publisher": "dict",
-   "pageCount": 1,
-   "score": 0,
-   "contentBadges": "list",
-   "externalTracking": "dict"
-  },
   "f5b31075-4199-42a1-8cb4-f26b68f42755": {
    "title": "Aktuelle Angebote",
    "type": "BROCHURE",
@@ -53,7 +34,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 28,
-   "score": 0.00053,
+   "score": 0.00274,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -72,7 +53,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 24,
-   "score": 0.00356,
+   "score": 0.02005,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -91,7 +72,7 @@
    "pages": "list",
    "publisher": "dict",
    "pageCount": 1,
-   "score": 0.00122,
+   "score": 0.00514,
    "contentBadges": "list",
    "externalTracking": "dict"
   },
@@ -190,5 +171,30 @@
    "contentBadges": "list",
    "externalTracking": "dict"
   }
+ },
+ "K+K kkweb-kundk_kw01-2027-01-04": {
+  "titel": "k+k_kw 01",
+  "seiten_api": 12,
+  "bilder": 12,
+  "bildgroessen": [
+   "1600x1600"
+  ],
+  "seitenschluessel": [
+   "images"
+  ],
+  "je_seite": [
+   22,
+   9,
+   8,
+   10,
+   10,
+   11,
+   13,
+   11,
+   14,
+   16,
+   12,
+   9
+  ]
  }
 }
