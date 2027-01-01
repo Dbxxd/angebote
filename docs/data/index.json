@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T18:55+01:00",
+ "stand": "2027-01-01T09:12+01:00",
  "regionen": [
   {
    "id": "steinfurt",
@@ -13,10 +13,9 @@
     "Kaufland",
     "Lidl",
     "Netto",
-    "Penny",
-    "Rossmann"
+    "Penny"
    ],
-   "anzahl": 3231
+   "anzahl": 3139
   },
   {
    "id": "winsen",
@@ -31,10 +30,9 @@
     "Netto",
     "Norma",
     "Penny",
-    "Rewe",
-    "Rossmann"
+    "Rewe"
    ],
-   "anzahl": 3696
+   "anzahl": 3560
   },
   {
    "id": "harburg",
@@ -42,17 +40,15 @@
    "maerkte": [
     "Aldi",
     "budni",
-    "dm",
     "Edeka",
     "Kaufland",
     "Lidl",
     "nahkauf",
     "Netto",
     "Penny",
-    "Rewe",
-    "Rossmann"
+    "Rewe"
    ],
-   "anzahl": 3416
+   "anzahl": 3299
   }
  ]
 }
